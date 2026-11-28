@@ -551,6 +551,38 @@
       "credito_foto": "Presidente Lula, foto oficial (arquivo). Palácio do Planalto/Wikimedia Commons, CC BY 2.0"
     },
     {
+      "id": "2026-11-28-lula-pede-desculpas-a-familia-de-fernando-henrique-cardoso-p",
+      "data": "2026-11-28",
+      "editoria": "POLÍTICA",
+      "titulo": "Lula pede desculpas à família de Fernando Henrique Cardoso por fala sobre a saúde do ex-presidente",
+      "resumo": "O presidente Luiz Inácio Lula da Silva pediu desculpas neste sábado (28) à família do ex-presidente Fernando Henrique Cardoso, um dia depois de comentar o estado de saúde dele em um evento com idosos no Rio de Janeiro. FHC tem 95 anos e sofre de Alzheimer em estágio avançado.",
+      "texto": [
+        "O presidente Luiz Inácio Lula da Silva pediu desculpas neste sábado (28) à família do ex-presidente Fernando Henrique Cardoso, um dia depois de comentar o estado de saúde dele em um evento com idosos no Rio de Janeiro. FHC tem 95 anos e sofre de Alzheimer em estágio avançado.",
+        "O pedido foi feito na abertura de uma live com estudantes, dirigido ao filho do ex-presidente, Paulo Henrique. Lula reconheceu que cometeu uma gafe e prometeu não repetir o erro. FHC governou o país de 1995 a 2002 e passou a faixa presidencial a Lula em 2003."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-28-lula-oficial.jpg",
+      "credito_foto": "Presidente Lula, foto oficial (arquivo). Palácio do Planalto/Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-11-28-formula-1-george-russell-faz-a-pole-no-catar-e-a-mercedes-la",
+      "data": "2026-11-28",
+      "editoria": "ESPORTE",
+      "titulo": "Fórmula 1: George Russell faz a pole no Catar, e a Mercedes larga com os dois carros na frente",
+      "resumo": "George Russell conquistou neste sábado (28) a pole position do Grande Prêmio do Catar, no circuito de Lusail. Ele superou por 0s128 o companheiro de Mercedes Kimi Antonelli, recém-coroado campeão da Fórmula 1, que tinha sido o mais rápido nos três treinos livres.",
+      "texto": [
+        "George Russell conquistou neste sábado (28) a pole position do Grande Prêmio do Catar, no circuito de Lusail. Ele superou por 0s128 o companheiro de Mercedes Kimi Antonelli, recém-coroado campeão da Fórmula 1, que tinha sido o mais rápido nos três treinos livres.",
+        "Lando Norris, da McLaren, larga em terceiro, à frente de Oscar Piastri. Isack Hadjar e Max Verstappen, da Red Bull, vêm em quinto e sexto. Charles Leclerc, da Ferrari, é o sétimo, e Lewis Hamilton, o nono."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/automobilismo/russell-conquista-a-pole-position-no-catar-antonelli-demonstra-irritacao/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-28-russell-mercedes.jpg",
+      "credito_foto": "George Russell com a Mercedes no GP da Áustria de 2025 (arquivo). Lukas Raich/Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
       "id": "2026-11-27-13o-salario-primeira-parcela-tem-de-cair-na-conta-ate-segund",
       "data": "2026-11-27",
       "editoria": "SEU DINHEIRO",
