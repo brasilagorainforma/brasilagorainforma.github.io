@@ -1,6 +1,38 @@
 {
   "noticias": [
     {
+      "id": "2026-11-29-mega-sena-sorteia-neste-domingo-premio-estimado-em-r-82-milh",
+      "data": "2026-11-29",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Mega-Sena sorteia neste domingo prêmio estimado em R$ 82 milhões",
+      "resumo": "A Mega-Sena sorteia neste domingo (29) o concurso 3091, com prêmio estimado em R$ 82 milhões. O prêmio acumulou depois de nenhuma aposta acertar as seis dezenas no sorteio de quinta-feira (26).",
+      "texto": [
+        "A Mega-Sena sorteia neste domingo (29) o concurso 3091, com prêmio estimado em R$ 82 milhões. O prêmio acumulou depois de nenhuma aposta acertar as seis dezenas no sorteio de quinta-feira (26).",
+        "O sorteio será às 21h, no Espaço da Sorte, na Avenida Paulista, em São Paulo. As apostas podem ser feitas até as 20h nas lotéricas, no site e no aplicativo da Caixa. A aposta simples, com seis números, custa R$ 6."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-sena-3091-sorteio-deste-domingo-29-pode-pagar-r-82-milhoes/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-29-loterica.jpg",
+      "credito_foto": "Casa lotérica (arquivo, 2011, imagem ilustrativa). Wilson Dias/Agência Brasil, CC BY 3.0 BR"
+    },
+    {
+      "id": "2026-11-29-selecao-feminina-empata-por-2-a-2-com-o-japao-em-amistoso-em",
+      "data": "2026-11-29",
+      "editoria": "FUTEBOL",
+      "titulo": "Seleção feminina empata por 2 a 2 com o Japão em amistoso em Hiroshima",
+      "resumo": "A seleção brasileira feminina empatou por 2 a 2 com o Japão na madrugada deste domingo (29), em amistoso disputado no estádio Edion Peace Wing, em Hiroshima. Os dois gols do Brasil foram contra, marcados por jogadoras japonesas, e Miyazawa fez os dois do Japão.",
+      "texto": [
+        "A seleção brasileira feminina empatou por 2 a 2 com o Japão na madrugada deste domingo (29), em amistoso disputado no estádio Edion Peace Wing, em Hiroshima. Os dois gols do Brasil foram contra, marcados por jogadoras japonesas, e Miyazawa fez os dois do Japão.",
+        "As duas seleções voltam a se enfrentar no sábado (5), às 3h (horário de Brasília), em Okayama. Será o último jogo do ano da equipe do técnico Arthur Elias."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/selecao-brasileira-feminina-fica-no-empate-por-2-a-2-com-japao-em-amistoso/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-29-selecao-feminina-crop.jpg",
+      "credito_foto": "Seleção feminina (arquivo, 2019). Jamie Smed/Wikimedia Commons, CC BY 2.0"
+    },
+    {
       "id": "2026-11-28-palmeiras-x-estudiantes-final-da-libertadores-e-hoje-as-17h",
       "data": "2026-11-28",
       "editoria": "FUTEBOL",
