@@ -1,4 +1,4 @@
-"""Manda notificação no celular de quem ativou os avisos do Brasil Agora Informa (OneSignal, grátis).
+"""Manda notificação no celular de quem ativou os avisos do Brasil Informa (OneSignal, grátis).
 
 Uso, DEPOIS do git push (para o link já estar no ar):
     python3 scripts/notificar.py --id 2026-11-26-titulo-da-noticia
@@ -48,7 +48,7 @@ def main():
             sys.exit(f"notícia não encontrada: {a.id}")
         ed = n.get("editoria", "").strip()
         titulo = ("🚨 " if ed == "URGENTE" else "") + n["titulo"]
-        texto = n.get("resumo") or "Toque para ler no Brasil Agora Informa."
+        texto = n.get("resumo") or "Toque para ler no Brasil Informa."
         url = f"{SITE}noticia.html?id={n['id']}"
     if not url.startswith(SITE):
         sys.exit("--url precisa ser do próprio site.")

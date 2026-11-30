@@ -1,4 +1,4 @@
-// Service worker do app Brasil Agora Informa.
+// Service worker do app Brasil Informa.
 // Notícias (data/noticias.json) e páginas: sempre tenta a rede primeiro (nunca prende versão velha);
 // sem sinal, usa a última cópia salva. Imagens e arquivos fixos: cópia salva primeiro, para abrir rápido.
 // avisos no celular (OneSignal): o mesmo service worker recebe as notificações.
@@ -6,7 +6,7 @@
 try {
   importScripts("assets/onesignal/OneSignalSDK.sw.js");
 } catch (e) {}
-const VERSAO = "bai-v81";
+const VERSAO = "bai-v82";
 const BASICOS = [
   "./",
   "index.html",

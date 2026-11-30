@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Adiciona uma notícia do radar ao site do Brasil Agora Informa.
+"""Adiciona uma notícia do radar ao site do Brasil Informa.
 
 Uso (rodar da raiz do site):
   python3 scripts/adicionar_noticia.py <legenda.txt> [card.png] --editoria ESPORTE

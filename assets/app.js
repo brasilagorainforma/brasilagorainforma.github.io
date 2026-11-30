@@ -1,4 +1,4 @@
-// Brasil Agora Informa: monta topo, capa, seções, agenda e matéria a partir de data/noticias.json
+// Brasil Informa: monta topo, capa, seções, agenda e matéria a partir de data/noticias.json
 // Para ligar uma rede nova, basta preencher o link dela aqui (vazio = escondida).
 const REDES = {
   whatsapp: "https://whatsapp.com/channel/0029Vb9aizt5Ejy0K0Xopf1O",
@@ -165,7 +165,7 @@ function montarTopo(ativa) {
   <header class="topo"><div class="wrap">
     <a class="marca" href="./">
       <img class="selo" src="${SELO}" alt="" onerror="this.remove()">
-      <div class="nome">BRASIL AGORA <span>INFORMA</span><small>NOTÍCIAS DO BRASIL E DO MUNDO</small></div>
+      <div class="nome">BRASIL <span>INFORMA</span><small>NOTÍCIAS DO BRASIL E DO MUNDO</small></div>
     </a>
     <div class="topo-dir"><button class="btn-avisos" type="button" hidden aria-label="Ativar avisos no celular">🔔 <span>Ativar avisos</span></button><button class="btn-instalar" type="button" hidden>📲 Instalar o app</button><nav class="redes" aria-label="Redes sociais">${redesHTML()}</nav></div>
   </div></header>
@@ -177,7 +177,7 @@ function montarTopo(ativa) {
   <div class="hoje"><div class="wrap"><span>${hoje}</span><span class="cot-topo" id="cot-topo"></span><span><b>Notícia confirmada</b>, sempre com a fonte · <a href="sobre.html">Quem somos</a></span></div></div>`;
   $("#rodape").innerHTML = `
   <footer class="rodape"><div class="wrap">
-    <div><b style="color:#fff">Brasil Agora Informa</b> · As notícias do Brasil e do mundo, agora<br>
+    <div><b style="color:#fff">Brasil Informa</b> · As notícias do Brasil e do mundo, agora<br>
     Cada notícia cita o veículo que publicou primeiro. Viu um erro? Fale com a gente no Instagram.</div>
     <nav class="mapa">${SECOES.map((s) => `<a href="./?secao=${s.slug}">${s.nome}</a>`).join("")}<a href="agenda.html">Agenda</a><a href="sobre.html">Quem somos</a>${REDES.whatsapp ? `<a href="${REDES.whatsapp}" target="_blank" rel="noopener">💬 Avisos no WhatsApp</a>` : ""}</nav>
     <nav class="redes">${redesHTML()}</nav>
@@ -253,7 +253,7 @@ async function carregarFutebol() {
 }
 
 // ---------- horóscopo do dia (texto próprio, entretenimento; a rotina atualiza data/horoscopo.json todo dia) ----------
-const horoscopoBox = () => `<section class="box horoscopo" id="horoscopo" hidden><h2 class="box-t">Horóscopo do dia</h2><div class="signos"></div><div class="h-txt"></div><p class="credito">Entretenimento · Brasil Agora Informa</p></section>`;
+const horoscopoBox = () => `<section class="box horoscopo" id="horoscopo" hidden><h2 class="box-t">Horóscopo do dia</h2><div class="signos"></div><div class="h-txt"></div><p class="credito">Entretenimento · Brasil Informa</p></section>`;
 async function carregarHoroscopo() {
   const el = $("#horoscopo");
   if (!el) return;
@@ -280,7 +280,7 @@ async function carregarHoroscopo() {
 
 // ---------- espaços de anúncio da casa: "Anuncie aqui" (sem números inventados; contato pelo Instagram do jornal) ----------
 const anuncioHTML = (tipo = "faixa") =>
-  `<aside class="anuncio anuncio-${tipo}${tipo === "faixa" ? " wrap" : ""}" aria-label="Publicidade"><small>Publicidade</small><div><b>Anuncie aqui</b><span>Sua marca no Brasil Agora Informa, ao lado das notícias do Brasil e do mundo.</span></div><a href="${REDES.instagram}" target="_blank" rel="noopener">Fale com a gente</a></aside>`;
+  `<aside class="anuncio anuncio-${tipo}${tipo === "faixa" ? " wrap" : ""}" aria-label="Publicidade"><small>Publicidade</small><div><b>Anuncie aqui</b><span>Sua marca no Brasil Informa, ao lado das notícias do Brasil e do mundo.</span></div><a href="${REDES.instagram}" target="_blank" rel="noopener">Fale com a gente</a></aside>`;
 
 async function carregar() {
   const r = await fetch(
@@ -299,7 +299,7 @@ const metaHTML = (n, fonte) =>
 // Miniatura horizontal: foto se houver; senão um quadro na cor da seção.
 // Foto padrão por seção (uso livre, com crédito) para quando a notícia não trouxer foto.
 // Arte padrão por seção (capas 3D próprias): só ilustração genérica, nunca parece registro de fato.
-const ARTE = "Arte ilustrativa: Brasil Agora Informa";
+const ARTE = "Arte ilustrativa: Brasil Informa";
 const FOTO_PADRAO = Object.fromEntries(
   ["brasil", "politica", "economia", "servico", "saude", "esporte", "mundo", "tecnologia", "cultura"].map((s) => [
     s,
@@ -363,7 +363,7 @@ function destaqueHTML(n) {
 }
 
 function sigaHTML() {
-  return `<section class="siga"><div><h2>Siga o <span>Brasil Agora Informa</span></h2>
+  return `<section class="siga"><div><h2>Siga o <span>Brasil Informa</span></h2>
     <p>As notícias do Brasil chegam primeiro nas redes, o dia todo.</p></div>
     <div class="siga-btns">${zapBotao()}<a class="btn" href="${REDES.instagram}" target="_blank" rel="noopener">Seguir no Instagram</a></div></section>`;
 }
@@ -377,7 +377,7 @@ function zapFaixa() {
   if (!REDES.whatsapp) return "";
   return `<a class="zap-faixa" href="${REDES.whatsapp}" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" aria-hidden="true">${ZAP_ICONE}</svg>
-    <span><b>Receba as notícias urgentes no WhatsApp</b><small>Entre no canal do Brasil Agora Informa. É grátis e ninguém vê seu número.</small></span>
+    <span><b>Receba as notícias urgentes no WhatsApp</b><small>Entre no canal do Brasil Informa. É grátis e ninguém vê seu número.</small></span>
     <em>Entrar</em></a>`;
 }
 
@@ -717,7 +717,7 @@ function efeitos3D() {
 }
 
 function paginaSecao(lista, s) {
-  document.title = `${s.nome} | Brasil Agora Informa`;
+  document.title = `${s.nome} | Brasil Informa`;
   const ns = lista.filter((n) => secaoDe(n) === s);
   $("#conteudo").innerHTML = `
     <header class="cab-secao com-arte" style="--cor:${s.cor}"><span class="cab-arte" style="background-image:url(midia/capas/${s.slug}.jpg)"></span><div><h1>${s.nome}</h1><p>${s.desc}</p></div></header>
@@ -757,7 +757,7 @@ async function materia() {
     if (a.getAttribute("href") === `./?secao=${s.slug}`)
       a.setAttribute("aria-current", "page");
   });
-  document.title = `${n.titulo} | Brasil Agora Informa`;
+  document.title = `${n.titulo} | Brasil Informa`;
   const url = location.href;
   const zap = `https://wa.me/?text=${encodeURIComponent(n.titulo + " " + url)}`;
   const fonte = urlSegura(n.link)
@@ -791,7 +791,7 @@ async function materia() {
       ${n.brasil ? `<div class="caixa-brasil"><b>🇧🇷 O que muda para o Brasil</b>${esc(n.brasil)}</div>` : ""}
       <div class="texto">${demais.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
       ${e ? `<div class="caixa-evento"><b>📅 Anote:</b> ${dataBR(e.data)}${e.fim && e.fim !== e.data ? " a " + dataBR(e.fim) : ""}${e.hora ? " · " + esc(e.hora) : ""}${e.local ? "<br>📍 " + esc(e.local) : ""}</div>` : ""}
-      <div class="caixa-fonte">📰 Informação publicada originalmente por <b>${fonte}</b>. O Brasil Agora Informa só divulga notícia confirmada e sempre cita a fonte.</div>
+      <div class="caixa-fonte">📰 Informação publicada originalmente por <b>${fonte}</b>. O Brasil Informa só divulga notícia confirmada e sempre cita a fonte.</div>
       <div class="compartilhar">
         <a class="btn whats" href="${zap}" target="_blank" rel="noopener">Mandar no WhatsApp</a>
         <button class="btn claro" id="copiar">Copiar link</button>
@@ -902,7 +902,7 @@ function guiaHTML() {
           </div>
           <small>⚠️ <b>Não é</b> "Favoritos" nem "Preferidos". É a linha com o <b>quadradinho e o +</b>, no bloco cinza do meio. Não achou? Role a lista para baixo. Se ainda não aparecer, toque em <b>Editar Ações</b> (no fim da lista) e ligue <b>Adicionar à Tela de Início</b>.</small>`,
         )}
-        ${passo(3, `Toque em <b>Adicionar</b>, no <b>canto de cima, à direita</b>. Pronto: o ícone do Brasil Agora Informa aparece na sua tela, junto com os outros apps.`)}
+        ${passo(3, `Toque em <b>Adicionar</b>, no <b>canto de cima, à direita</b>. Pronto: o ícone do Brasil Informa aparece na sua tela, junto com os outros apps.`)}
       </ol>
       <div class="seta-baixo" aria-hidden="true"><span>Compartilhar fica aqui embaixo</span>⬇︎</div>`;
   }
@@ -989,7 +989,7 @@ function mostrarInstalar() {
     const f = document.createElement("button");
     f.type = "button";
     f.className = "instalar-faixa";
-    f.innerHTML = `<img src="icones/icone-192.png" alt="" width="40" height="40"><span><b>Tenha o Brasil Agora Informa no celular</b><small>Instale o app grátis. Abre direto da sua tela.</small></span><em>Instalar</em>`;
+    f.innerHTML = `<img src="icones/icone-192.png" alt="" width="40" height="40"><span><b>Tenha o Brasil Informa no celular</b><small>Instale o app grátis. Abre direto da sua tela.</small></span><em>Instalar</em>`;
     f.onclick = instalar;
     zap.after(f);
   }
@@ -1004,7 +1004,7 @@ function mostrarInstalar() {
       if (ehApp() || document.getElementById("instalar")) return;
       const el = document.createElement("div");
       el.id = "instalar";
-      el.innerHTML = `<img src="icones/icone-192.png" alt="" width="44" height="44"><div class="txt"><p><b>Instale o app do Brasil Agora Informa</b></p>
+      el.innerHTML = `<img src="icones/icone-192.png" alt="" width="44" height="44"><div class="txt"><p><b>Instale o app do Brasil Informa</b></p>
         <button class="btn" type="button">📲 Instalar o app</button></div><button class="fechar" aria-label="Fechar">×</button>`;
       document.body.appendChild(el);
       el.querySelector(".btn").onclick = () => {
@@ -1124,7 +1124,7 @@ function explicarIphone() {
     <img src="icones/icone-192.png" alt="" width="64" height="64" class="guia-icone">
     <h2>Você está no Safari</h2>
     <p class="sub">No iPhone, os avisos <b>só ligam dentro do app</b>, não aqui no navegador.</p>
-    <div class="ja-instalou"><b>Já instalou o app?</b><br>Saia do Safari e toque no ícone <img src="icones/icone-192.png" alt="" width="28" height="28"> <b>Brasil Agora Informa</b> na tela do celular. Lá dentro aparece sozinha a pergunta <b>"Quer receber as notícias?"</b>: toque em <b>Sim</b> e depois em <b>Permitir</b>.</div>
+    <div class="ja-instalou"><b>Já instalou o app?</b><br>Saia do Safari e toque no ícone <img src="icones/icone-192.png" alt="" width="28" height="28"> <b>Brasil Informa</b> na tela do celular. Lá dentro aparece sozinha a pergunta <b>"Quer receber as notícias?"</b>: toque em <b>Sim</b> e depois em <b>Permitir</b>.</div>
     <p class="sub"><b>Ainda não instalou?</b> Toque no botão abaixo.</p>
     <button class="btn" id="ir-instalar">📲 Instalar o app</button>
     <button class="btn claro" id="guia-ok">Entendi</button></div>`;
@@ -1201,7 +1201,7 @@ async function ativarAvisos() {
       false,
       "Não deu certo: os avisos estão bloqueados",
       ehIOS()
-        ? "Abra Ajustes > Notificações > Brasil Agora Informa e ligue Permitir Notificações."
+        ? "Abra Ajustes > Notificações > Brasil Informa e ligue Permitir Notificações."
         : "Libere em Configurações do navegador > Notificações.",
     );
   }
@@ -1348,7 +1348,7 @@ setTimeout(() => {
 }, 750);
 
 // número da versão no rodapé (para saber se o celular está com a versão nova)
-const VERSAO_SITE = "79";
+const VERSAO_SITE = "80";
 setTimeout(() => {
   const r = document.querySelector(".rodape .wrap");
   if (r && !document.querySelector(".versao")) {

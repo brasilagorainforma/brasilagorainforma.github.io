@@ -1,4 +1,4 @@
-# Site do Brasil Agora Informa
+# Site do Brasil Informa
 
 Portal nacional da rede "Informa" (irmão do Ribeirão Informa). Site estático e app instalável (PWA),
 grátis no GitHub Pages. Endereço previsto: https://brasilagorainforma.github.io (organização anônima
@@ -35,7 +35,7 @@ ilustração neutra com o aviso "Imagem ilustrativa".
 
 Commit sempre com autor anônimo:
 
-    git -c user.name="Brasil Agora Informa" -c user.email="noreply@brasilagorainforma.invalid" commit -am "Notícias de <data>"
+    git -c user.name="Brasil Informa" -c user.email="noreply@brasilagorainforma.invalid" commit -am "Notícias de <data>"
 
 ## Avisos no celular (OneSignal)
 `ONESIGNAL_APP_ID` em `assets/app.js` e a variável `ONESIGNAL_APP_ID` do repositório ficam vazias até

@@ -1,6 +1,6 @@
 {
-  "name": "Brasil Agora Informa",
-  "short_name": "Brasil Agora Informa",
+  "name": "Brasil Informa",
+  "short_name": "Brasil Informa",
   "description": "As notícias do Brasil, agora. Notícia confirmada, sempre com a fonte.",
   "lang": "pt-BR",
   "start_url": "./?origem=app",
