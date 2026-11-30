@@ -1,6 +1,55 @@
 {
   "noticias": [
     {
+      "id": "2026-11-30-morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
+      "data": "2026-11-30",
+      "editoria": "CONGRESSO",
+      "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
+      "resumo": "O deputado federal Eunício Oliveira (MDB-CE), que presidiu o Senado e o Congresso Nacional entre 2017 e 2019, morreu no domingo (29), em Brasília, aos 74 anos. Segundo a assessoria, ele fazia nos últimos meses um longo tratamento contra leucemia e mielodisplasia. O corpo será velado no Salão Negro do Congresso.",
+      "texto": [
+        "O deputado federal Eunício Oliveira (MDB-CE), que presidiu o Senado e o Congresso Nacional entre 2017 e 2019, morreu no domingo (29), em Brasília, aos 74 anos. Segundo a assessoria, ele fazia nos últimos meses um longo tratamento contra leucemia e mielodisplasia. O corpo será velado no Salão Negro do Congresso.",
+        "O presidente do Senado, Davi Alcolumbre, anunciou três dias de luto oficial na Casa e lembrou que sucedeu Eunício na Presidência: \"Era um homem firme, trabalhador e muito respeitado\". O líder do MDB no Senado, Eduardo Braga, o definiu como \"um dos principais quadros públicos de sua geração\".",
+        "Nascido em Lavras da Mangabeira (CE), em 1952, Eunício foi empresário antes da política. Teve quatro mandatos de deputado federal, foi ministro das Comunicações no primeiro governo Lula, elegeu-se senador em 2010, presidiu a CCJ e voltou à Câmara em 2023."
+      ],
+      "fonte": "Agência Senado e CNN Brasil",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/29/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-30-eunicio.jpg",
+      "credito_foto": "Eunício Oliveira no Senado (arquivo). Pedro França/Agência Senado"
+    },
+    {
+      "id": "2026-11-30-santos-atletico-mg-vasco-e-bragantino-brigam-pela-ultima-vag",
+      "data": "2026-11-30",
+      "editoria": "BRASILEIRÃO",
+      "titulo": "Santos, Atlético-MG, Vasco e Bragantino brigam pela última vaga na Libertadores na rodada final",
+      "resumo": "Com o fim da penúltima rodada do Brasileirão, quatro clubes disputam a última vaga na Libertadores, que fica com o 7º colocado: Santos, Atlético-MG, Vasco e Red Bull Bragantino. Todos têm 14 vitórias, o primeiro critério de desempate; no saldo de gols, o Bragantino tem +4, o Atlético-MG +2, o Santos +1 e o Vasco -3.",
+      "texto": [
+        "Com o fim da penúltima rodada do Brasileirão, quatro clubes disputam a última vaga na Libertadores, que fica com o 7º colocado: Santos, Atlético-MG, Vasco e Red Bull Bragantino. Todos têm 14 vitórias, o primeiro critério de desempate; no saldo de gols, o Bragantino tem +4, o Atlético-MG +2, o Santos +1 e o Vasco -3.",
+        "O Santos, hoje 7º, depende só de si: vencendo o Botafogo em casa, está classificado. Se empatar, precisa que o Galo não vença. O Atlético-MG, 8º e há 10 jogos sem vitória, tem de ganhar do Bahia fora e torcer por tropeço santista. A rodada final é na quarta-feira (2)."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/brasileirao/os-cenarios-da-luta-por-vaga-na-libertadores-na-ultima-rodada-da-serie-a/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-30-vila-belmiro.jpg",
+      "credito_foto": "Vila Belmiro, estádio do Santos (arquivo). BrazilianDude70/Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+      "id": "2026-11-30-51-das-empresas-planejam-reajustes-salariais-maiores-em-2027",
+      "data": "2026-11-30",
+      "editoria": "EMPREGO",
+      "titulo": "51% das empresas planejam reajustes salariais maiores em 2027, aponta pesquisa",
+      "resumo": "Mais da metade (51%) das empresas brasileiras pretende dar em 2027 reajustes salariais maiores que os deste ano, segundo o Guia Salarial 2027 da consultoria de recrutamento Robert Half. Outros 43% planejam manter o mesmo patamar de 2026, 4% preveem aumentos menores e só 2% não pretendem conceder reajuste.",
+      "texto": [
+        "Mais da metade (51%) das empresas brasileiras pretende dar em 2027 reajustes salariais maiores que os deste ano, segundo o Guia Salarial 2027 da consultoria de recrutamento Robert Half. Outros 43% planejam manter o mesmo patamar de 2026, 4% preveem aumentos menores e só 2% não pretendem conceder reajuste.",
+        "A pesquisa ouviu 3 mil empregadores em sete países, 500 deles no Brasil. A fatia de empresas brasileiras que planeja reajustes maiores fica 9,8 pontos percentuais acima da média dos seis países europeus pesquisados."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/51-das-empresas-preveem-reajustes-salariais-maiores-em-2027-diz-pesquisa/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-27-desemprego-5-1.jpg",
+      "credito_foto": "Carteira de Trabalho Digital (arquivo, imagem ilustrativa). Marcelo Camargo/Agência Brasil"
+    },
+    {
       "id": "2026-11-29-mega-sena-sorteia-neste-domingo-premio-estimado-em-r-82-milh",
       "data": "2026-11-29",
       "editoria": "SEU DINHEIRO",
