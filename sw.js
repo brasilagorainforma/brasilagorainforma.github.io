@@ -6,7 +6,7 @@
 try {
   importScripts("assets/onesignal/OneSignalSDK.sw.js");
 } catch (e) {}
-const VERSAO = "bai-v89";
+const VERSAO = "bai-v90";
 const BASICOS = [
   "./",
   "index.html",
@@ -18,8 +18,8 @@ const BASICOS = [
   "assets/v2.css",
   "assets/v2.js",
   "manifest.webmanifest",
-  "icones/icone-192.png",
-  "icones/icone-512.png",
+  "icones/icone-192-b.png",
+  "icones/icone-512-b.png",
 ];
 
 self.addEventListener("install", (e) => {
