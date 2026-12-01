@@ -8,7 +8,7 @@ const REDES = {
   threads: "https://www.threads.com/@brasilagorainforma",
   kwai: "",
 };
-const SELO = "icones/selo-96.png";
+const SELO = "icones/selo-96-b.png";
 
 // Seções do site, com a mesma cor das artes das redes.
 // Cada notícia cai na seção que lista a editoria dela; editoria desconhecida cai em "Brasil".
@@ -1350,7 +1350,7 @@ setTimeout(() => {
 }, 750);
 
 // número da versão no rodapé (para saber se o celular está com a versão nova)
-const VERSAO_SITE = "86";
+const VERSAO_SITE = "87";
 setTimeout(() => {
   const r = document.querySelector(".rodape .wrap");
   if (r && !document.querySelector(".versao")) {
