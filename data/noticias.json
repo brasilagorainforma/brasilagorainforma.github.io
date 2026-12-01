@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-01-corinthians-justica-suspende-por-60-dias-cobranca-de-r-862-m",
+      "data": "2026-12-01",
+      "editoria": "FUTEBOL",
+      "titulo": "Corinthians: Justiça suspende por 60 dias cobrança de R$ 862 milhões em dívidas",
+      "resumo": "A 2ª Vara de Falências e Recuperações Judiciais de São Paulo suspendeu por 60 dias a cobrança de dívidas do Corinthians que somam R$ 862,65 milhões, ligadas a uma eventual recuperação judicial do clube. O Corinthians divulgou nota oficial sobre a decisão nesta segunda-feira (30).",
+      "texto": [
+        "A 2ª Vara de Falências e Recuperações Judiciais de São Paulo suspendeu por 60 dias a cobrança de dívidas do Corinthians que somam R$ 862,65 milhões, ligadas a uma eventual recuperação judicial do clube. O Corinthians divulgou nota oficial sobre a decisão nesta segunda-feira (30).",
+        "Durante esse período também ficam suspensas as punições da Câmara Nacional de Resolução de Disputas (CNRD), da CBF, incluindo a proibição de registrar novos jogadores. Segundo o clube, a decisão permite negociar soluções para o endividamento e organizar o fluxo de caixa."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-justica-suspende-cobranca-de-r-862-milhoes-em-dividas/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-28-corinthians-gremio.jpg",
+      "credito_foto": "Neo Química Arena (arquivo): Hagazin444/Wikimedia, CC0"
+    },
+    {
+      "id": "2026-12-01-petropolis-teve-em-novembro-chuva-90-acima-do-esperado",
+      "data": "2026-12-01",
+      "editoria": "CLIMA",
+      "titulo": "Petrópolis teve em novembro chuva 90% acima do esperado",
+      "resumo": "Petrópolis, na região serrana do Rio, registrou 380 milímetros de chuva em novembro, 90% a mais do que o esperado para o mês, segundo a Defesa Civil do município. Em novembro do ano passado, foram 137 milímetros. Setembro (269 mm) e outubro (247 mm) também ficaram acima da média.",
+      "texto": [
+        "Petrópolis, na região serrana do Rio, registrou 380 milímetros de chuva em novembro, 90% a mais do que o esperado para o mês, segundo a Defesa Civil do município. Em novembro do ano passado, foram 137 milímetros. Setembro (269 mm) e outubro (247 mm) também ficaram acima da média.",
+        "A prefeitura diz que está reorganizando as obras e as ações de prevenção para a chegada do verão, o período mais chuvoso. A meteorologista da Defesa Civil afirma que a primavera chuvosa pode ser reflexo do fenômeno El Niño."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/petropolis-teve-em-novembro-volume-de-chuva-90-superior-ao-esperado",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-01-petropolis-chuva.jpg",
+      "credito_foto": "Limpeza de rua após chuva em Petrópolis (arquivo). Prefeitura de Petrópolis/Divulgação"
+    },
+    {
+      "id": "2026-12-01-medida-provisoria-permite-prorrogar-contratos-de-brigadistas",
+      "data": "2026-12-01",
+      "editoria": "BRASIL",
+      "titulo": "Medida provisória permite prorrogar contratos de brigadistas por até dois anos",
+      "resumo": "O presidente Lula editou a Medida Provisória 1.401/2026, que permite prorrogar por até dois anos os contratos temporários de brigadistas que atuam no combate a incêndios florestais e emergências ambientais. A MP foi publicada em edição extra do Diário Oficial da União desta segunda-feira (30).",
+      "texto": [
+        "O presidente Lula editou a Medida Provisória 1.401/2026, que permite prorrogar por até dois anos os contratos temporários de brigadistas que atuam no combate a incêndios florestais e emergências ambientais. A MP foi publicada em edição extra do Diário Oficial da União desta segunda-feira (30).",
+        "O prazo inicial de contratação continua de até seis meses, mas agora pode ser estendido. A medida busca manter as equipes em ação diante dos incêndios que persistem na Região Norte, onde a fumaça afeta a qualidade do ar e a saúde da população."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/governo-autoriza-prorrogacao-de-contratos-temporarios-de-brigadistas",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-01-brigadistas-mp.jpg",
+      "credito_foto": "Brigadista em combate a incêndio (arquivo). Marcelo Camargo/Agência Brasil"
+    },
+    {
+      "id": "2026-12-01-fachin-diz-que-nao-ha-projeto-para-aumentar-salario-de-minis",
+      "data": "2026-12-01",
+      "editoria": "JUSTIÇA",
+      "titulo": "Fachin diz que não há projeto para aumentar salário de ministros do STF",
+      "resumo": "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, afirmou nesta segunda-feira (30), em Fortaleza, que não há projeto para aumentar os salários dos ministros da Corte. Segundo ele, o que está em discussão é uma racionalização dos vencimentos no serviço público, sempre considerando a responsabilidade fiscal do país.",
+      "texto": [
+        "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, afirmou nesta segunda-feira (30), em Fortaleza, que não há projeto para aumentar os salários dos ministros da Corte. Segundo ele, o que está em discussão é uma racionalização dos vencimentos no serviço público, sempre considerando a responsabilidade fiscal do país.",
+        "\"Toda essa discussão deve ser feita com os pés no chão\", disse Fachin. O salário dos ministros do STF é o teto constitucional de todo o funcionalismo público do país."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-defende-responsabilidade-no-debate-sobre-salario-de-ministros",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-01-fachin-salarios.jpg",
+      "credito_foto": "Ministro Edson Fachin (arquivo). G. Dettmar/CNJ"
+    },
+    {
       "id": "2026-11-30-morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
       "data": "2026-11-30",
       "editoria": "CONGRESSO",
