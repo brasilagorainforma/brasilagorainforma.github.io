@@ -7,7 +7,7 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0B2A5B",
+  "background_color": "#FFFFFF",
   "theme_color": "#0B2A5B",
   "categories": ["news"],
   "icons": [

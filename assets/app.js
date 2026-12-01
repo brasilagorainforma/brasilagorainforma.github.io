@@ -152,6 +152,7 @@ function redesHTML() {
 }
 
 function montarTopo(ativa) {
+  if (window.TOPO_V2 && document.body.dataset.pagina !== "capa") return window.TOPO_V2(ativa);
   const hoje = new Date().toLocaleDateString("pt-BR", {
     weekday: "long",
     day: "numeric",
@@ -497,6 +498,7 @@ async function carregarCapitais() {
 // Para incluir uma cidade nova, basta acrescentar uma linha aqui.
 const REDE = [
   { nome: "Ribeirão Informa", cidade: "Ribeirão Preto (SP)", site: "https://ribeiraoinforma.github.io/" },
+  { nome: "Rio Preto Informa", cidade: "São José do Rio Preto (SP)", site: "https://riopretoinforma.github.io/" },
 ];
 const SO_NACIONAL = ["ESTADO", "BRASIL", "FUTEBOL-BRASIL", "NACIONAL"];
 const redeBox = () =>
@@ -811,7 +813,7 @@ async function materia() {
 }
 
 const pagina = document.body.dataset.pagina;
-if (pagina === "capa") capa();
+if (pagina === "capa") (window.CAPA_V2 || capa)();
 else if (pagina === "materia") materia();
 else if (pagina === "agenda") agenda();
 else montarTopo("");
@@ -1348,7 +1350,7 @@ setTimeout(() => {
 }, 750);
 
 // número da versão no rodapé (para saber se o celular está com a versão nova)
-const VERSAO_SITE = "85";
+const VERSAO_SITE = "86";
 setTimeout(() => {
   const r = document.querySelector(".rodape .wrap");
   if (r && !document.querySelector(".versao")) {

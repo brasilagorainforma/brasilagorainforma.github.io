@@ -903,48 +903,7 @@ html,body{overflow-x:clip}
 .caixa-brasil{margin:18px 0;padding:16px 18px;border-radius:10px;background:linear-gradient(135deg,#e9f7ee,#fff8dc);border-left:5px solid #009c3b;font-size:16px;line-height:1.5}
 .caixa-brasil b{display:block;font:800 13px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.8px;color:#0b2a5b;margin-bottom:4px}
 
-/* ===== tema escuro em todo o site (v4, 27/11/2026: "a cara clara parece antiga") ===== */
-:root{--tinta:#e8eef9;--cinza:#9fb0cc;--linha:rgba(255,255,255,.09);--fundo:#050f24;--painel:#0c1d3d;--painel2:#0a1832}
-html{background:#050f24;color-scheme:dark}
-body{background:radial-gradient(1200px 600px at 80% -10%,rgba(29,79,158,.25),transparent 60%),#050f24;color:var(--tinta)}
-.box,.feed,.card,.item,.foto-card,.materia,.siga,.caixa-fonte,.agenda-full .evento,.evento{background:var(--painel);border-color:var(--linha);color:var(--tinta)}
-.feed{box-shadow:0 0 0 1px var(--linha)}
-.linha{border-bottom-color:var(--linha)}
-.linha:hover,.item:hover,.card:hover{background:#10264d}
-.foto-card,.card{box-shadow:0 0 0 1px var(--linha)}
-.foto-card h3,.card h3,.item h3,.linha h3,.box-t,.materia h1,h2.secao,.siga h2{color:#fff}
-.foto-card p,.card p,.meta,.meta .fonte,.materia .texto p,.linha-fina{color:var(--cinza)}
-.materia .texto p,.materia .linha-fina{color:#d5deee}
-.bloco2,.bloco2:nth-of-type(even){background:transparent}
-.bloco2:nth-of-type(even){background:rgba(255,255,255,.025)}
-.bloco2.escuro{background:linear-gradient(160deg,#120a24,#2a1650)}
-.zap-faixa{background:rgba(37,211,102,.1);border-color:rgba(37,211,102,.35);color:#fff}
-.zap-faixa small{color:#a9dcbc}
-.zap-faixa:hover{background:rgba(37,211,102,.16)}
-.caixa-evento{background:#10264d;color:var(--tinta)}
-.caixa-brasil{background:linear-gradient(135deg,rgba(0,156,59,.18),rgba(245,183,0,.12));color:#fff}
-.caixa-brasil b{color:var(--ouro)}
-.rodape{background:#030a19;border-top:1px solid var(--linha)}
-.voltar,.vazio,a.voltar{color:var(--cinza)}
-.box *{border-color:var(--linha)}
-.lateral .box p,.lateral .box li,.lateral .box span{color:#d5deee}
-.agora b,.mais,.meta .fonte,.voltar{color:#8fb4ff}
-.mais:hover{color:var(--ouro)}
-.btn.claro{background:#10264d;color:#fff;border-color:var(--linha)}
-.secoes a[aria-current=page]{color:#fff}
-.cotacoes,.lista-capitais{list-style:none;display:flex;flex-direction:column}
-.cotacoes li{display:grid;grid-template-columns:1fr auto 74px;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--linha)}
-.cotacoes li:last-child,.lista-capitais li:last-child{border-bottom:0}
-.cotacoes span{color:#d5deee;font-weight:600}
-.cotacoes b{font:800 17px Archivo,sans-serif;color:#fff}
-.cotacoes em{font-style:normal;font-size:13px;font-weight:800;text-align:right}
-.cotacoes .sobe{color:#3ddc84}.cotacoes .cai{color:#ff6b6b}
-.lista-capitais li{display:grid;grid-template-columns:1fr 26px 44px 74px;gap:6px;align-items:center;padding:6px 0;border-bottom:1px solid var(--linha);font-size:14px}
-.lista-capitais span{color:#d5deee}
-.lista-capitais b{font:800 16px Archivo,sans-serif;color:#fff;text-align:right}
-.lista-capitais small{color:var(--cinza);text-align:right}
-.box .credito{font-size:11px;color:var(--cinza);margin-top:8px}
-.l-hora{color:#8fb4ff}
+/* tema escuro removido em 1/12/2026: site no mesmo padrão claro do Ribeirão e do Rio Preto (assets/v2.css) */
 /* Rede Informa: discreto, dentro do palco */
 .rede{margin-top:18px;padding:12px 14px;border:1px solid var(--linha);border-radius:14px;background:rgba(255,255,255,.03)}
 .rede-cab{display:flex;gap:10px;align-items:baseline;margin-bottom:10px;font:800 12px Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase}
@@ -1126,10 +1085,6 @@ body{background:radial-gradient(1200px 600px at 80% -10%,rgba(29,79,158,.25),tra
   .btn-instalar::after{content:"📲 App";font-size:12.5px;font-weight:800}
 }
 @media (max-width:370px){.topo .nome small{display:none}}
-/* convite de instalar: texto legível no tema escuro */
-#instalar{background:#0c1d3d !important;color:#e8eef9 !important;border:1px solid rgba(245,183,0,.5)}
-#instalar p,#instalar b{color:#e8eef9 !important}
-#instalar .fechar{color:#9fb0cc !important}
 @media (max-width:640px){
   .topo .nome{font-size:13px;letter-spacing:0}
   .topo .nome small{font-size:7.5px;letter-spacing:.8px}
