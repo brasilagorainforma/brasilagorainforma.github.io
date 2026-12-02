@@ -1,6 +1,87 @@
 {
   "noticias": [
     {
+      "id": "2026-12-02-ultima-rodada-do-brasileirao-inter-precisa-vencer-o-cruzeiro",
+      "data": "2026-12-02",
+      "editoria": "FUTEBOL",
+      "titulo": "Última rodada do Brasileirão: Inter precisa vencer o Cruzeiro para fugir da queda",
+      "resumo": "O Brasileirão 2026 termina nesta quarta-feira (2) com a 38ª rodada. No Mineirão, em Belo Horizonte, o Internacional enfrenta o Cruzeiro às 21h30 (de Brasília) precisando vencer e torcer contra Grêmio, Botafogo e Mirassol para escapar do rebaixamento. O Colorado é o 17º colocado e abre a zona de descenso.",
+      "texto": [
+        "O Brasileirão 2026 termina nesta quarta-feira (2) com a 38ª rodada. No Mineirão, em Belo Horizonte, o Internacional enfrenta o Cruzeiro às 21h30 (de Brasília) precisando vencer e torcer contra Grêmio, Botafogo e Mirassol para escapar do rebaixamento. O Colorado é o 17º colocado e abre a zona de descenso.",
+        "Para levar a torcida, o Inter vai distribuir mil ingressos gratuitos para o setor visitante, em parceria com um patrocinador, que também vai ajudar a organizar caravanas. As entradas serão entregues aos Consulados Colorados da região."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-28-mineirao.jpg",
+      "credito_foto": "Mineirão, em Belo Horizonte (imagem ilustrativa). Rodrigo Lima/Portal da Copa, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-02-el-nino-pode-tirar-ate-r-143-bilhoes-do-pib-do-brasil-estima",
+      "data": "2026-12-02",
+      "editoria": "ECONOMIA",
+      "titulo": "El Niño pode tirar até R$ 143 bilhões do PIB do Brasil, estima Firjan",
+      "resumo": "Estudo da Federação das Indústrias do Estado do Rio de Janeiro (Firjan) estima que o fenômeno El Niño pode reduzir o Produto Interno Bruto (PIB) brasileiro em até 1,1%, uma perda de R$ 143 bilhões. Os principais riscos são chuvas intensas e concentradas, calor e períodos de estiagem.",
+      "texto": [
+        "Estudo da Federação das Indústrias do Estado do Rio de Janeiro (Firjan) estima que o fenômeno El Niño pode reduzir o Produto Interno Bruto (PIB) brasileiro em até 1,1%, uma perda de R$ 143 bilhões. Os principais riscos são chuvas intensas e concentradas, calor e períodos de estiagem.",
+        "As lavouras respondem pela maior parte da perda (0,82 ponto percentual), seguidas de energia (0,15) e pecuária e pesca (0,12). Por região, o Centro-Oeste pode ter a maior queda, de 2,5%, seguido de Nordeste (2%), Norte (1,7%), Sudeste (0,7%) e Sul (0,5%). Mato Grosso é o estado mais vulnerável, com perda estimada em 6,4% do PIB.",
+        "Segundo a entidade, os números reforçam a necessidade de medidas de preparação e prevenção. O modelo não inclui enchentes, incêndios nem efeitos sobre a saúde."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-02-firjan-el-nino.jpg",
+      "credito_foto": "Pasto seco em área rural (imagem ilustrativa). Fábio Pozzebom/Agência Brasil"
+    },
+    {
+      "id": "2026-12-02-pf-faz-operacao-contra-fraudes-com-criptomoedas-em-quatro-es",
+      "data": "2026-12-02",
+      "editoria": "BRASIL",
+      "titulo": "PF faz operação contra fraudes com criptomoedas em quatro estados e no DF",
+      "resumo": "A Polícia Federal deflagrou nesta terça-feira (1º) uma operação contra uma organização suspeita de captar recursos de investidores de forma irregular, com fraudes envolvendo criptomoedas, possíveis crimes contra o Sistema Financeiro Nacional e lavagem de dinheiro. Foram cumpridos 65 mandados de busca e apreensão em 19 cidades de quatro estados e no Distrito Federal.",
+      "texto": [
+        "A Polícia Federal deflagrou nesta terça-feira (1º) uma operação contra uma organização suspeita de captar recursos de investidores de forma irregular, com fraudes envolvendo criptomoedas, possíveis crimes contra o Sistema Financeiro Nacional e lavagem de dinheiro. Foram cumpridos 65 mandados de busca e apreensão em 19 cidades de quatro estados e no Distrito Federal.",
+        "Segundo a PF, o grupo oferecia ao público produtos de investimento ligados a criptoativos, com características de títulos negociáveis, sem autorização da Comissão de Valores Mobiliários (CVM), prometendo rendimentos mensais elevados e constantes."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-investiga-organizacao-por-fraudes-com-criptomoedas",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-02-pf-criptomoedas.jpg",
+      "credito_foto": "Viatura da Polícia Federal. Polícia Federal/Divulgação"
+    },
+    {
+      "id": "2026-12-02-interpol-cria-forca-tarefa-com-os-12-paises-da-america-do-su",
+      "data": "2026-12-02",
+      "editoria": "BRASIL",
+      "titulo": "Interpol cria força-tarefa com os 12 países da América do Sul contra o crime organizado",
+      "resumo": "O diretor-geral da Polícia Federal, Andrei Rodrigues, assinou nesta terça-feira (1º), em Hong Kong, um acordo de cooperação para criar uma força-tarefa regional de combate ao crime organizado transnacional na América do Sul. O anúncio foi feito durante a 94ª Assembleia-Geral da Interpol, que reúne 196 países.",
+      "texto": [
+        "O diretor-geral da Polícia Federal, Andrei Rodrigues, assinou nesta terça-feira (1º), em Hong Kong, um acordo de cooperação para criar uma força-tarefa regional de combate ao crime organizado transnacional na América do Sul. O anúncio foi feito durante a 94ª Assembleia-Geral da Interpol, que reúne 196 países.",
+        "A força-tarefa vai funcionar no Escritório Regional da Interpol em Buenos Aires, com os 12 países sul-americanos, apoio da PF e da Secretaria Nacional de Políticas sobre Drogas e Gestão de Ativos (Senad). A iniciativa prevê troca de informações, inteligência conjunta e operações coordenadas."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/forca-tarefa-da-interpol-vai-atuar-nos-12-paises-da-america-do-sul",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-02-interpol.jpg",
+      "credito_foto": "Andrei Rodrigues, diretor-geral da PF. Marcelo Camargo/Agência Brasil"
+    },
+    {
+      "id": "2026-12-02-indigenas-do-tapajos-entregam-dossie-sobre-queimadas-ao-gove",
+      "data": "2026-12-02",
+      "editoria": "MEIO AMBIENTE",
+      "titulo": "Indígenas do Tapajós entregam dossiê sobre queimadas ao governo federal",
+      "resumo": "Povos indígenas, comunidades tradicionais, brigadistas e organizações sociais do Tapajós, no oeste do Pará, entregaram nesta terça-feira (1º), em Alter do Chão, um dossiê a representantes do governo federal sobre as queimadas que atingem a região. Eles pedem medidas urgentes contra o fogo e a fumaça.",
+      "texto": [
+        "Povos indígenas, comunidades tradicionais, brigadistas e organizações sociais do Tapajós, no oeste do Pará, entregaram nesta terça-feira (1º), em Alter do Chão, um dossiê a representantes do governo federal sobre as queimadas que atingem a região. Eles pedem medidas urgentes contra o fogo e a fumaça.",
+        "O documento reúne dados oficiais de monitoramento ambiental e de saúde até novembro de 2026. Segundo os organizadores, a situação é também uma emergência sanitária, depois de três meses de incêndios na região."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/povos-indigenas-cobram-medidas-contra-queimadas-em-santarem",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-02-dossie-tapajos.jpg",
+      "credito_foto": "Fumaça de queimada no Tapajós (PA). Fernando Donasci/MMA"
+    },
+    {
       "id": "2026-12-01-corinthians-justica-suspende-por-60-dias-cobranca-de-r-862-m",
       "data": "2026-12-01",
       "editoria": "FUTEBOL",
