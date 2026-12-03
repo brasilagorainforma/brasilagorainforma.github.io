@@ -193,6 +193,71 @@
       "credito_foto": "Jair Bolsonaro (arquivo). Fábio Rodrigues Pozzebom/Agência Brasil"
     },
     {
+      "id": "2026-12-03-congresso-promulga-emenda-da-seguranca-e-lula-cria-ministeri",
+      "data": "2026-12-03",
+      "editoria": "SEGURANÇA",
+      "titulo": "Congresso promulga emenda da segurança e Lula cria ministério da área",
+      "resumo": "O Congresso Nacional promulgou nesta quinta-feira (3) a Emenda Constitucional nº 142, que cria um novo pacto federativo para a segurança pública. A emenda, que veio da PEC 18/2025, inclui na Constituição o Sistema Único de Segurança Pública (Susp) e endurece as regras para líderes de facções e milícias.",
+      "texto": [
+        "O Congresso Nacional promulgou nesta quinta-feira (3) a Emenda Constitucional nº 142, que cria um novo pacto federativo para a segurança pública. A emenda, que veio da PEC 18/2025, inclui na Constituição o Sistema Único de Segurança Pública (Susp) e endurece as regras para líderes de facções e milícias.",
+        "Logo depois da promulgação, o presidente Luiz Inácio Lula da Silva assinou a medida provisória que cria o Ministério da Segurança Pública. Segundo o governo, a pasta será comandada pelo vice-presidente Geraldo Alckmin.",
+        "A medida provisória tem força de lei desde a publicação e precisa ser votada pelo Congresso para continuar valendo."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-seguranca-ec.jpg",
+      "credito_foto": "Sessão de promulgação no Congresso. Lula Marques/Agência Brasil"
+    },
+    {
+      "id": "2026-12-03-lula-vai-a-montevideu-para-a-cupula-do-mercosul",
+      "data": "2026-12-03",
+      "editoria": "MUNDO",
+      "titulo": "Lula vai a Montevidéu para a cúpula do Mercosul",
+      "resumo": "O presidente Luiz Inácio Lula da Silva embarca nesta quinta-feira (3) para Montevidéu, no Uruguai, onde participa da 69ª Cúpula do Mercosul, que vai até sexta-feira (4).",
+      "texto": [
+        "O presidente Luiz Inácio Lula da Silva embarca nesta quinta-feira (3) para Montevidéu, no Uruguai, onde participa da 69ª Cúpula do Mercosul, que vai até sexta-feira (4).",
+        "No encontro, a presidência temporária do bloco passa para a Argentina. A reunião acontece com o acordo entre Mercosul e União Europeia já em vigor."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-mercosul.jpg",
+      "credito_foto": "Presidente Lula (arquivo). Agência Brasil"
+    },
+    {
+      "id": "2026-12-03-voce-pode-opinar-sobre-o-plano-dos-aeroportos-para-os-proxim",
+      "data": "2026-12-03",
+      "editoria": "SERVIÇO",
+      "titulo": "Você pode opinar sobre o plano dos aeroportos para os próximos 30 anos",
+      "resumo": "Está aberta até 13 de dezembro a consulta pública do Plano Aeroviário Nacional 2026-2056, que define as prioridades da aviação civil no país pelas próximas três décadas.",
+      "texto": [
+        "Está aberta até 13 de dezembro a consulta pública do Plano Aeroviário Nacional 2026-2056, que define as prioridades da aviação civil no país pelas próximas três décadas.",
+        "Qualquer pessoa pode enviar sugestões pela plataforma Brasil Participativo. O plano é do Ministério de Portos e Aeroportos, por meio da Secretaria Nacional de Aviação Civil."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/populacao-pode-opinar-sobre-plano-de-aeroportos-para-proximos-30-anos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-aeroportos.jpg",
+      "credito_foto": "Avião em pátio de aeroporto (arquivo). Rafa Neddermeyer/Agência Brasil"
+    },
+    {
+      "id": "2026-12-03-ritual-indigena-yaokwa-vira-patrimonio-da-humanidade",
+      "data": "2026-12-03",
+      "editoria": "CULTURA",
+      "titulo": "Ritual indígena Yaokwa vira Patrimônio da Humanidade",
+      "resumo": "A Unesco declarou o ritual Yaokwa, do povo Enawenê Nawê, de Mato Grosso, Patrimônio Cultural Imaterial da Humanidade. A decisão foi tomada em reunião do comitê da organização em Xiamen, na China.",
+      "texto": [
+        "A Unesco declarou o ritual Yaokwa, do povo Enawenê Nawê, de Mato Grosso, Patrimônio Cultural Imaterial da Humanidade. A decisão foi tomada em reunião do comitê da organização em Xiamen, na China.",
+        "O reconhecimento vem um dia depois de o Maracatu também receber o título. O Yaokwa é um longo ciclo ritual ligado à pesca e à relação do povo com a natureza."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ritual-indigena-yaokwa-e-declarado-patrimonio-da-humanidade",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-yaokwa.jpg",
+      "credito_foto": "Ritual Yaokwa. IPHAN"
+    },
+    {
       "id": "2026-12-02-ultima-rodada-do-brasileirao-inter-precisa-vencer-o-cruzeiro",
       "data": "2026-12-02",
       "editoria": "FUTEBOL",
