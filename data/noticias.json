@@ -258,6 +258,54 @@
       "credito_foto": "Ritual Yaokwa. IPHAN"
     },
     {
+      "id": "2026-12-03-brasil-vence-o-marrocos-e-pega-a-italia-nas-quartas-do-mundi",
+      "data": "2026-12-03",
+      "editoria": "SELEÇÃO",
+      "titulo": "Brasil vence o Marrocos e pega a Itália nas quartas do Mundial Sub-17",
+      "resumo": "A seleção brasileira venceu o Marrocos por 2 a 0 nesta quinta-feira (3), no complexo esportivo Aspire Zone, em Doha, no Catar, e avançou às quartas de final da Copa do Mundo Sub-17. Os gols foram de Luca Caramico e Rodrigo Jr., no segundo tempo.",
+      "texto": [
+        "A seleção brasileira venceu o Marrocos por 2 a 0 nesta quinta-feira (3), no complexo esportivo Aspire Zone, em Doha, no Catar, e avançou às quartas de final da Copa do Mundo Sub-17. Os gols foram de Luca Caramico e Rodrigo Jr., no segundo tempo.",
+        "O adversário nas quartas será a Itália, que eliminou a Bélgica também por 2 a 0. O jogo será na segunda-feira (7), em horário a ser definido. O Brasil busca o pentacampeonato da categoria, depois dos títulos de 1997, 1999, 2003 e 2019."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-bate-marrocos-e-enfrentara-italia-nas-quartas-do-mundial-sub-17",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-khalifa.jpg",
+      "credito_foto": "Estádio Khalifa, no complexo Aspire Zone, em Doha (arquivo). daly3d/Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-03-camara-aprova-regras-de-concorrencia-para-as-big-techs",
+      "data": "2026-12-03",
+      "editoria": "CONGRESSO",
+      "titulo": "Câmara aprova regras de concorrência para as big techs",
+      "resumo": "A Câmara dos Deputados aprovou nesta quinta-feira (3) o projeto de lei que cria regras de concorrência para os mercados digitais, dominados pelas grandes empresas de tecnologia. Foram 311 votos a favor, 160 contra e duas abstenções. O texto segue para o Senado.",
+      "texto": [
+        "A Câmara dos Deputados aprovou nesta quinta-feira (3) o projeto de lei que cria regras de concorrência para os mercados digitais, dominados pelas grandes empresas de tecnologia. Foram 311 votos a favor, 160 contra e duas abstenções. O texto segue para o Senado.",
+        "O PL 4675/2025 cria uma superintendência especial no Cade para fiscalizar o setor. O órgão poderá apontar plataformas de relevância sistêmica e definir obrigações especiais para elas. Segundo estudo do Ministério da Fazenda, as empresas brasileiras que vendem pelas big techs podem economizar até R$ 50,6 bilhões."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-big-techs.jpg",
+      "credito_foto": "Plenário da Câmara (arquivo). Lula Marques/Agência Brasil"
+    },
+    {
+      "id": "2026-12-03-operacao-contra-pirataria-digital-bloqueia-mais-de-2-7-mil-s",
+      "data": "2026-12-03",
+      "editoria": "SEGURANÇA",
+      "titulo": "Operação contra pirataria digital bloqueia mais de 2,7 mil sites",
+      "resumo": "A nona fase da Operação 404, contra a pirataria digital, já bloqueou mais de 2,7 mil sites e domínios, 34 perfis em redes sociais e 17 aplicativos, além de derrubar 4.209 grupos, canais e bots do Telegram. A ação tem apoio de 11 países e 14 polícias civis e, no Brasil, é coordenada pela Secretaria Nacional de Segurança Pública.",
+      "texto": [
+        "A nona fase da Operação 404, contra a pirataria digital, já bloqueou mais de 2,7 mil sites e domínios, 34 perfis em redes sociais e 17 aplicativos, além de derrubar 4.209 grupos, canais e bots do Telegram. A ação tem apoio de 11 países e 14 polícias civis e, no Brasil, é coordenada pela Secretaria Nacional de Segurança Pública.",
+        "Foram cumpridos 90 mandados de busca e apreensão. Duas pessoas foram presas na Argentina e uma no Equador. Desde a fase anterior, mais de 24 mil sites ilegais foram bloqueados no país, com apoio da Ancine e da Anatel."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-internacional-ataca-pirataria-digital-em-11-paises",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-operacao-404.jpg",
+      "credito_foto": "Policiais na Operação 404. Polícia Civil/Divulgação"
+    },
+    {
       "id": "2026-12-02-ultima-rodada-do-brasileirao-inter-precisa-vencer-o-cruzeiro",
       "data": "2026-12-02",
       "editoria": "FUTEBOL",
