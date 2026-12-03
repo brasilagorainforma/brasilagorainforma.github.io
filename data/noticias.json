@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-03-brasileirao-termina-com-inter-e-botafogo-rebaixados-para-a-s",
+      "data": "2026-12-03",
+      "editoria": "FUTEBOL",
+      "titulo": "Brasileirão termina com Inter e Botafogo rebaixados para a Série B",
+      "resumo": "A última rodada do Campeonato Brasileiro decretou a queda de Botafogo e Internacional para a Série B. O Botafogo perdeu do Santos por 4 a 0 na Vila Belmiro e foi ultrapassado pelo Grêmio, que venceu o Mirassol por 1 a 0. O Inter perdeu do Cruzeiro por 3 a 2 no Mineirão e terminou em 18º, com 42 pontos.",
+      "texto": [
+        "A última rodada do Campeonato Brasileiro decretou a queda de Botafogo e Internacional para a Série B. O Botafogo perdeu do Santos por 4 a 0 na Vila Belmiro e foi ultrapassado pelo Grêmio, que venceu o Mirassol por 1 a 0. O Inter perdeu do Cruzeiro por 3 a 2 no Mineirão e terminou em 18º, com 42 pontos.",
+        "Grêmio e Mirassol se salvaram com 44 pontos. Botafogo e Inter se juntam a Remo e Chapecoense na Série B de 2027. Sobem para a Série A Novorizontino, Juventude, Vila Nova e Fortaleza. É o quarto rebaixamento da história do Botafogo, dois anos depois dos títulos da Libertadores e do Brasileirão."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-28-mineirao.jpg",
+      "credito_foto": "Mineirão, em Belo Horizonte (imagem ilustrativa). Rodrigo Lima/Portal da Copa, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-03-rebeca-andrade-ganha-o-premio-brasil-olimpico-pela-5a-vez-e",
+      "data": "2026-12-03",
+      "editoria": "ESPORTE",
+      "titulo": "Rebeca Andrade ganha o Prêmio Brasil Olímpico pela 5ª vez e vira a maior vencedora",
+      "resumo": "Rebeca Andrade e Lucas Pinheiro Braathen foram eleitos os melhores atletas do Brasil em 2026 no Prêmio Brasil Olímpico, entregue na noite desta quarta-feira (2) na Cidade das Artes, no Rio. Rebeca venceu pela quinta vez e passou Isaquias Queiroz como maior ganhadora do prêmio.",
+      "texto": [
+        "Rebeca Andrade e Lucas Pinheiro Braathen foram eleitos os melhores atletas do Brasil em 2026 no Prêmio Brasil Olímpico, entregue na noite desta quarta-feira (2) na Cidade das Artes, no Rio. Rebeca venceu pela quinta vez e passou Isaquias Queiroz como maior ganhadora do prêmio.",
+        "A ginasta foi tricampeã mundial do salto em Roterdã. Lucas, nascido em Oslo e filho de brasileira, deu ao Brasil a primeira medalha da história em Olimpíada de Inverno, com o ouro no slalom gigante em Milão-Cortina."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/maior-vencedora-rebeca-andrade-e-penta-no-premio-brasil-olimpico",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-rebeca-premio.jpg",
+      "credito_foto": "Rebeca Andrade com o troféu do Prêmio Brasil Olímpico. Alexandre Loureiro/COB"
+    },
+    {
+      "id": "2026-12-03-saque-aniversario-do-fgts-2027-pagamentos-comecam-em-4-de-ja",
+      "data": "2026-12-03",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Saque-aniversário do FGTS 2027: pagamentos começam em 4 de janeiro",
+      "resumo": "A Caixa divulgou o calendário do saque-aniversário do FGTS de 2027. Os pagamentos começam em 4 de janeiro, para os nascidos em janeiro, e seguem até fevereiro de 2028. O prazo para sacar começa no primeiro dia útil do mês de aniversário e termina no último dia útil do segundo mês seguinte.",
+      "texto": [
+        "A Caixa divulgou o calendário do saque-aniversário do FGTS de 2027. Os pagamentos começam em 4 de janeiro, para os nascidos em janeiro, e seguem até fevereiro de 2028. O prazo para sacar começa no primeiro dia útil do mês de aniversário e termina no último dia útil do segundo mês seguinte.",
+        "Quem ainda não aderiu pode optar durante o mês de aniversário e receber em até cinco dias úteis. O valor depende da soma dos saldos de todas as contas do trabalhador, com uma alíquota e uma parcela fixa por faixa de saldo."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saque-aniversario-fgts-2027-veja-calendario-completo-e-valores",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-fgts.jpg",
+      "credito_foto": "Aplicativo do FGTS (arquivo). Joédson Alves/Agência Brasil"
+    },
+    {
+      "id": "2026-12-03-brasil-e-franca-lancam-parceria-contra-o-trafico-de-pessoas",
+      "data": "2026-12-03",
+      "editoria": "BRASIL",
+      "titulo": "Brasil e França lançam parceria contra o tráfico de pessoas",
+      "resumo": "Os governos do Brasil e da França lançaram nesta quarta-feira (2), em Brasília, uma parceria para combater o tráfico internacional de pessoas, com o Ministério da Justiça e a agência francesa Expertise France. O projeto vale até junho de 2028.",
+      "texto": [
+        "Os governos do Brasil e da França lançaram nesta quarta-feira (2), em Brasília, uma parceria para combater o tráfico internacional de pessoas, com o Ministério da Justiça e a agência francesa Expertise France. O projeto vale até junho de 2028.",
+        "As ações serão no Amapá, por causa da fronteira com a Guiana Francesa, no Pará, por causa do garimpo, e em São Paulo, onde fica o Aeroporto de Guarulhos. Denúncias podem ser feitas pelo Disque 100."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-e-franca-anunciam-parceria-contra-trafico-de-pessoas",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-trafico-pessoas.jpg",
+      "credito_foto": "Passageiros em aeroporto (arquivo). Marcelo Camargo/Agência Brasil"
+    },
+    {
       "id": "2026-12-02-ultima-rodada-do-brasileirao-inter-precisa-vencer-o-cruzeiro",
       "data": "2026-12-02",
       "editoria": "FUTEBOL",
