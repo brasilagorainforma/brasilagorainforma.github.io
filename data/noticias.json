@@ -65,6 +65,55 @@
       "credito_foto": "Prédio da Receita Federal (arquivo). Marcelo Camargo/Agência Brasil"
     },
     {
+      "id": "2026-12-04-ibge-em-dez-anos-brasil-ficou-mais-feminino-urbano-e-envelhe",
+      "data": "2026-12-04",
+      "editoria": "BRASIL",
+      "titulo": "IBGE: em dez anos, Brasil ficou mais feminino, urbano e envelhecido",
+      "resumo": "Entre 2015 e 2025, a população brasileira ficou mais feminina, mais urbana, mais envelhecida e mais identificada com a raça preta, segundo a Síntese de Indicadores Sociais 2026, divulgada nesta sexta-feira (4) pelo IBGE.",
+      "texto": [
+        "Entre 2015 e 2025, a população brasileira ficou mais feminina, mais urbana, mais envelhecida e mais identificada com a raça preta, segundo a Síntese de Indicadores Sociais 2026, divulgada nesta sexta-feira (4) pelo IBGE.",
+        "Em 2025, as mulheres eram 51,2% da população, reflexo da maior longevidade feminina. Só 12,1% dos brasileiros viviam em áreas rurais, contra 14,9% em 2015. A fatia de pessoas com mais de 60 anos passou de 12,3% para 16,6%, uma alta de 35%.",
+        "Rio de Janeiro (97,8%), Distrito Federal (97,2%) e São Paulo (96,4%) são os mais urbanizados; o Piauí (68,9%) é o menos."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/em-dez-anos-brasil-se-tornou-mais-feminino-urbano-e-envelhecido",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-04-ibge-sis.jpg",
+      "credito_foto": "Movimento em rua de comércio popular (arquivo). Tomaz Silva/Agência Brasil"
+    },
+    {
+      "id": "2026-12-04-golpes-digitais-custaram-ate-r-57-8-bilhoes-ao-pais-em-um-an",
+      "data": "2026-12-04",
+      "editoria": "GOLPES",
+      "titulo": "Golpes digitais custaram até R$ 57,8 bilhões ao país em um ano",
+      "resumo": "Os crimes digitais causaram perdas de até R$ 57,8 bilhões à economia brasileira em 12 meses, somando prejuízos de empresas e consumidores. O dado é da segunda edição do estudo Cibercrime no Brasil, do Instituto Nacional de Combate ao Cibercrime e Terrorismo (INCC), lançado nesta sexta-feira (4).",
+      "texto": [
+        "Os crimes digitais causaram perdas de até R$ 57,8 bilhões à economia brasileira em 12 meses, somando prejuízos de empresas e consumidores. O dado é da segunda edição do estudo Cibercrime no Brasil, do Instituto Nacional de Combate ao Cibercrime e Terrorismo (INCC), lançado nesta sexta-feira (4).",
+        "Segundo o levantamento, até R$ 45,8 bilhões correspondem a perdas de empresas e R$ 16,2 bilhões ao que os brasileiros deixaram de consumir por causa de golpes virtuais. Os dois valores vêm de métodos diferentes e não devem ser somados."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-04-cibercrime.jpg",
+      "credito_foto": "Pessoa usando celular (imagem ilustrativa). Joedson Alves/Agência Brasil"
+    },
+    {
+      "id": "2026-12-04-enamed-resultados-individuais-saem-nesta-sexta",
+      "data": "2026-12-04",
+      "editoria": "EDUCAÇÃO",
+      "titulo": "Enamed: resultados individuais saem nesta sexta",
+      "resumo": "O Inep divulga nesta sexta-feira (4) os resultados individuais finais e o gabarito definitivo da segunda edição do Exame Nacional de Avaliação da Formação Médica (Enamed), aplicado em 13 de setembro aos concluintes de medicina. A nota aparece no Sistema Enamed.",
+      "texto": [
+        "O Inep divulga nesta sexta-feira (4) os resultados individuais finais e o gabarito definitivo da segunda edição do Exame Nacional de Avaliação da Formação Médica (Enamed), aplicado em 13 de setembro aos concluintes de medicina. A nota aparece no Sistema Enamed.",
+        "A edição teve 152,9 mil inscritos, mais de 58% acima do ano anterior, com a inclusão dos estudantes do 4º ano. Para eles, o resultado final sai a partir de 12 de janeiro de 2027, em boletim de desempenho."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-04-enamed.jpg",
+      "credito_foto": "Estudantes de medicina em dia de prova (arquivo). Marcelo Camargo/Agência Brasil"
+    },
+    {
       "id": "2026-12-03-brasileirao-termina-com-inter-e-botafogo-rebaixados-para-a-s",
       "data": "2026-12-03",
       "editoria": "FUTEBOL",
