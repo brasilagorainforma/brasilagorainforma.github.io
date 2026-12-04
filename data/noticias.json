@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-04-incendio-destroi-supermercado-em-belo-horizonte",
+      "data": "2026-12-04",
+      "editoria": "BRASIL",
+      "titulo": "Incêndio destrói supermercado em Belo Horizonte",
+      "resumo": "Um incêndio de grandes proporções atingiu um supermercado no bairro Santa Efigênia, em Belo Horizonte, na tarde de quinta-feira (3). Segundo o Corpo de Bombeiros, o fogo começou por volta das 13h em uma academia que funcionava no mesmo prédio e se espalhou para o supermercado.",
+      "texto": [
+        "Um incêndio de grandes proporções atingiu um supermercado no bairro Santa Efigênia, em Belo Horizonte, na tarde de quinta-feira (3). Segundo o Corpo de Bombeiros, o fogo começou por volta das 13h em uma academia que funcionava no mesmo prédio e se espalhou para o supermercado.",
+        "Pelo menos três pessoas foram levadas ao hospital por inalação de fumaça, e não houve registro de mortes. Dez viaturas dos bombeiros foram mobilizadas, e parte do teto do prédio cedeu. As causas do incêndio são investigadas."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-de-grandes-proporcoes-destroi-supermercado-em-belo-horizonte",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-04-incendio-bh.jpg",
+      "credito_foto": "Incêndio no supermercado em Belo Horizonte. Corpo de Bombeiros Militar de Minas Gerais"
+    },
+    {
+      "id": "2026-12-04-novo-ministerio-da-seguranca-publica-fica-com-pf-e-prf",
+      "data": "2026-12-04",
+      "editoria": "SEGURANÇA",
+      "titulo": "Novo Ministério da Segurança Pública fica com PF e PRF",
+      "resumo": "Com a criação do Ministério da Segurança Pública, assinada na quinta-feira (3) pelo presidente Luiz Inácio Lula da Silva, as polícias Federal, Rodoviária Federal e Penal Federal saem do Ministério da Justiça e passam para a nova pasta, comandada pelo vice-presidente Geraldo Alckmin. A Abin vai para o Ministério da Justiça.",
+      "texto": [
+        "Com a criação do Ministério da Segurança Pública, assinada na quinta-feira (3) pelo presidente Luiz Inácio Lula da Silva, as polícias Federal, Rodoviária Federal e Penal Federal saem do Ministério da Justiça e passam para a nova pasta, comandada pelo vice-presidente Geraldo Alckmin. A Abin vai para o Ministério da Justiça.",
+        "O novo ministério vai coordenar, com estados e municípios, o combate ao crime organizado, aos crimes violentos, ao tráfico de drogas e aos crimes cibernéticos. Também vai definir parâmetros nacionais para a formação das polícias municipais e diretrizes de proteção a agentes que enfrentam facções e milícias."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-04-ministerio-seg.jpg",
+      "credito_foto": "Agentes da Polícia Federal (arquivo). Rafa Neddermeyer/Agência Brasil"
+    },
+    {
+      "id": "2026-12-04-dolar-sobe-1-77-e-fecha-a-r-5-68",
+      "data": "2026-12-04",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Dólar sobe 1,77% e fecha a R$ 5,68",
+      "resumo": "O dólar à vista fechou a quinta-feira (3) em alta de 1,77%, cotado a R$ 5,686, na máxima do dia. A moeda acumula alta de 3,10% na semana e de 3,46% em 2026. O Ibovespa caiu pouco mais de 1% e ficou abaixo dos 171 mil pontos.",
+      "texto": [
+        "O dólar à vista fechou a quinta-feira (3) em alta de 1,77%, cotado a R$ 5,686, na máxima do dia. A moeda acumula alta de 3,10% na semana e de 3,46% em 2026. O Ibovespa caiu pouco mais de 1% e ficou abaixo dos 171 mil pontos.",
+        "Segundo a Agência Brasil, a pressão sobre o câmbio aumentou à tarde, com notícias sobre as discussões do novo pacote de ajuste fiscal. O fortalecimento do dólar no exterior e as expectativas sobre os juros nos Estados Unidos também pesaram."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-03-bolsa-familia.jpg",
+      "credito_foto": "Notas e moedas de real (imagem ilustrativa). Rafa Neddermeyer/Agência Brasil"
+    },
+    {
+      "id": "2026-12-04-cigarro-contrabandeado-vai-virar-adubo-no-espirito-santo",
+      "data": "2026-12-04",
+      "editoria": "SERVIÇO",
+      "titulo": "Cigarro contrabandeado vai virar adubo no Espírito Santo",
+      "resumo": "Os cigarros apreendidos pela Receita Federal no Espírito Santo vão virar fertilizante para plantações e pesquisa agrícola. Só em 2026, foram apreendidos no estado mais de 488 mil maços, avaliados em cerca de R$ 3,2 milhões.",
+      "texto": [
+        "Os cigarros apreendidos pela Receita Federal no Espírito Santo vão virar fertilizante para plantações e pesquisa agrícola. Só em 2026, foram apreendidos no estado mais de 488 mil maços, avaliados em cerca de R$ 3,2 milhões.",
+        "Uma parceria entre a Receita, o governo capixaba e a Portocel comprou uma máquina que descaracteriza os cigarros. O material vai para compostagem no Instituto Federal do Espírito Santo, o Ifes. Hoje, os cigarros apreendidos no estado são enviados para fabricação de adubo em Bauru (SP)."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/cigarro-apreendido-pela-receita-federal-vai-virar-fertilizante",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-04-cigarro.jpg",
+      "credito_foto": "Prédio da Receita Federal (arquivo). Marcelo Camargo/Agência Brasil"
+    },
+    {
       "id": "2026-12-03-brasileirao-termina-com-inter-e-botafogo-rebaixados-para-a-s",
       "data": "2026-12-03",
       "editoria": "FUTEBOL",
