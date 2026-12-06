@@ -35,7 +35,7 @@
     {
       "id": "2026-12-06-tempestades-atingem-sudeste-centro-oeste-e-sul-ate-segunda-f",
       "data": "2026-12-06",
-      "editoria": "TEMPO",
+      "editoria": "CLIMA",
       "titulo": "Tempestades atingem Sudeste, Centro-Oeste e Sul até segunda-feira",
       "resumo": "O Instituto Nacional de Meteorologia (Inmet) prevê chuva forte e tempestades em várias regiões do país neste fim de semana e na segunda-feira (7), principalmente no Sul, no Sudeste e no sul do Centro-Oeste.",
       "texto": [
@@ -63,6 +63,54 @@
       "imagem": "",
       "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-06-mais-medicos.jpg",
       "credito_foto": "Médicos do programa (arquivo). Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-06-produtores-de-rondonia-apostam-na-ferrovia-transoceanica-par",
+      "data": "2026-12-06",
+      "editoria": "ECONOMIA",
+      "titulo": "Produtores de Rondônia apostam na ferrovia Transoceânica para exportar mais",
+      "resumo": "Rondônia tem cerca de 18 milhões de cabeças de gado, o maior rebanho da região Norte, e é o quinto maior exportador de carne do país. A possibilidade de a futura ferrovia Transoceânica passar pelo estado anima os produtores locais, mas preocupa ambientalistas.",
+      "texto": [
+        "Rondônia tem cerca de 18 milhões de cabeças de gado, o maior rebanho da região Norte, e é o quinto maior exportador de carne do país. A possibilidade de a futura ferrovia Transoceânica passar pelo estado anima os produtores locais, mas preocupa ambientalistas.",
+        "Em 2025, o estado exportou US$ 3 bilhões para mais de 100 países, apesar das dificuldades de transporte. Parte da produção sai pelos rios, e nos picos da safra de soja os caminhoneiros chegam a esperar dias para descarregar."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-06-rondonia-ferrovia.jpg",
+      "credito_foto": "Porto no Rio Madeira, em Rondônia. Rafa Neddermeyer/Agência Brasil"
+    },
+    {
+      "id": "2026-12-06-trem-do-samba-comeca-a-festa-com-shows-na-central-do-brasil",
+      "data": "2026-12-06",
+      "editoria": "CULTURA",
+      "titulo": "Trem do Samba começa a festa com shows na Central do Brasil, no Rio",
+      "resumo": "Shows de Marquinhos de Oswaldo Cruz e das velhas guardas da Vila Isabel, Salgueiro, Mangueira e Império Serrano abriram neste sábado (5), na estação Central do Brasil, no centro do Rio, as comemorações da 31ª edição do Trem do Samba, que celebra o Dia Nacional do Samba.",
+      "texto": [
+        "Shows de Marquinhos de Oswaldo Cruz e das velhas guardas da Vila Isabel, Salgueiro, Mangueira e Império Serrano abriram neste sábado (5), na estação Central do Brasil, no centro do Rio, as comemorações da 31ª edição do Trem do Samba, que celebra o Dia Nacional do Samba.",
+        "Os trens especiais saem da plataforma 2 da Central e seguem direto até Oswaldo Cruz, sem paradas, com rodas de samba durante a viagem."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/shows-na-central-do-brasil-iniciam-comemoracao-do-trem-do-samba",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-06-trem-do-samba.jpg",
+      "credito_foto": "Roda de samba no trem. Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-06-stf-pedido-de-vista-suspende-julgamento-sobre-escolas-civico",
+      "data": "2026-12-06",
+      "editoria": "EDUCAÇÃO",
+      "titulo": "STF: pedido de vista suspende julgamento sobre escolas cívico-militares em SP",
+      "resumo": "O julgamento no Supremo Tribunal Federal da ação que questiona a lei de São Paulo que criou o Programa Escola Cívico-Militar foi suspenso neste sábado (5), depois de um pedido de vista do ministro Alexandre de Moraes.",
+      "texto": [
+        "O julgamento no Supremo Tribunal Federal da ação que questiona a lei de São Paulo que criou o Programa Escola Cívico-Militar foi suspenso neste sábado (5), depois de um pedido de vista do ministro Alexandre de Moraes.",
+        "A ação, relatada pelo ministro Gilmar Mendes, foi proposta pelo PSOL e contesta a lei estadual que prevê policiais militares da reserva nas escolas estaduais para acompanhar atividades extracurriculares e a disciplina dos alunos. Ainda não há data para a retomada."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-06-stf-civico-militar.jpg",
+      "credito_foto": "Imagem ilustrativa (arquivo). Marcelo Camargo/Agência Brasil"
     },
     {
       "id": "2026-12-04-incendio-destroi-supermercado-em-belo-horizonte",
