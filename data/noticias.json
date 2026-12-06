@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-06-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
+      "data": "2026-12-06",
+      "editoria": "POLÍTICA",
+      "titulo": "Bolsonaro recebe alta após 16 dias internado em Brasília",
+      "resumo": "O ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, onde estava internado desde 20 de novembro por causa de uma obstrução intestinal e de uma pneumonia. Segundo nota do hospital, ele seguirá com acompanhamento médico em casa.",
+      "texto": [
+        "O ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, onde estava internado desde 20 de novembro por causa de uma obstrução intestinal e de uma pneumonia. Segundo nota do hospital, ele seguirá com acompanhamento médico em casa.",
+        "Bolsonaro foi internado depois de sentir fortes dores abdominais na casa onde cumpre prisão domiciliar. Três dias depois, exames identificaram uma pneumonia nos dois pulmões, o que prolongou a internação."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-06-bolsonaro-alta.jpg",
+      "credito_foto": "Fachada do Hospital DF Star, em Brasília (arquivo). Marcelo Camargo/Agência Brasil"
+    },
+    {
+      "id": "2026-12-06-lula-passa-por-dois-procedimentos-medicos-em-sao-paulo-e-vol",
+      "data": "2026-12-06",
+      "editoria": "POLÍTICA",
+      "titulo": "Lula passa por dois procedimentos médicos em São Paulo e volta à agenda na segunda",
+      "resumo": "O presidente Luiz Inácio Lula da Silva passou neste sábado (5), no Hospital Sírio-Libanês, em São Paulo, pela retirada de uma lesão de pele no braço direito e por uma cirurgia plástica nas pálpebras inferiores.",
+      "texto": [
+        "O presidente Luiz Inácio Lula da Silva passou neste sábado (5), no Hospital Sírio-Libanês, em São Paulo, pela retirada de uma lesão de pele no braço direito e por uma cirurgia plástica nas pálpebras inferiores.",
+        "Segundo o boletim médico, os procedimentos ocorreram sem intercorrências. A previsão é que o presidente retome as atividades normais na segunda-feira (7)."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-06-lula.jpg",
+      "credito_foto": "Presidente Lula (arquivo). Agência Brasil"
+    },
+    {
+      "id": "2026-12-06-tempestades-atingem-sudeste-centro-oeste-e-sul-ate-segunda-f",
+      "data": "2026-12-06",
+      "editoria": "TEMPO",
+      "titulo": "Tempestades atingem Sudeste, Centro-Oeste e Sul até segunda-feira",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) prevê chuva forte e tempestades em várias regiões do país neste fim de semana e na segunda-feira (7), principalmente no Sul, no Sudeste e no sul do Centro-Oeste.",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) prevê chuva forte e tempestades em várias regiões do país neste fim de semana e na segunda-feira (7), principalmente no Sul, no Sudeste e no sul do Centro-Oeste.",
+        "O Inmet pede atenção especial no Sudeste, onde algumas áreas já acumularam muita chuva nos últimos dias, o que aumenta o risco de alagamentos, enxurradas e deslizamentos. No Sul, as tempestades devem ganhar força a partir deste domingo (6)."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-06-tempestades.jpg",
+      "credito_foto": "Chuva no Rio de Janeiro (arquivo). Tânia Rêgo/Agência Brasil"
+    },
+    {
+      "id": "2026-12-06-mais-medicos-especialistas-passa-da-meta-e-chega-a-2-036-pro",
+      "data": "2026-12-06",
+      "editoria": "SAÚDE",
+      "titulo": "Mais Médicos Especialistas passa da meta e chega a 2.036 profissionais no SUS",
+      "resumo": "O projeto Mais Médicos Especialistas chegou a 2.036 profissionais trabalhando em 730 unidades do SUS em regiões com falta de atendimento, em 425 municípios de todos os estados e do Distrito Federal.",
+      "texto": [
+        "O projeto Mais Médicos Especialistas chegou a 2.036 profissionais trabalhando em 730 unidades do SUS em regiões com falta de atendimento, em 425 municípios de todos os estados e do Distrito Federal.",
+        "O número foi alcançado depois da terceira chamada pública e superou a meta de fechar 2026 com 2 mil médicos especialistas. Segundo o Ministério da Saúde, o projeto amplia o atendimento especializado e incentiva os médicos a permanecerem no interior."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sus-mais-medicos-especialistas-supera-meta-e-chega-2036-contratos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-06-mais-medicos.jpg",
+      "credito_foto": "Médicos do programa (arquivo). Fernando Frazão/Agência Brasil"
+    },
+    {
       "id": "2026-12-04-incendio-destroi-supermercado-em-belo-horizonte",
       "data": "2026-12-04",
       "editoria": "BRASIL",
