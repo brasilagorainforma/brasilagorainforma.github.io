@@ -1,6 +1,54 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-pesquisa-97-dos-apostadores-pararam-ou-reduziram-as-apostas",
+      "data": "2026-12-07",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Pesquisa: 97% dos apostadores pararam ou reduziram as apostas após a proibição das bets",
+      "resumo": "Cerca de 97% dos apostadores brasileiros pararam ou diminuíram as apostas depois da proibição das bets, segundo pesquisa nacional da Federação Brasileira das Redes Associativistas e Independentes de Farmácias (Febrafar). Do total, 30,8% pararam de vez, 66,2% reduziram e só 2,9% mantiveram ou aumentaram o jogo.",
+      "texto": [
+        "Cerca de 97% dos apostadores brasileiros pararam ou diminuíram as apostas depois da proibição das bets, segundo pesquisa nacional da Federação Brasileira das Redes Associativistas e Independentes de Farmácias (Febrafar). Do total, 30,8% pararam de vez, 66,2% reduziram e só 2,9% mantiveram ou aumentaram o jogo.",
+        "Entre os que pararam, 45,3% disseram que a proibição foi o incentivo. O gasto também caiu: a fatia de quem apostava mais de R$ 300 por mês passou de 29,1% antes da medida para 3,9% depois."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-07-apostas-bets.jpg",
+      "credito_foto": "Site de apostas bloqueado (arquivo). Joédson Alves/Agência Brasil"
+    },
+    {
+      "id": "2026-12-07-amazonas-detalha-ao-stf-acoes-contra-incendios-e-contesta-re",
+      "data": "2026-12-07",
+      "editoria": "MEIO AMBIENTE",
+      "titulo": "Amazonas detalha ao STF ações contra incêndios e contesta responsabilidade pela fumaça",
+      "resumo": "O governo do Amazonas enviou ao Supremo Tribunal Federal uma manifestação com o detalhamento das ações contra os incêndios florestais e de proteção à população afetada pela fumaça. O documento responde a um questionamento do ministro Flávio Dino.",
+      "texto": [
+        "O governo do Amazonas enviou ao Supremo Tribunal Federal uma manifestação com o detalhamento das ações contra os incêndios florestais e de proteção à população afetada pela fumaça. O documento responde a um questionamento do ministro Flávio Dino.",
+        "Na peça, a Procuradoria-Geral do Estado contesta que a persistência da fumaça seja atribuída ao Amazonas. Segundo o governo estadual, um estudo técnico apontou que nove das 12 trajetórias de massas de ar analisadas entre 22 e 25 de novembro passaram pelo território paraense."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-07-fumaca-amazonia.jpg",
+      "credito_foto": "Fumaça de queimadas em Santarém, no Pará (arquivo). Agência Santarém/Divulgação"
+    },
+    {
+      "id": "2026-12-07-ferrovia-transoceanica-vai-ligar-ilheus-ba-ao-porto-de-chanc",
+      "data": "2026-12-07",
+      "editoria": "ECONOMIA",
+      "titulo": "Ferrovia Transoceânica vai ligar Ilhéus (BA) ao porto de Chancay, no Peru",
+      "resumo": "A Ferrovia Transoceânica deverá ligar por terra os oceanos Atlântico e Pacífico, de Ilhéus, na Bahia, até o porto de Chancay, no Peru. A expectativa do governo é reduzir o custo do transporte de cargas, hoje feito principalmente por rodovias.",
+      "texto": [
+        "A Ferrovia Transoceânica deverá ligar por terra os oceanos Atlântico e Pacífico, de Ilhéus, na Bahia, até o porto de Chancay, no Peru. A expectativa do governo é reduzir o custo do transporte de cargas, hoje feito principalmente por rodovias.",
+        "A primeira fase, que está sendo colocada em concessão, liga Ilhéus a Lucas do Rio Verde (MT). O traçado prevê mais de mil quilômetros na Bahia e passa por Goiás, Mato Grosso, Rondônia e Acre antes de cruzar a fronteira peruana. O trecho dos Andes é considerado o maior desafio de engenharia."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-07-porto-chancay.jpg",
+      "credito_foto": "Porto de Chancay, no Peru. Marcos Vicentti/Secom"
+    },
+    {
       "id": "2026-12-06-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
       "data": "2026-12-06",
       "editoria": "POLÍTICA",
