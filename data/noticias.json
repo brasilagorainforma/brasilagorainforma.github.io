@@ -65,6 +65,54 @@
       "credito_foto": "Anúncio do pacote fiscal, em Brasília. Gabriela Pires/MPO"
     },
     {
+      "id": "2026-12-08-brasil-abre-mais-portas-a-jovens-sem-experiencia-do-que-a-me",
+      "data": "2026-12-08",
+      "editoria": "EMPREGO",
+      "titulo": "Brasil abre mais portas a jovens sem experiência do que a média da América Latina",
+      "resumo": "No Brasil, 27% das empresas ouvidas pela pesquisa Jovens Talentos e Empresas, edição 2026, oferecem vagas a jovens sem experiência. A média da América Latina é de 17,9%. Entre as vagas oferecidas no país, 79,7% são empregos estruturados ou permanentes, contra 71,6% na região.",
+      "texto": [
+        "No Brasil, 27% das empresas ouvidas pela pesquisa Jovens Talentos e Empresas, edição 2026, oferecem vagas a jovens sem experiência. A média da América Latina é de 17,9%. Entre as vagas oferecidas no país, 79,7% são empregos estruturados ou permanentes, contra 71,6% na região.",
+        "A pesquisa, da Junior Achievement Americas e do ManpowerGroup, ouviu 7.465 jovens e 641 empregadores em países da América Latina e do Caribe. Na faixa de 18 a 21 anos, 52,6% das empresas brasileiras contratam sem experiência prévia; o índice cai para 23% entre 26 e 29 anos."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-08-jovens-emprego.jpg",
+      "credito_foto": "Alunos de curso técnico do Instituto Federal de Brasília. Frame Caminhos da Reportagem/TV Brasil"
+    },
+    {
+      "id": "2026-12-08-lei-amplia-renegociacao-de-dividas-de-produtores-rurais-com",
+      "data": "2026-12-08",
+      "editoria": "ECONOMIA",
+      "titulo": "Lei amplia renegociação de dívidas de produtores rurais com juros de 5% a 12% ao ano",
+      "resumo": "Produtores rurais e cooperativas que tiveram perdas de safra ou queda de renda poderão contratar novas linhas de crédito para renegociar dívidas, com juros entre 5% e 12% ao ano, segundo a Lei nº 15.577/2026. A medida busca reduzir o impacto de secas, enchentes, geadas, vendavais e da queda de preços.",
+      "texto": [
+        "Produtores rurais e cooperativas que tiveram perdas de safra ou queda de renda poderão contratar novas linhas de crédito para renegociar dívidas, com juros entre 5% e 12% ao ano, segundo a Lei nº 15.577/2026. A medida busca reduzir o impacto de secas, enchentes, geadas, vendavais e da queda de preços.",
+        "Podem ser beneficiados os que registraram perdas em pelo menos duas safras entre 2019 e 2025, com redução mínima de 30% da renda esperada (25% nas áreas da Sudam, Sudene e Sudeco), comprovada por laudo técnico. O prazo de pagamento é de até oito anos, com dois anos de carência."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-08-divida-rural.jpg",
+      "credito_foto": "Imagem ilustrativa: colheita de soja. Roosevelt Pinheiro/ABr / Wikimedia Commons (CC BY 3.0 BR)"
+    },
+    {
+      "id": "2026-12-08-ministerio-das-mulheres-lanca-guia-contra-a-misoginia-nas-re",
+      "data": "2026-12-08",
+      "editoria": "BRASIL",
+      "titulo": "Ministério das Mulheres lança guia contra a misoginia nas redes sociais",
+      "resumo": "O Ministério das Mulheres lançou a cartilha Machosfera em Pauta: Guia de Comunicação sobre Misoginia nas Redes, voltada a jornalistas, comunicadores e produtores de conteúdo. O objetivo é evitar que discursos de ódio contra mulheres sejam amplificados.",
+      "texto": [
+        "O Ministério das Mulheres lançou a cartilha Machosfera em Pauta: Guia de Comunicação sobre Misoginia nas Redes, voltada a jornalistas, comunicadores e produtores de conteúdo. O objetivo é evitar que discursos de ódio contra mulheres sejam amplificados.",
+        "O guia traz orientações sobre contextualização, uso de fontes confiáveis, cuidado com a exposição das vítimas e como evitar abordagens sensacionalistas. O lançamento faz parte da campanha 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ministerio-das-mulheres-lanca-guia-contra-misoginia-nas-redes-sociais",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-08-guia-misoginia.jpg",
+      "credito_foto": "Ato contra a misoginia. Tomaz Silva/Agência Brasil"
+    },
+    {
       "id": "2026-12-07-pesquisa-97-dos-apostadores-pararam-ou-reduziram-as-apostas",
       "data": "2026-12-07",
       "editoria": "SEU DINHEIRO",
