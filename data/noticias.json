@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-forca-nacional-do-sus-reforca-atendimento-a-indigenas-atingi",
+      "data": "2026-12-08",
+      "editoria": "SAÚDE",
+      "titulo": "Força Nacional do SUS reforça atendimento a indígenas atingidos por queimadas no Pará",
+      "resumo": "A Força Nacional do SUS, em parceria com a Secretaria de Saúde Indígena (Sesai), vai reforçar a assistência às populações indígenas afetadas pela estiagem e pelas queimadas no oeste do Pará. A ação amplia o atendimento a 28 aldeias, onde vivem 2.928 indígenas.",
+      "texto": [
+        "A Força Nacional do SUS, em parceria com a Secretaria de Saúde Indígena (Sesai), vai reforçar a assistência às populações indígenas afetadas pela estiagem e pelas queimadas no oeste do Pará. A ação amplia o atendimento a 28 aldeias, onde vivem 2.928 indígenas.",
+        "A primeira etapa começou na segunda-feira (7) e vai até 21 de dezembro, nos territórios do Rio Maró e do Arapiuns. A segunda vai de 5 a 19 de janeiro de 2027, na região do Rio Tapajós. O trabalho é integrado ao Distrito Sanitário Especial Indígena Guamá-Tocantins."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/forca-nacional-do-sus-reforca-atendimento-atingidos-por-incendios",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-08-fn-sus-para.jpg",
+      "credito_foto": "Equipe da Força Nacional do SUS. Ministério da Saúde/Divulgação"
+    },
+    {
+      "id": "2026-12-08-negros-sao-53-dos-servidores-publicos-mas-so-26-9-entre-os-q",
+      "data": "2026-12-08",
+      "editoria": "BRASIL",
+      "titulo": "Negros são 53% dos servidores públicos, mas só 26,9% entre os que ganham mais",
+      "resumo": "Pretos e pardos são maioria no serviço público desde 2018 e chegaram a 53% dos servidores em 2026, mas representam apenas 26,9% de quem recebe mais de 20 salários mínimos. Os dados são de um estudo da organização República.org, lançado na segunda-feira (7), com base na Pnad Contínua.",
+      "texto": [
+        "Pretos e pardos são maioria no serviço público desde 2018 e chegaram a 53% dos servidores em 2026, mas representam apenas 26,9% de quem recebe mais de 20 salários mínimos. Os dados são de um estudo da organização República.org, lançado na segunda-feira (7), com base na Pnad Contínua.",
+        "Segundo o levantamento, pretos e pardos somam 55,5% da população brasileira, mas ainda têm menor acesso às funções de melhor remuneração no funcionalismo."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-08-negros-servico-publico.jpg",
+      "credito_foto": "Servidor da saúde em atendimento (arquivo). Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-08-carnaval-2027-embratur-vai-repassar-r-1-milhao-a-cada-escola",
+      "data": "2026-12-08",
+      "editoria": "CULTURA",
+      "titulo": "Carnaval 2027: Embratur vai repassar R$ 1 milhão a cada escola do Grupo Especial do Rio",
+      "resumo": "A Liga Independente das Escolas de Samba do Rio (Liesa) e a Embratur assinaram na segunda-feira (7), na Cidade do Samba, um termo de cooperação que prevê o repasse de R$ 12 milhões do governo federal para os desfiles do Rio Carnaval 2027.",
+      "texto": [
+        "A Liga Independente das Escolas de Samba do Rio (Liesa) e a Embratur assinaram na segunda-feira (7), na Cidade do Samba, um termo de cooperação que prevê o repasse de R$ 12 milhões do governo federal para os desfiles do Rio Carnaval 2027.",
+        "O valor será dividido igualmente entre as 12 escolas do Grupo Especial: R$ 1 milhão para cada uma. O acordo renova, nos mesmos moldes e valores, a parceria feita para o carnaval de 2026, e os repasses ficarão a cargo da própria Liesa."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/rio-embratur-repassara-r-12-milhoes-para-escolas-do-grupo-especial",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-08-embratur-samba.jpg",
+      "credito_foto": "Assinatura do acordo na Cidade do Samba, no Rio. Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-08-pacote-fiscal-preve-fundo-de-ate-r-35-bilhoes-para-obras-e-i",
+      "data": "2026-12-08",
+      "editoria": "ECONOMIA",
+      "titulo": "Pacote fiscal prevê fundo de até R$ 35 bilhões para obras e investimentos em 2027",
+      "resumo": "O governo pretende destinar metade dos recursos economizados com o corte de despesas a um fundo de investimento para projetos estruturantes. A outra metade vai para o resultado primário e a estabilização da dívida pública. A proposta faz parte do pacote fiscal apresentado na segunda-feira (7).",
+      "texto": [
+        "O governo pretende destinar metade dos recursos economizados com o corte de despesas a um fundo de investimento para projetos estruturantes. A outra metade vai para o resultado primário e a estabilização da dívida pública. A proposta faz parte do pacote fiscal apresentado na segunda-feira (7).",
+        "O fundo terá natureza privada e poderá receber até R$ 35 bilhões em 2027, usados só em despesas de capital, como obras de infraestrutura. A meta é elevar a taxa de investimento do país de 16,8% para 20% do PIB."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-07-pacote-fiscal.jpg",
+      "credito_foto": "Anúncio do pacote fiscal, em Brasília. Gabriela Pires/MPO"
+    },
+    {
       "id": "2026-12-07-pesquisa-97-dos-apostadores-pararam-ou-reduziram-as-apostas",
       "data": "2026-12-07",
       "editoria": "SEU DINHEIRO",
