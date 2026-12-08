@@ -177,6 +177,54 @@
       "credito_foto": "Entrega da carta de intenção dos Panda Bonds, em Pequim, em junho. Divulgação/MF"
     },
     {
+      "id": "2026-12-08-superficie-de-agua-do-brasil-fica-abaixo-da-media-em-todos-o",
+      "data": "2026-12-08",
+      "editoria": "MEIO AMBIENTE",
+      "titulo": "Superfície de água do Brasil fica abaixo da média em todos os meses de 2026",
+      "resumo": "A superfície coberta por água no Brasil ficou abaixo da média histórica em todos os meses de janeiro a outubro de 2026, segundo o Monitor da Água, plataforma lançada nesta terça-feira (8) pelo MapBiomas. A área variou entre 16,2 milhões de hectares, em outubro, e 19,6 milhões de hectares, em maio.",
+      "texto": [
+        "A superfície coberta por água no Brasil ficou abaixo da média histórica em todos os meses de janeiro a outubro de 2026, segundo o Monitor da Água, plataforma lançada nesta terça-feira (8) pelo MapBiomas. A área variou entre 16,2 milhões de hectares, em outubro, e 19,6 milhões de hectares, em maio.",
+        "Na comparação com a média medida desde 2019, a superfície ficou entre 0,9% (outubro) e 3,3% (janeiro) abaixo do normal. A plataforma, ainda em versão beta, acompanha mês a mês rios, lagos e reservatórios em todos os biomas do país."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-registra-superficie-da-agua-abaixo-da-media-em-dez-meses-de-2026",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-08-superficie-agua.jpg",
+      "credito_foto": "Reserva de Desenvolvimento Sustentável no norte de Minas Gerais. ICMBio/Divulgação"
+    },
+    {
+      "id": "2026-12-08-em-cuba-padilha-discute-parceria-para-vacina-de-mrna-contra",
+      "data": "2026-12-08",
+      "editoria": "SAÚDE",
+      "titulo": "Em Cuba, Padilha discute parceria para vacina de mRNA contra o câncer",
+      "resumo": "O ministro da Saúde, Alexandre Padilha, está em Havana para discutir uma parceria entre a Fiocruz e uma instituição cubana para produzir lotes clínicos de uma candidata a vacina terapêutica de RNA mensageiro (mRNA) contra o câncer. Ele chegou na segunda-feira (7) para a reunião do Comitê Gestor Binacional Brasil-Cuba.",
+      "texto": [
+        "O ministro da Saúde, Alexandre Padilha, está em Havana para discutir uma parceria entre a Fiocruz e uma instituição cubana para produzir lotes clínicos de uma candidata a vacina terapêutica de RNA mensageiro (mRNA) contra o câncer. Ele chegou na segunda-feira (7) para a reunião do Comitê Gestor Binacional Brasil-Cuba.",
+        "Segundo o ministério, a ênfase no câncer responde ao cenário cubano, onde a incidência da doença cresceu cerca de 30% e é hoje a principal causa de morte prematura. Os cubanos também manifestaram interesse em parcerias com o Instituto Nacional de Câncer (Inca), que integra a missão."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-cuba-padilha-discute-proposta-de-vacina-contra-o-cancer",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-08-padilha-cuba.jpg",
+      "credito_foto": "Reunião da comitiva brasileira em Havana. João Risi/MS"
+    },
+    {
+      "id": "2026-12-08-ferramenta-gratuita-com-ia-ajuda-medicos-a-decidir-tratament",
+      "data": "2026-12-08",
+      "editoria": "SAÚDE",
+      "titulo": "Ferramenta gratuita com IA ajuda médicos a decidir tratamento do câncer de mama",
+      "resumo": "Uma calculadora com inteligência artificial, criada a partir de dados de pacientes brasileiras, ajuda médicos a avaliar se mulheres com câncer de mama em estágio inicial se beneficiam da quimioterapia após a cirurgia. A ferramenta foi desenvolvida pelo Grupo Brasileiro de Estudos do Câncer de Mama (GBECAM) com a startup Huna e é gratuita para médicos.",
+      "texto": [
+        "Uma calculadora com inteligência artificial, criada a partir de dados de pacientes brasileiras, ajuda médicos a avaliar se mulheres com câncer de mama em estágio inicial se beneficiam da quimioterapia após a cirurgia. A ferramenta foi desenvolvida pelo Grupo Brasileiro de Estudos do Câncer de Mama (GBECAM) com a startup Huna e é gratuita para médicos.",
+        "Com três informações do laudo da biópsia, a calculadora estima a chance de resultado de alto risco no teste genômico Oncotype DX, que analisa 21 genes, custa entre R$ 13,5 mil e R$ 22 mil e não está no SUS nem na maioria dos planos de saúde."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-08-ia-cancer-mama.jpg",
+      "credito_foto": "José Cruz/Agência Brasil (arquivo)"
+    },
+    {
       "id": "2026-12-07-pesquisa-97-dos-apostadores-pararam-ou-reduziram-as-apostas",
       "data": "2026-12-07",
       "editoria": "SEU DINHEIRO",
