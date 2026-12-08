@@ -306,6 +306,38 @@
       "credito_foto": "Site de apostas bloqueado (arquivo). Joédson Alves/Agência Brasil"
     },
     {
+      "id": "2026-12-07-pix-bate-recorde-e-passa-de-330-milhoes-de-transacoes-em-um",
+      "data": "2026-12-07",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Pix bate recorde e passa de 330 milhões de transações em um único dia",
+      "resumo": "O Pix bateu novo recorde na sexta-feira (4): pela primeira vez, o sistema de transferências instantâneas do Banco Central superou 330 milhões de transações em 24 horas. Foram 330,5 milhões de operações, que movimentaram R$ 188,2 bilhões.",
+      "texto": [
+        "O Pix bateu novo recorde na sexta-feira (4): pela primeira vez, o sistema de transferências instantâneas do Banco Central superou 330 milhões de transações em 24 horas. Foram 330,5 milhões de operações, que movimentaram R$ 188,2 bilhões.",
+        "O recorde anterior era de 6 de novembro, com 319,7 milhões de transações e R$ 180,5 bilhões movimentados. Segundo o BC, o resultado mostra a importância do Pix como infraestrutura digital pública para a economia do país."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-07-pix-recorde.jpg",
+      "credito_foto": "Pagamento por Pix (ilustrativa). Bruno Peres/Agência Brasil"
+    },
+    {
+      "id": "2026-12-07-dolar-cai-0-24-e-fecha-a-r-5-69-apos-anuncio-do-pacote-fisca",
+      "data": "2026-12-07",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Dólar cai 0,24% e fecha a R$ 5,69 após anúncio do pacote fiscal; bolsa recua",
+      "resumo": "O dólar fechou em leve queda nesta segunda-feira (7), cotado a R$ 5,694, recuo de 0,24%. Durante a manhã, a moeda chegou a cair mais de 1%, até a mínima de R$ 5,636, em meio à reação dos investidores ao pacote fiscal anunciado pelo governo.",
+      "texto": [
+        "O dólar fechou em leve queda nesta segunda-feira (7), cotado a R$ 5,694, recuo de 0,24%. Durante a manhã, a moeda chegou a cair mais de 1%, até a mínima de R$ 5,636, em meio à reação dos investidores ao pacote fiscal anunciado pelo governo.",
+        "O Ibovespa terminou o dia em baixa de 0,83%, aos 168,8 mil pontos, puxado pelas ações dos grandes bancos, após o anúncio de aumento de tributos para o setor financeiro. O petróleo caiu perto de 2% no mercado internacional."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-07-dolar-fechamento.jpg",
+      "credito_foto": "Notas de dólar (ilustrativa). Valter Campanato/Agência Brasil"
+    },
+    {
       "id": "2026-12-06-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
       "data": "2026-12-06",
       "editoria": "POLÍTICA",
