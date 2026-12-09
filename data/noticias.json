@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-camara-aprova-urgencia-para-projeto-do-pacote-fiscal-que-tax",
+      "data": "2026-12-09",
+      "editoria": "POLÍTICA",
+      "titulo": "Câmara aprova urgência para projeto do pacote fiscal que taxa big techs",
+      "resumo": "A Câmara dos Deputados aprovou na noite desta terça-feira (8) o regime de urgência para o projeto de lei 6155/2026, que faz parte do pacote fiscal do governo. Foram 318 votos a favor e 153 contra. O pedido foi apresentado pelo líder do governo, deputado Paulo Pimenta.",
+      "texto": [
+        "A Câmara dos Deputados aprovou na noite desta terça-feira (8) o regime de urgência para o projeto de lei 6155/2026, que faz parte do pacote fiscal do governo. Foram 318 votos a favor e 153 contra. O pedido foi apresentado pelo líder do governo, deputado Paulo Pimenta.",
+        "Com a urgência, o texto pode ser votado diretamente no plenário, sem passar antes pelas comissões. O projeto cria a Cide-Digital, uma contribuição de 5% sobre a receita bruta obtida no Brasil com determinadas atividades digitais de grandes empresas de tecnologia."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-urgencia-big-techs.jpg",
+      "credito_foto": "Lula Marques/Agência Brasil"
+    },
+    {
+      "id": "2026-12-09-receita-apreende-r-40-milhoes-em-perfumes-falsificados-no-po",
+      "data": "2026-12-09",
+      "editoria": "SEGURANÇA",
+      "titulo": "Receita apreende R$ 40 milhões em perfumes falsificados no Porto do Rio",
+      "resumo": "A Receita Federal apreendeu cerca de 285 mil frascos de perfumes falsificados no Porto do Rio de Janeiro nesta terça-feira (8). A carga, que imitava produtos da marca Lattafa, chegou da China em três contêineres e somava 81 toneladas.",
+      "texto": [
+        "A Receita Federal apreendeu cerca de 285 mil frascos de perfumes falsificados no Porto do Rio de Janeiro nesta terça-feira (8). A carga, que imitava produtos da marca Lattafa, chegou da China em três contêineres e somava 81 toneladas.",
+        "A mercadoria foi avaliada em cerca de R$ 40 milhões. A falsificação foi confirmada pelo representante da marca no Brasil. Os produtos ficam retidos e o caso segue para as providências legais."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-perfumes-falsificados.jpg",
+      "credito_foto": "Porto do Rio de Janeiro (arquivo). Tânia Rêgo/Agência Brasil"
+    },
+    {
+      "id": "2026-12-09-mais-da-metade-das-mulheres-ja-sofreu-assedio-ou-violencia-n",
+      "data": "2026-12-09",
+      "editoria": "BRASIL",
+      "titulo": "Mais da metade das mulheres já sofreu assédio ou violência no trabalho, diz pesquisa",
+      "resumo": "Uma pesquisa divulgada nesta semana mostra que 55% das brasileiras afirmam já ter sofrido discriminação, assédio ou violência no trabalho por serem mulheres. Em metade dos casos relatados, o agressor não recebeu nenhuma punição.",
+      "texto": [
+        "Uma pesquisa divulgada nesta semana mostra que 55% das brasileiras afirmam já ter sofrido discriminação, assédio ou violência no trabalho por serem mulheres. Em metade dos casos relatados, o agressor não recebeu nenhuma punição.",
+        "O levantamento \"Violência e assédio contra as mulheres no trabalho\" foi feito pelo Instituto Patrícia Galvão e pela GMR, com apoio do Ministério das Mulheres, e lançado na segunda-feira (7)."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-assedio-trabalho.jpg",
+      "credito_foto": "Imagem ilustrativa. Marcelo Camargo/Agência Brasil (arquivo)"
+    },
+    {
+      "id": "2026-12-09-dolar-fecha-em-r-5-72-e-bolsa-cai-ao-menor-nivel-desde-novem",
+      "data": "2026-12-09",
+      "editoria": "ECONOMIA",
+      "titulo": "Dólar fecha em R$ 5,72 e Bolsa cai ao menor nível desde novembro",
+      "resumo": "O dólar fechou esta terça-feira (8) vendido a R$ 5,7245, depois de passar de R$ 5,80 durante o dia. O mercado reagiu às discussões sobre o pacote fiscal no Congresso.",
+      "texto": [
+        "O dólar fechou esta terça-feira (8) vendido a R$ 5,7245, depois de passar de R$ 5,80 durante o dia. O mercado reagiu às discussões sobre o pacote fiscal no Congresso.",
+        "Na Bolsa de Valores, o Ibovespa caiu cerca de 0,7% e terminou o dia aos 167,7 mil pontos, o menor nível desde 25 de novembro."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-07-dolar-fechamento.jpg",
+      "credito_foto": "Notas de dólar (ilustrativa). Valter Campanato/Agência Brasil"
+    },
+    {
       "id": "2026-12-08-forca-nacional-do-sus-reforca-atendimento-a-indigenas-atingi",
       "data": "2026-12-08",
       "editoria": "SAÚDE",
