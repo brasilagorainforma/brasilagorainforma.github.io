@@ -193,6 +193,70 @@
       "credito_foto": "Imagem ilustrativa. Antônio Cruz/Agência Brasil"
     },
     {
+      "id": "2026-12-09-comissao-do-senado-aprova-cbs-de-10-5-que-comeca-a-valer-em",
+      "data": "2026-12-09",
+      "editoria": "POLÍTICA",
+      "titulo": "Comissão do Senado aprova CBS de 10,5%, que começa a valer em 2027",
+      "resumo": "A Comissão de Assuntos Econômicos do Senado aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), o novo tributo federal sobre o consumo criado pela reforma tributária. O percentual é menor que os 11,3% calculados pelo TCU em outubro.",
+      "texto": [
+        "A Comissão de Assuntos Econômicos do Senado aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), o novo tributo federal sobre o consumo criado pela reforma tributária. O percentual é menor que os 11,3% calculados pelo TCU em outubro.",
+        "A proposta do relator, senador Eduardo Braga (MDB-AM), foi feita após entendimento com o Ministério da Fazenda e ainda precisa passar pelo plenário. A CBS vai substituir o PIS, a Cofins e parte do IPI a partir de 2027."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-do-senado-aprova-cbs-de-105-para-2027",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-cbs-senado.jpg",
+      "credito_foto": "Geraldo Magela/Agência Senado"
+    },
+    {
+      "id": "2026-12-09-estudo-da-unb-encontra-mercurio-em-alta-concentracao-no-sang",
+      "data": "2026-12-09",
+      "editoria": "MEIO AMBIENTE",
+      "titulo": "Estudo da UnB encontra mercúrio em alta concentração no sangue de onças-pintadas",
+      "resumo": "Pesquisadores da Universidade de Brasília encontraram altas concentrações de mercúrio no sangue de onças-pintadas do Pantanal, do Cerrado e da Amazônia. Os animais que vivem livres chegaram a ter até 35 vezes mais do metal do que os que vivem em ambiente controlado.",
+      "texto": [
+        "Pesquisadores da Universidade de Brasília encontraram altas concentrações de mercúrio no sangue de onças-pintadas do Pantanal, do Cerrado e da Amazônia. Os animais que vivem livres chegaram a ter até 35 vezes mais do metal do que os que vivem em ambiente controlado.",
+        "Foram analisadas amostras de 65 onças. Como a espécie está no topo da cadeia alimentar, o resultado indica que os animais menores dos quais ela se alimenta também estão expostos ao mercúrio na natureza."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/estudo-da-unb-detecta-alta-concentracao-de-merc%C3%BArio-em%20oncas-pintadas",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-oncas-mercurio.jpg",
+      "credito_foto": "Onça-pintada na Amazônia (arquivo). Emiliano Ramalho/Divulgação"
+    },
+    {
+      "id": "2026-12-09-cientistas-de-sp-temem-projeto-que-muda-o-financiamento-do-b",
+      "data": "2026-12-09",
+      "editoria": "BRASIL",
+      "titulo": "Cientistas de SP temem projeto que muda o financiamento do Butantan e de outros institutos",
+      "resumo": "Um projeto em tramitação na Assembleia Legislativa de São Paulo preocupa cientistas e entidades da área. O PL 928/2026 prevê extinguir 43 fundos de despesas de instituições públicas, 15 deles ligados à pesquisa, como os institutos Butantan e Pasteur.",
+      "texto": [
+        "Um projeto em tramitação na Assembleia Legislativa de São Paulo preocupa cientistas e entidades da área. O PL 928/2026 prevê extinguir 43 fundos de despesas de instituições públicas, 15 deles ligados à pesquisa, como os institutos Butantan e Pasteur.",
+        "A proposta transfere para um único fundo do Tesouro estadual as verbas que os institutos arrecadam com as próprias atividades. Os pesquisadores temem perder autonomia e não ter garantia de como o dinheiro será usado."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-cientistas-temem-projeto-que-muda-financiamento-de-institucoes",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-butantan-fundos.jpg",
+      "credito_foto": "Instituto Butantan (arquivo). Rovena Rosa/Agência Brasil"
+    },
+    {
+      "id": "2026-12-09-forcas-armadas-mandam-mais-120-militares-para-combater-incen",
+      "data": "2026-12-09",
+      "editoria": "MEIO AMBIENTE",
+      "titulo": "Forças Armadas mandam mais 120 militares para combater incêndios no Pará",
+      "resumo": "O Ministério da Defesa anunciou um reforço de 120 militares da Marinha, do Exército e da Força Aérea para ajudar no combate aos incêndios no Pará. A região de Santarém é a mais afetada pelo fogo.",
+      "texto": [
+        "O Ministério da Defesa anunciou um reforço de 120 militares da Marinha, do Exército e da Força Aérea para ajudar no combate aos incêndios no Pará. A região de Santarém é a mais afetada pelo fogo.",
+        "Dois aviões KC-390 Millennium da FAB e um helicóptero do Exército trabalham na operação. Somando Amazonas e Pará, as Forças Armadas já lançaram mais de 2,3 milhões de litros de água nas áreas atingidas."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-defesa-incendios-para.jpg",
+      "credito_foto": "Avião KC-390 da FAB (arquivo). José Cruz/Agência Brasil"
+    },
+    {
       "id": "2026-12-08-forca-nacional-do-sus-reforca-atendimento-a-indigenas-atingi",
       "data": "2026-12-08",
       "editoria": "SAÚDE",
