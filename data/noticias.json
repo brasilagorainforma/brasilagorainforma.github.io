@@ -145,6 +145,54 @@
       "credito_foto": "Arquivo. Rafa Neddermeyer/Agência Brasil"
     },
     {
+      "id": "2026-12-10-senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-a-camara",
+      "data": "2026-12-10",
+      "editoria": "CONGRESSO",
+      "titulo": "Senado aprova PEC do ajuste fiscal; texto segue para a Câmara",
+      "resumo": "O Senado aprovou nesta quinta-feira (10), em dois turnos, a Proposta de Emenda à Constituição (PEC) 26/2026, do ajuste fiscal. Foram 68 votos a favor e 7 contra no primeiro turno e 66 a 8 no segundo. O texto segue para a Câmara dos Deputados, onde a expectativa é de votação ainda nesta quinta.",
+      "texto": [
+        "O Senado aprovou nesta quinta-feira (10), em dois turnos, a Proposta de Emenda à Constituição (PEC) 26/2026, do ajuste fiscal. Foram 68 votos a favor e 7 contra no primeiro turno e 66 a 8 no segundo. O texto segue para a Câmara dos Deputados, onde a expectativa é de votação ainda nesta quinta.",
+        "A PEC muda regras fiscais, orçamentárias e administrativas para conter o crescimento da dívida pública. Se a dívida continuar subindo em relação ao PIB, o limite de crescimento das despesas cai para 1,8% ao ano acima da inflação, com redução de despesas administrativas, emendas parlamentares, benefícios tributários e recursos dos fundos partidário e eleitoral."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-10-senado-pec-fiscal.jpg",
+      "credito_foto": "Geraldo Magela/Agência Senado"
+    },
+    {
+      "id": "2026-12-10-brasil-cria-12-reservas-particulares-com-5-3-mil-hectares-pr",
+      "data": "2026-12-10",
+      "editoria": "MEIO AMBIENTE",
+      "titulo": "Brasil cria 12 reservas particulares com 5,3 mil hectares protegidos",
+      "resumo": "O ICMBio criou 12 novas Reservas Particulares do Patrimônio Natural (RPPNs), que somam mais de 5,3 mil hectares de proteção integral na Amazônia, no Cerrado e na Mata Atlântica. Os certificados foram entregues na quarta-feira (9) pelo ministro do Meio Ambiente, João Paulo Capobianco, em Pirenópolis (GO).",
+      "texto": [
+        "O ICMBio criou 12 novas Reservas Particulares do Patrimônio Natural (RPPNs), que somam mais de 5,3 mil hectares de proteção integral na Amazônia, no Cerrado e na Mata Atlântica. Os certificados foram entregues na quarta-feira (9) pelo ministro do Meio Ambiente, João Paulo Capobianco, em Pirenópolis (GO).",
+        "Entre as áreas estão fazendas em Aragoiânia e Cavalcante (GO), Jequitaí (MG), Novo Mundo (MT) e Urubici (SC). Com o título, os proprietários se comprometem a conservar a vegetação de forma permanente."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/brasil-cria-12-reservas-particulares-com-53-mil-hectares-protegidos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-10-reservas-rppn.jpg",
+      "credito_foto": "Isadora Azambuja/MMA"
+    },
+    {
+      "id": "2026-12-10-governo-libera-r-1-milhao-contra-efeitos-da-fumaca-de-queima",
+      "data": "2026-12-10",
+      "editoria": "BRASIL",
+      "titulo": "Governo libera R$ 1 milhão contra efeitos da fumaça de queimadas no Pará",
+      "resumo": "O governo federal anunciou nesta quinta-feira (10) a liberação de R$ 1,08 milhão e o envio de profissionais de saúde para atender a emergência causada pela fumaça de queimadas que cobre cidades do Pará.",
+      "texto": [
+        "O governo federal anunciou nesta quinta-feira (10) a liberação de R$ 1,08 milhão e o envio de profissionais de saúde para atender a emergência causada pela fumaça de queimadas que cobre cidades do Pará.",
+        "Na quarta-feira (9), a prefeitura de Santarém confirmou a primeira morte por intoxicação causada pela fumaça na Região Norte; no mesmo dia, dez pessoas foram atendidas pelo mesmo motivo. O município declarou situação de emergência. Também foi determinado o envio de 45 profissionais da Força Nacional do SUS."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-libera-rs-1-milhao-para-ajuda-no-combate-a-queimadas-no-para",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-10-queimadas-para.jpg",
+      "credito_foto": "Isadora Azambuja/MMA"
+    },
+    {
       "id": "2026-12-09-camara-aprova-urgencia-para-projeto-do-pacote-fiscal-que-tax",
       "data": "2026-12-09",
       "editoria": "POLÍTICA",
