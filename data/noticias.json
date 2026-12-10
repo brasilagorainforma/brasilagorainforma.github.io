@@ -305,6 +305,54 @@
       "credito_foto": "Imagem ilustrativa. Wilson Dias/Agência Brasil"
     },
     {
+      "id": "2026-12-09-gilberto-gil-recebe-da-usp-o-titulo-de-doutor-honoris-causa",
+      "data": "2026-12-09",
+      "editoria": "CULTURA",
+      "titulo": "Gilberto Gil recebe da USP o título de doutor honoris causa",
+      "resumo": "O cantor, compositor e ex-ministro da Cultura Gilberto Gil recebeu nesta quarta-feira (9) o título de doutor honoris causa da Universidade de São Paulo (USP). A cerimônia foi no auditório do Centro de Difusão Internacional, na Cidade Universitária, na capital paulista.",
+      "texto": [
+        "O cantor, compositor e ex-ministro da Cultura Gilberto Gil recebeu nesta quarta-feira (9) o título de doutor honoris causa da Universidade de São Paulo (USP). A cerimônia foi no auditório do Centro de Difusão Internacional, na Cidade Universitária, na capital paulista.",
+        "A proposta partiu da Escola de Comunicações e Artes (ECA), pelo Departamento de Cinema, Rádio e Televisão, e foi aprovada pelo Conselho Universitário em agosto. Na justificativa, a ECA destacou Gil como uma das maiores personalidades da cultura nacional dos séculos 20 e 21."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-gilberto-gil-usp.jpg",
+      "credito_foto": "Paulo Pinto/Agência Brasil"
+    },
+    {
+      "id": "2026-12-09-mec-amplia-em-13-5-mil-as-vagas-para-professores-e-tecnicos",
+      "data": "2026-12-09",
+      "editoria": "EDUCAÇÃO",
+      "titulo": "MEC amplia em 13,5 mil as vagas para professores e técnicos das federais",
+      "resumo": "O Ministério da Educação anunciou a ampliação de 13.522 vagas no quadro de profissionais das universidades federais. Do total, 3.531 são para professores (3.346 do magistério superior e 185 do ensino básico, técnico e tecnológico) e cerca de 9,9 mil para técnicos administrativos em educação.",
+      "texto": [
+        "O Ministério da Educação anunciou a ampliação de 13.522 vagas no quadro de profissionais das universidades federais. Do total, 3.531 são para professores (3.346 do magistério superior e 185 do ensino básico, técnico e tecnológico) e cerca de 9,9 mil para técnicos administrativos em educação.",
+        "A mudança foi feita por duas portarias publicadas na terça-feira (8), com remanejamento e distribuição de cargos entre o ministério e as instituições federais. Segundo o MEC, o objetivo é dar condições para a expansão da rede, com o funcionamento de novos campi e a oferta de novos cursos."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-anuncia-mais-135-mil-vagas-para-professor-e-tecnico-de-federais",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-mec-vagas.jpg",
+      "credito_foto": "Marcello Casal Jr./Agência Brasil"
+    },
+    {
+      "id": "2026-12-09-aline-rocha-conquista-bronze-inedito-para-o-brasil-no-parabi",
+      "data": "2026-12-09",
+      "editoria": "ESPORTE",
+      "titulo": "Aline Rocha conquista bronze inédito para o Brasil no parabiatlo",
+      "resumo": "A paranaense Aline Rocha ganhou nesta quarta-feira (9) a medalha de bronze na etapa de Vuokatti, na Finlândia, da Copa do Mundo de parabiatlo, que abre a temporada 2026/27. É a primeira medalha do Brasil na modalidade, que une corrida de esqui e tiro esportivo.",
+      "texto": [
+        "A paranaense Aline Rocha ganhou nesta quarta-feira (9) a medalha de bronze na etapa de Vuokatti, na Finlândia, da Copa do Mundo de parabiatlo, que abre a temporada 2026/27. É a primeira medalha do Brasil na modalidade, que une corrida de esqui e tiro esportivo.",
+        "Aline fez a prova de sprint de 7,5 km da categoria sentada em 29min13s1 e acertou oito dos 10 tiros. A alemã Anja Wicker venceu, e a sul-coreana Yunji Kim ficou em segundo. Aline já tinha sido a primeira campeã mundial do Brasil no esqui cross-country, em 2023. As brasileiras Elena Sena e Jéssica Giacomelli terminaram em sexto e oitavo."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/aline-rocha-leva-medalha-inedita-para-o-pais-no-mundial-do-parabiatlo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-aline-rocha.jpg",
+      "credito_foto": "Divulgação/International Biathlon Union"
+    },
+    {
       "id": "2026-12-08-forca-nacional-do-sus-reforca-atendimento-a-indigenas-atingi",
       "data": "2026-12-08",
       "editoria": "SAÚDE",
