@@ -1,6 +1,54 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-copom-mantem-a-selic-em-13-75-ao-ano-pela-segunda-vez-seguid",
+      "data": "2026-12-10",
+      "editoria": "ECONOMIA",
+      "titulo": "Copom mantém a Selic em 13,75% ao ano pela segunda vez seguida",
+      "resumo": "O Comitê de Política Monetária (Copom) do Banco Central manteve nesta quarta-feira (9), por unanimidade, a taxa Selic em 13,75% ao ano. É a segunda reunião seguida sem mudança nos juros básicos, decisão que já era esperada pelo mercado financeiro.",
+      "texto": [
+        "O Comitê de Política Monetária (Copom) do Banco Central manteve nesta quarta-feira (9), por unanimidade, a taxa Selic em 13,75% ao ano. É a segunda reunião seguida sem mudança nos juros básicos, decisão que já era esperada pelo mercado financeiro.",
+        "Em comunicado, o Copom disse que o cenário exige serenidade e cautela, citando incertezas maiores, expectativas de inflação mais altas e desaceleração da atividade econômica. Entre os fatores de tensão estão o câmbio, a guerra no Oriente Médio e o fenômeno El Niño. De abril a setembro, o comitê havia cortado os juros cinco vezes."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-10-copom-selic.jpg",
+      "credito_foto": "Arquivo. Marcello Casal Jr./Agência Brasil"
+    },
+    {
+      "id": "2026-12-10-camara-aprova-projeto-do-pacote-fiscal-que-taxa-big-techs-e",
+      "data": "2026-12-10",
+      "editoria": "CONGRESSO",
+      "titulo": "Câmara aprova projeto do pacote fiscal que taxa big techs e bancos",
+      "resumo": "O plenário da Câmara dos Deputados aprovou na noite desta quarta-feira (9) o projeto que institui parte do novo pacote fiscal do governo federal. O texto prevê a tributação das grandes plataformas digitais, as big techs, e o aumento da contribuição sobre o lucro dos bancos, com expectativa de arrecadar cerca de R$ 18 bilhões no próximo ano. O texto-base teve 361 votos a favor, 122 contra e duas abstenções.",
+      "texto": [
+        "O plenário da Câmara dos Deputados aprovou na noite desta quarta-feira (9) o projeto que institui parte do novo pacote fiscal do governo federal. O texto prevê a tributação das grandes plataformas digitais, as big techs, e o aumento da contribuição sobre o lucro dos bancos, com expectativa de arrecadar cerca de R$ 18 bilhões no próximo ano. O texto-base teve 361 votos a favor, 122 contra e duas abstenções.",
+        "O relator, deputado Claudio Cajado (PP-BA), retirou a cobrança de Imposto de Renda mínimo de 10% para produtores rurais com renda anual acima de R$ 600 mil e manteve a CIDE-Digital, com alíquota geral de 5% sobre a receita bruta obtida no Brasil. Um destaque aprovado impediu a legalização dos cigarros eletrônicos."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-10-camara-pacote-fiscal.jpg",
+      "credito_foto": "Arquivo. Lula Marques/Agência Brasil"
+    },
+    {
+      "id": "2026-12-10-bolsa-familia-de-dezembro-e-pago-hoje-para-todas-as-familias",
+      "data": "2026-12-10",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Bolsa Família de dezembro é pago hoje para todas as famílias",
+      "resumo": "A Caixa paga nesta quinta-feira (10) a parcela de dezembro do Bolsa Família. Todas as famílias do programa podem movimentar o dinheiro a partir de hoje, independentemente do final do Número de Identificação Social (NIS).",
+      "texto": [
+        "A Caixa paga nesta quinta-feira (10) a parcela de dezembro do Bolsa Família. Todas as famílias do programa podem movimentar o dinheiro a partir de hoje, independentemente do final do Número de Identificação Social (NIS).",
+        "Neste mês, 19 milhões de famílias recebem o benefício. Normalmente o pagamento é feito nos últimos dez dias úteis do mês, conforme o final do NIS, mas o governo concentrou as datas por causa do fenômeno El Niño."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/caixa-paga-parcela-do-bolsa-familia-de-dezembro-nesta-quinta",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-10-bolsa-familia.jpg",
+      "credito_foto": "Arquivo. Rafa Neddermeyer/Agência Brasil"
+    },
+    {
       "id": "2026-12-09-camara-aprova-urgencia-para-projeto-do-pacote-fiscal-que-tax",
       "data": "2026-12-09",
       "editoria": "POLÍTICA",
