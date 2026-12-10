@@ -49,6 +49,54 @@
       "credito_foto": "Arquivo. Rafa Neddermeyer/Agência Brasil"
     },
     {
+      "id": "2026-12-10-2026-pode-ser-o-ano-mais-quente-ja-registrado-diz-servico-cl",
+      "data": "2026-12-10",
+      "editoria": "CLIMA",
+      "titulo": "2026 pode ser o ano mais quente já registrado, diz serviço climático europeu",
+      "resumo": "Novembro foi o primeiro mês da série histórica em que a temperatura média global ficou mais de 2 °C acima dos níveis pré-industriais, segundo o Serviço de Mudanças Climáticas Copernicus, da União Europeia, nesta quinta-feira (10). A temperatura do mês ficou 2,05 °C acima da média estimada para 1850 a 1900.",
+      "texto": [
+        "Novembro foi o primeiro mês da série histórica em que a temperatura média global ficou mais de 2 °C acima dos níveis pré-industriais, segundo o Serviço de Mudanças Climáticas Copernicus, da União Europeia, nesta quinta-feira (10). A temperatura do mês ficou 2,05 °C acima da média estimada para 1850 a 1900.",
+        "Com isso, o Copernicus calcula em mais de 70% a chance de 2026 igualar ou superar 2024, até agora o ano mais quente já registrado e o primeiro a passar de 1,5 °C acima dos níveis pré-industriais. O Brasil também enfrenta calor acima da média em várias regiões neste fim de ano."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/2026-pode-ser-o-ano-mais-quente-ja-registrado-diz-servico-climatico",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-11-30-calor-dezembro.jpg",
+      "credito_foto": "Calor em São Paulo (arquivo). Paulo Pinto/Agência Brasil"
+    },
+    {
+      "id": "2026-12-10-senado-aprova-regulacao-do-streaming-que-segue-para-sancao",
+      "data": "2026-12-10",
+      "editoria": "CONGRESSO",
+      "titulo": "Senado aprova regulação do streaming, que segue para sanção",
+      "resumo": "O Senado aprovou na noite de quarta-feira (9), em regime de urgência, o projeto que regulamenta os serviços de vídeo sob demanda (streaming) no Brasil. O PL 2.331/2022 segue agora para sanção presidencial.",
+      "texto": [
+        "O Senado aprovou na noite de quarta-feira (9), em regime de urgência, o projeto que regulamenta os serviços de vídeo sob demanda (streaming) no Brasil. O PL 2.331/2022 segue agora para sanção presidencial.",
+        "O texto cria cota de exibição de conteúdo nacional e uma taxa anual de até 3% sobre o faturamento das empresas no país, por meio da Condecine, com alíquota que varia conforme o porte. As regras valem para plataformas de vídeo sob demanda, de compartilhamento de vídeo e TV pela internet, mesmo com sede no exterior. Conteúdo jornalístico, esporte ao vivo, jogos eletrônicos e religioso ficam de fora. As empresas terão 180 dias para se credenciar na Ancine."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-09-senado-imprescritivel-c.jpg",
+      "credito_foto": "Congresso Nacional (arquivo). Fabio Rodrigues Pozzebom/Agência Brasil"
+    },
+    {
+      "id": "2026-12-10-mega-sena-sorteia-premio-de-r-7-milhoes-nesta-quinta",
+      "data": "2026-12-10",
+      "editoria": "SERVIÇO",
+      "titulo": "Mega-Sena sorteia prêmio de R$ 7 milhões nesta quinta",
+      "resumo": "A Mega-Sena sorteia nesta quinta-feira (10) um prêmio estimado em R$ 7 milhões. As seis dezenas do concurso 3.097 serão sorteadas a partir das 21h (de Brasília), no Espaço da Sorte, em São Paulo.",
+      "texto": [
+        "A Mega-Sena sorteia nesta quinta-feira (10) um prêmio estimado em R$ 7 milhões. As seis dezenas do concurso 3.097 serão sorteadas a partir das 21h (de Brasília), no Espaço da Sorte, em São Paulo.",
+        "As apostas podem ser feitas até as 20h nas lotéricas credenciadas ou pelo site e aplicativo da Caixa. A aposta simples, com seis dezenas, custa R$ 6. No último concurso, ninguém acertou as seis dezenas."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-sorteia-premio-de-r-7-milhoes-nesta-quinta-feira",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-10-mega-sena.jpg",
+      "credito_foto": "Arquivo. Fabio Rodrigues-Pozzebom/Agência Brasil"
+    },
+    {
       "id": "2026-12-09-camara-aprova-urgencia-para-projeto-do-pacote-fiscal-que-tax",
       "data": "2026-12-09",
       "editoria": "POLÍTICA",
