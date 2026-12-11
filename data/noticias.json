@@ -65,6 +65,54 @@
       "credito_foto": "Praia no Rio de Janeiro (arquivo). Tânia Rêgo/Agência Brasil"
     },
     {
+      "id": "2026-12-11-inmet-mantem-alerta-vermelho-de-onda-de-calor-na-bahia-em-mi",
+      "data": "2026-12-11",
+      "editoria": "CLIMA",
+      "titulo": "Inmet mantém alerta vermelho de onda de calor na Bahia, em Minas e em partes de PI, TO e GO",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) manteve o aviso de grande perigo (alerta vermelho) para onda de calor em grande parte do oeste da Bahia, no Norte e Noroeste de Minas Gerais e em municípios do Piauí, do Tocantins e de Goiás. A temperatura pode ficar 5 °C acima da média por cinco dias ou mais, pelo menos até segunda-feira (14).",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) manteve o aviso de grande perigo (alerta vermelho) para onda de calor em grande parte do oeste da Bahia, no Norte e Noroeste de Minas Gerais e em municípios do Piauí, do Tocantins e de Goiás. A temperatura pode ficar 5 °C acima da média por cinco dias ou mais, pelo menos até segunda-feira (14).",
+        "No Sul e no Centro-Oeste, o alerta é outro: há aviso laranja de tempestades nesta sexta-feira (11) em áreas do Paraná, de Mato Grosso do Sul, de Santa Catarina, do Rio Grande do Sul e do oeste de São Paulo, com chuva de até 100 mm por dia, ventos de 60 a 100 km/h e granizo. No fim de semana, as tempestades devem avançar para o leste do Paraná e de Santa Catarina e para o Rio Grande do Sul."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-mantem-aviso-de-grande-perigo-de-onda-de-calor-no-nordeste",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-inmet-calor-nordeste.jpg",
+      "credito_foto": "Calor (imagem ilustrativa, arquivo). Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-11-caso-master-fachin-devolve-investigacao-ao-relator-andre-men",
+      "data": "2026-12-11",
+      "editoria": "JUSTIÇA",
+      "titulo": "Caso Master: Fachin devolve investigação ao relator André Mendonça no STF",
+      "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou nesta quinta-feira (10) a devolução da investigação principal da Operação Compliance Zero, que apura fraudes ligadas ao Banco Master, ao relator original, ministro André Mendonça.",
+      "texto": [
+        "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou nesta quinta-feira (10) a devolução da investigação principal da Operação Compliance Zero, que apura fraudes ligadas ao Banco Master, ao relator original, ministro André Mendonça.",
+        "Os autos estavam provisoriamente na presidência da Corte desde 12 de setembro, com prazo máximo de 90 dias, que termina nesta sexta-feira (11). Segundo Fachin, a permanência excepcional já não se justifica diante dos princípios do juiz natural, da segurança jurídica e da duração razoável do processo."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-stf-master.jpg",
+      "credito_foto": "Estátua da Justiça, em frente ao STF (arquivo). Marcello Casal Jr./Agência Brasil"
+    },
+    {
+      "id": "2026-12-11-copa-do-brasil-2027-cbf-sorteia-os-confrontos-da-primeira-fa",
+      "data": "2026-12-11",
+      "editoria": "FUTEBOL",
+      "titulo": "Copa do Brasil 2027: CBF sorteia os confrontos da primeira fase; torneio começa em 6 de janeiro",
+      "resumo": "A CBF sorteou nesta quinta-feira (10) os confrontos da primeira fase da Copa do Brasil de 2027, que começa em 6 de janeiro. Os jogos serão em partida única, com mandos de campo já definidos e chaves regionalizadas, para evitar viagens longas. Clubes do mesmo estado não se enfrentam nesta fase.",
+      "texto": [
+        "A CBF sorteou nesta quinta-feira (10) os confrontos da primeira fase da Copa do Brasil de 2027, que começa em 6 de janeiro. Os jogos serão em partida única, com mandos de campo já definidos e chaves regionalizadas, para evitar viagens longas. Clubes do mesmo estado não se enfrentam nesta fase.",
+        "Entre os duelos estão Paraná x Novo Hamburgo, Madureira x Serra, Bangu x União São João, Icasa x Decisão, Vitória-ES x Porto-BA, Sobradinho x Anapolina, Capivariano x Bataguassu e Marcílio Dias x Primavera-SP."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/copa-do-brasil-2027-veja-todos-os-confrontos-da-primeira-fase/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-bola-futebol.jpg",
+      "credito_foto": "Imagem ilustrativa. Peter Glaser/Wikimedia Commons (CC0)"
+    },
+    {
       "id": "2026-12-10-copom-mantem-a-selic-em-13-75-ao-ano-pela-segunda-vez-seguid",
       "data": "2026-12-10",
       "editoria": "ECONOMIA",
