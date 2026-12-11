@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-el-nino-seguira-intenso-ate-marco-de-2027-confirma-agencia-d",
+      "data": "2026-12-11",
+      "editoria": "CLIMA",
+      "titulo": "El Niño seguirá intenso até março de 2027, confirma agência dos EUA",
+      "resumo": "O fenômeno El Niño deve continuar intenso até março de 2027, perdendo força depois disso e chegando à neutralidade por volta de junho. A atualização foi divulgada nesta quinta-feira (10) pela Administração Nacional de Oceanos e Atmosfera (NOAA), dos Estados Unidos, que considera remota a possibilidade de La Niña começar a partir de setembro.",
+      "texto": [
+        "O fenômeno El Niño deve continuar intenso até março de 2027, perdendo força depois disso e chegando à neutralidade por volta de junho. A atualização foi divulgada nesta quinta-feira (10) pela Administração Nacional de Oceanos e Atmosfera (NOAA), dos Estados Unidos, que considera remota a possibilidade de La Niña começar a partir de setembro.",
+        "Segundo os cientistas, a temporada atual caminha para repetir as médias de episódios fortes como os de 2015-16, 1997-98, 1991-92 e 1982-83. No Brasil, o El Niño costuma trazer mais chuva no Sul e tempo mais seco e quente no Norte e no Nordeste."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/agencia-climatica-dos-eua-confirma-el-nino-intenso-ate-marco-de-2027",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-02-firjan-el-nino.jpg",
+      "credito_foto": "Pasto seco em área rural (imagem ilustrativa). Fábio Pozzebom/Agência Brasil"
+    },
+    {
+      "id": "2026-12-11-lula-diz-que-enviara-ao-congresso-projeto-para-regular-super",
+      "data": "2026-12-11",
+      "editoria": "POLÍTICA",
+      "titulo": "Lula diz que enviará ao Congresso projeto para regular supersalários",
+      "resumo": "O presidente Luiz Inácio Lula da Silva afirmou nesta quinta-feira (10) que vai enviar ao Congresso Nacional um projeto de lei para regular os supersalários no serviço público, as remunerações que ultrapassam o teto constitucional, hoje de R$ 46.366,19 por mês, valor do salário dos ministros do Supremo Tribunal Federal.",
+      "texto": [
+        "O presidente Luiz Inácio Lula da Silva afirmou nesta quinta-feira (10) que vai enviar ao Congresso Nacional um projeto de lei para regular os supersalários no serviço público, as remunerações que ultrapassam o teto constitucional, hoje de R$ 46.366,19 por mês, valor do salário dos ministros do Supremo Tribunal Federal.",
+        "A declaração foi feita no discurso após a diplomação para o novo mandato, no Tribunal Superior Eleitoral. Segundo o presidente, o envio deve acontecer ainda nesta semana, aproveitando o esforço concentrado da Câmara e do Senado."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-lula-supersalarios.jpg",
+      "credito_foto": "Valter Campanato/Agência Brasil"
+    },
+    {
+      "id": "2026-12-11-enade-81-dos-formandos-de-ead-e-cursos-tecnologicos-sao-os-p",
+      "data": "2026-12-11",
+      "editoria": "EDUCAÇÃO",
+      "titulo": "Enade: 81% dos formandos de EAD e cursos tecnológicos são os primeiros da família na faculdade",
+      "resumo": "Oito em cada dez concluintes de cursos tecnológicos e de ensino a distância (EAD) em 2025 foram os primeiros da família a chegar ao ensino superior. No ensino presencial, o índice cai para 57%. Os dados são do questionário socioeconômico do Exame Nacional de Desempenho dos Estudantes (Enade) de 2025, divulgado pelo Inep.",
+      "texto": [
+        "Oito em cada dez concluintes de cursos tecnológicos e de ensino a distância (EAD) em 2025 foram os primeiros da família a chegar ao ensino superior. No ensino presencial, o índice cai para 57%. Os dados são do questionário socioeconômico do Exame Nacional de Desempenho dos Estudantes (Enade) de 2025, divulgado pelo Inep.",
+        "Entre os estudantes das instituições federais, 27,4% eram os primeiros da família na universidade. Já entre os beneficiários do ProUni e do Fies, o percentual foi de 39,1%."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-enade-perfil.jpg",
+      "credito_foto": "Estudantes (imagem ilustrativa). Fabio Rodrigues-Pozzebom/Agência Brasil"
+    },
+    {
+      "id": "2026-12-11-camara-do-rio-aprova-taxa-de-r-20-por-dia-para-turistas-que",
+      "data": "2026-12-11",
+      "editoria": "SERVIÇO",
+      "titulo": "Câmara do Rio aprova taxa de R$ 20 por dia para turistas que se hospedarem na cidade",
+      "resumo": "A Câmara Municipal do Rio de Janeiro aprovou nesta quinta-feira (10) a criação de uma taxa de R$ 20 por dia, por pessoa, para turistas brasileiros e estrangeiros que se hospedarem na cidade. O projeto segue para sanção ou veto da prefeitura.",
+      "texto": [
+        "A Câmara Municipal do Rio de Janeiro aprovou nesta quinta-feira (10) a criação de uma taxa de R$ 20 por dia, por pessoa, para turistas brasileiros e estrangeiros que se hospedarem na cidade. O projeto segue para sanção ou veto da prefeitura.",
+        "A cobrança tem desconto de 10% no quinto dia e de 25% no sexto e no sétimo; a partir do oitavo dia não há cobrança adicional. Quem mora fora do estado do Rio terá desconto de 50%, e moradores do estado ficam isentos. A taxa vale para hotéis, pousadas, cruzeiros e aluguel por temporada e será recolhida pela própria hospedagem."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-rio-taxa-turista.jpg",
+      "credito_foto": "Praia no Rio de Janeiro (arquivo). Tânia Rêgo/Agência Brasil"
+    },
+    {
       "id": "2026-12-10-copom-mantem-a-selic-em-13-75-ao-ano-pela-segunda-vez-seguid",
       "data": "2026-12-10",
       "editoria": "ECONOMIA",
