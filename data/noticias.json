@@ -113,6 +113,86 @@
       "credito_foto": "Imagem ilustrativa. Peter Glaser/Wikimedia Commons (CC0)"
     },
     {
+      "id": "2026-12-11-inflacao-fica-em-0-36-em-novembro-puxada-pelos-alimentos-inp",
+      "data": "2026-12-11",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Inflação fica em 0,36% em novembro, puxada pelos alimentos; INPC acumula 4,89% em 12 meses",
+      "resumo": "A inflação oficial do país, medida pelo IPCA, ficou em 0,36% em novembro, puxada pela maior alta dos preços dos alimentos em mais de quatro anos. Com isso, o índice acumula 4,82% em 12 meses. Os dados foram divulgados nesta sexta-feira (11) pelo IBGE, e o resultado veio em linha com a expectativa do mercado.",
+      "texto": [
+        "A inflação oficial do país, medida pelo IPCA, ficou em 0,36% em novembro, puxada pela maior alta dos preços dos alimentos em mais de quatro anos. Com isso, o índice acumula 4,82% em 12 meses. Os dados foram divulgados nesta sexta-feira (11) pelo IBGE, e o resultado veio em linha com a expectativa do mercado.",
+        "Já o INPC, índice usado como referência para o reajuste do salário mínimo e de benefícios, subiu 0,41% no mês e chegou a 4,89% em 12 meses. Em novembro, os produtos alimentícios subiram 1,73%, enquanto os não alimentícios recuaram 0,02%."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-inpc.jpg",
+      "credito_foto": "Arquivo. Marcello Casal Jr./Agência Brasil"
+    },
+    {
+      "id": "2026-12-11-escala-5x2-stf-retoma-na-segunda-feira-julgamento-sobre-a-tr",
+      "data": "2026-12-11",
+      "editoria": "JUSTIÇA",
+      "titulo": "Escala 5x2: STF retoma na segunda-feira julgamento sobre a transição da 6x1",
+      "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para segunda-feira (14), às 9h, a retomada do julgamento sobre a implantação da escala de trabalho 5x2, com cinco dias de trabalho e dois de descanso por semana. A votação será no plenário virtual, e os ministros terão até as 23h55 de terça-feira (15) para votar.",
+      "texto": [
+        "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para segunda-feira (14), às 9h, a retomada do julgamento sobre a implantação da escala de trabalho 5x2, com cinco dias de trabalho e dois de descanso por semana. A votação será no plenário virtual, e os ministros terão até as 23h55 de terça-feira (15) para votar.",
+        "Quando foi interrompido, em novembro, o placar estava em 4 a 0 para confirmar a decisão provisória do ministro Flávio Dino que estabeleceu regras para o período de transição de um ano entre as escalas 6x1 e 5x2. O julgamento foi remarcado depois que o ministro Luiz Fux retirou o pedido para levar o caso ao plenário físico."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-stf-escala-5x2.jpg",
+      "credito_foto": "Ministro Edson Fachin (arquivo). Marcelo Camargo/Agência Brasil"
+    },
+    {
+      "id": "2026-12-11-golpistas-se-passam-por-defensores-publicos-e-simulam-audien",
+      "data": "2026-12-11",
+      "editoria": "GOLPES",
+      "titulo": "Golpistas se passam por defensores públicos e simulam audiências para roubar dados bancários",
+      "resumo": "A Defensoria Pública da União (DPU) alerta para um golpe em que criminosos se passam por defensores públicos federais e simulam audiências em tribunais superiores por videochamada. O contato é feito por WhatsApp ou telefone, e o objetivo é obter biometria facial, senhas bancárias e documentos pessoais.",
+      "texto": [
+        "A Defensoria Pública da União (DPU) alerta para um golpe em que criminosos se passam por defensores públicos federais e simulam audiências em tribunais superiores por videochamada. O contato é feito por WhatsApp ou telefone, e o objetivo é obter biometria facial, senhas bancárias e documentos pessoais.",
+        "Em 2026, foram registradas pelo menos 137 tentativas de golpe com nomes de defensores públicos, e em pelo menos três casos houve prejuízo financeiro. Para parecer verdadeiros, os golpistas usam nomes, fotos e a logomarca da instituição. A orientação é desconfiar de qualquer pedido de dados ou pagamento e confirmar a informação nos canais oficiais da DPU."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-golpe-dpu.jpg",
+      "credito_foto": "Sede da DPU. DPU/Divulgação"
+    },
+    {
+      "id": "2026-12-11-camara-conclui-votacao-do-projeto-que-taxa-big-techs-e-banco",
+      "data": "2026-12-11",
+      "editoria": "CONGRESSO",
+      "titulo": "Câmara conclui votação do projeto que taxa big techs e bancos; texto vai à sanção",
+      "resumo": "A Câmara dos Deputados concluiu, na madrugada desta sexta-feira (11), a votação do projeto de lei que prevê a tributação das grandes empresas de tecnologia, as big techs, e o aumento de impostos sobre bancos e investimentos. O texto segue agora para sanção presidencial.",
+      "texto": [
+        "A Câmara dos Deputados concluiu, na madrugada desta sexta-feira (11), a votação do projeto de lei que prevê a tributação das grandes empresas de tecnologia, as big techs, e o aumento de impostos sobre bancos e investimentos. O texto segue agora para sanção presidencial.",
+        "A proposta faz parte da segunda fase do ajuste fiscal do governo, que reúne medidas para aumentar a arrecadação e reduzir despesas, com economia estimada em cerca de R$ 78 bilhões por ano a partir de 2027. Os deputados mantiveram uma emenda do Senado sobre fundos de investimento."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-camara-big-techs.jpg",
+      "credito_foto": "Bruno Spada/Câmara dos Deputados"
+    },
+    {
+      "id": "2026-12-11-copa-do-mundo-feminina-fifa-sorteia-os-grupos-nesta-sexta-as",
+      "data": "2026-12-11",
+      "editoria": "FUTEBOL",
+      "titulo": "Copa do Mundo Feminina: Fifa sorteia os grupos nesta sexta, às 13h30, no Rio",
+      "resumo": "A Fifa sorteia nesta sexta-feira (11), às 13h30, no Museu de Arte Moderna do Rio de Janeiro, os grupos da Copa do Mundo Feminina de 2027. As seleções serão distribuídas em oito grupos de quatro equipes. O Brasil recebe 64 partidas entre 24 de junho e 25 de julho, em Belo Horizonte, Brasília, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo.",
+      "texto": [
+        "A Fifa sorteia nesta sexta-feira (11), às 13h30, no Museu de Arte Moderna do Rio de Janeiro, os grupos da Copa do Mundo Feminina de 2027. As seleções serão distribuídas em oito grupos de quatro equipes. O Brasil recebe 64 partidas entre 24 de junho e 25 de julho, em Belo Horizonte, Brasília, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo.",
+        "A cerimônia terá a participação de Formiga e da ginasta Rebeca Andrade, apresentações de Ludmilla e Marina Sena e a presença de Zanara, a mascote da competição. Depois do sorteio, a Fifa deve divulgar a tabela com datas e locais dos jogos."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-sorteia-nesta-sexta-grupos-da-copa-do-mundo-feminina-de-futebol",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-copa-feminina-sorteio.jpg",
+      "credito_foto": "Taça da Copa do Mundo Feminina. Fernando Frazão/Agência Brasil"
+    },
+    {
       "id": "2026-12-10-copom-mantem-a-selic-em-13-75-ao-ano-pela-segunda-vez-seguid",
       "data": "2026-12-10",
       "editoria": "ECONOMIA",
