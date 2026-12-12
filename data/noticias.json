@@ -305,6 +305,39 @@
       "credito_foto": "Anvisa/Divulgação"
     },
     {
+      "id": "2026-12-11-congresso-promulga-emenda-do-ajuste-fiscal-com-impacto-estim",
+      "data": "2026-12-11",
+      "editoria": "CONGRESSO",
+      "titulo": "Congresso promulga emenda do ajuste fiscal, com impacto estimado em R$ 1 trilhão em dez anos",
+      "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, com uma série de medidas de ajuste fiscal. A sessão foi presidida pelo presidente do Congresso e do Senado, Davi Alcolumbre, com a presença do presidente da Câmara, Hugo Motta, e dos ministros da Previdência, da Casa Civil e do Planejamento.",
+      "texto": [
+        "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, com uma série de medidas de ajuste fiscal. A sessão foi presidida pelo presidente do Congresso e do Senado, Davi Alcolumbre, com a presença do presidente da Câmara, Hugo Motta, e dos ministros da Previdência, da Casa Civil e do Planejamento.",
+        "Segundo o relator na Câmara, deputado Mauro Benevides Filho, o impacto fiscal é estimado em R$ 1 trilhão em dez anos. A emenda reduz despesas administrativas, emendas parlamentares, benefícios tributários e recursos dos fundos partidário e eleitoral, além de trazer novas regras para o pagamento de precatórios e prever a tributação das grandes empresas de serviços digitais.",
+        "O texto também volta a permitir o financiamento de campanhas por empresas, proibido desde 2015 por decisão do Supremo Tribunal Federal. As condições para as doações ainda serão definidas em lei."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-emenda-ajuste-fiscal.jpg",
+      "credito_foto": "Waldemir Barreto/Senado Federal"
+    },
+    {
+      "id": "2026-12-11-dolar-cai-para-r-5-75-nesta-sexta-mas-fecha-a-semana-em-alta",
+      "data": "2026-12-11",
+      "editoria": "ECONOMIA",
+      "titulo": "Dólar cai para R$ 5,75 nesta sexta, mas fecha a semana em alta; Ibovespa recua",
+      "resumo": "O dólar comercial fechou esta sexta-feira (11) em baixa de 0,54%, vendido a R$ 5,75, acompanhando a queda da moeda americana no exterior e a conclusão da votação do pacote fiscal no Congresso. Mesmo com o recuo do dia, a moeda subiu 0,74% na semana e acumula alta de 3,28% em dezembro.",
+      "texto": [
+        "O dólar comercial fechou esta sexta-feira (11) em baixa de 0,54%, vendido a R$ 5,75, acompanhando a queda da moeda americana no exterior e a conclusão da votação do pacote fiscal no Congresso. Mesmo com o recuo do dia, a moeda subiu 0,74% na semana e acumula alta de 3,28% em dezembro.",
+        "Na bolsa de valores, o Ibovespa caiu 0,24% e fechou aos 165.174 pontos, pressionado pelas ações da Petrobras, que recuaram cerca de 4% com o tombo de aproximadamente 6% do petróleo no mercado internacional. Na semana, o índice perdeu 3%; no ano, ainda acumula alta de 2,51%."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-11-b3-bovespa.jpg",
+      "credito_foto": "Wilfredor/Wikimedia Commons (CC0)"
+    },
+    {
       "id": "2026-12-10-copom-mantem-a-selic-em-13-75-ao-ano-pela-segunda-vez-seguid",
       "data": "2026-12-10",
       "editoria": "ECONOMIA",
