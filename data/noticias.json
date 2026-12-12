@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-palmeiras-enfrenta-o-mamelodi-sundowns-hoje-as-14h-por-vaga",
+      "data": "2026-12-12",
+      "editoria": "FUTEBOL",
+      "titulo": "Palmeiras enfrenta o Mamelodi Sundowns hoje, às 14h, por vaga na final da Copa Intercontinental",
+      "resumo": "O Palmeiras entra em campo neste sábado (12), às 14h (de Brasília), contra o Mamelodi Sundowns, da África do Sul, no Estádio Jassim Bin Hamad, em Doha, no Catar, pela semifinal da Copa Intercontinental. Quem vencer enfrenta o PSG na grande decisão.",
+      "texto": [
+        "O Palmeiras entra em campo neste sábado (12), às 14h (de Brasília), contra o Mamelodi Sundowns, da África do Sul, no Estádio Jassim Bin Hamad, em Doha, no Catar, pela semifinal da Copa Intercontinental. Quem vencer enfrenta o PSG na grande decisão.",
+        "O Verdão chega embalado pela vitória de 2 a 1 sobre o Toluca, na quarta-feira (9). Pelo regulamento, se houver empate no tempo normal, haverá prorrogação de 30 minutos e, persistindo a igualdade, a vaga sai nos pênaltis. A partida terá transmissão da TV Globo, do SporTV, da Ge TV, da Cazé TV e do Globoplay."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-x-mamelodi-tem-prorrogacao-veja-regra-da-copa-intercontinental/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-12-palmeiras-bandeiras.jpg",
+      "credito_foto": "Arquivo: Genaron/Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    {
+      "id": "2026-12-12-predio-do-antigo-dops-no-rio-sera-devolvido-a-uniao-e-pode-v",
+      "data": "2026-12-12",
+      "editoria": "BRASIL",
+      "titulo": "Prédio do antigo Dops, no Rio, será devolvido à União e pode virar centro de memória",
+      "resumo": "O governo do Rio de Janeiro vai devolver à União o prédio do antigo Departamento de Ordem Política e Social (Dops), no centro da capital fluminense. Um ofício já foi enviado às secretarias estaduais de Polícia Civil e da Casa Civil para providenciar a transferência do imóvel histórico.",
+      "texto": [
+        "O governo do Rio de Janeiro vai devolver à União o prédio do antigo Departamento de Ordem Política e Social (Dops), no centro da capital fluminense. Um ofício já foi enviado às secretarias estaduais de Polícia Civil e da Casa Civil para providenciar a transferência do imóvel histórico.",
+        "Construído na década de 1910 para ser a sede central da polícia, o prédio foi usado para prisões e tortura durante a ditadura militar e também esteve ligado à perseguição da população negra e de religiões de matriz africana. A devolução atende a uma recomendação do Ministério Público Federal, que pede a preservação do edifício e sua transformação em um centro de memória sobre direitos humanos."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-do-rio-devolvera-predio-do-antigo-dops-para-uniao",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-12-predio-dops-rio.jpg",
+      "credito_foto": "Tomaz Silva/Agência Brasil"
+    },
+    {
+      "id": "2026-12-12-cmn-libera-r-1-bilhao-a-mais-em-credito-para-estados-e-munic",
+      "data": "2026-12-12",
+      "editoria": "ECONOMIA",
+      "titulo": "CMN libera R$ 1 bilhão a mais em crédito para estados e municípios até o fim do ano",
+      "resumo": "O Conselho Monetário Nacional (CMN) aprovou nesta sexta-feira (11), em reunião extraordinária, um aumento de R$ 1 bilhão no limite de empréstimos que estados, municípios e o Distrito Federal podem contratar no sistema financeiro até o fim do ano. O teto anual passa de R$ 31,625 bilhões para R$ 32,625 bilhões.",
+      "texto": [
+        "O Conselho Monetário Nacional (CMN) aprovou nesta sexta-feira (11), em reunião extraordinária, um aumento de R$ 1 bilhão no limite de empréstimos que estados, municípios e o Distrito Federal podem contratar no sistema financeiro até o fim do ano. O teto anual passa de R$ 31,625 bilhões para R$ 32,625 bilhões.",
+        "O acréscimo vai para as operações com garantia da União, em que o Tesouro Nacional cobre eventuais calotes, cujo sublimite sobe de R$ 11 bilhões para R$ 12 bilhões. Segundo o Ministério da Fazenda, a medida foi tomada porque os limites estavam praticamente esgotados, e os recursos vêm do espaço fiscal identificado pelo Tesouro em novembro."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-12-cmn-credito.jpg",
+      "credito_foto": "Rafa Neddermeyer/Agência Brasil"
+    },
+    {
+      "id": "2026-12-12-confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-a",
+      "data": "2026-12-12",
+      "editoria": "ECONOMIA",
+      "titulo": "Confiança da indústria sobe 2 pontos em dezembro, mas segue abaixo da linha positiva",
+      "resumo": "O Índice de Confiança do Empresário Industrial (Icei), divulgado pela Confederação Nacional da Indústria (CNI) nesta sexta-feira (11), subiu dois pontos em dezembro e chegou a 42,2 pontos. Apesar da melhora, o resultado continua abaixo dos 50 pontos, marca que separa confiança de falta de confiança.",
+      "texto": [
+        "O Índice de Confiança do Empresário Industrial (Icei), divulgado pela Confederação Nacional da Indústria (CNI) nesta sexta-feira (11), subiu dois pontos em dezembro e chegou a 42,2 pontos. Apesar da melhora, o resultado continua abaixo dos 50 pontos, marca que separa confiança de falta de confiança.",
+        "Com isso, a indústria encerra 2026 com dois anos seguidos de pessimismo entre os empresários. Segundo a CNI, os juros elevados, que encarecem o crédito e desestimulam investimentos, estão entre os principais fatores que explicam o resultado."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-12-icei-industria.jpg",
+      "credito_foto": "CNI/Divulgação"
+    },
+    {
       "id": "2026-12-11-el-nino-seguira-intenso-ate-marco-de-2027-confirma-agencia-d",
       "data": "2026-12-11",
       "editoria": "CLIMA",
