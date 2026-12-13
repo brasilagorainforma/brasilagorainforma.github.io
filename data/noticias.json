@@ -225,6 +225,38 @@
       "credito_foto": "Fabio Rodrigues-Pozzebom/Agência Brasil"
     },
     {
+      "id": "2026-12-13-ferroviaria-goleia-o-fluminense-por-4-a-0-e-conquista-a-copi",
+      "data": "2026-12-13",
+      "editoria": "FUTEBOL",
+      "titulo": "Ferroviária goleia o Fluminense por 4 a 0 e conquista a Copinha feminina pela primeira vez",
+      "resumo": "A Ferroviária conquistou no sábado (12) o título inédito da Copinha F Petrobras ao golear o Fluminense por 4 a 0 no Canindé, em São Paulo. A taça coroou uma temporada histórica do clube de Araraquara (SP) no futebol feminino de base.",
+      "texto": [
+        "A Ferroviária conquistou no sábado (12) o título inédito da Copinha F Petrobras ao golear o Fluminense por 4 a 0 no Canindé, em São Paulo. A taça coroou uma temporada histórica do clube de Araraquara (SP) no futebol feminino de base.",
+        "Foram seis finais em sete possíveis e quatro títulos, um nacional e três estaduais. As Guerreiras Grenás chegaram a todas as finais da Federação Paulista, com títulos no sub-13, no sub-20 e na Copinha F, e vices no sub-15 e no sub-17."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-13-ferroviaria-copinha.jpg",
+      "credito_foto": "Mauro Horita/Ag. Paulistão"
+    },
+    {
+      "id": "2026-12-13-brasil-tera-cep-digital-para-localizar-enderecos-com-mais-pr",
+      "data": "2026-12-13",
+      "editoria": "SERVIÇO",
+      "titulo": "Brasil terá CEP Digital para localizar endereços com mais precisão",
+      "resumo": "O Ministério das Comunicações regulamentou o CEP Digital, um novo sistema de identificação de endereços, em portaria publicada na quinta-feira (10). A proposta é localizar residências e estabelecimentos com mais precisão e modernizar os serviços postais, de logística e públicos.",
+      "texto": [
+        "O Ministério das Comunicações regulamentou o CEP Digital, um novo sistema de identificação de endereços, em portaria publicada na quinta-feira (10). A proposta é localizar residências e estabelecimentos com mais precisão e modernizar os serviços postais, de logística e públicos.",
+        "A ferramenta vai usar geolocalização e geoprocessamento para integrar o CEP a informações geográficas, demográficas, socioeconômicas e comerciais. Hoje, o CEP identifica ruas, avenidas, bairros e localidades."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-13-cep-digital.jpg",
+      "credito_foto": "Bruno Peres/Agência Brasil"
+    },
+    {
       "id": "2026-12-12-palmeiras-enfrenta-o-mamelodi-sundowns-hoje-as-14h-por-vaga",
       "data": "2026-12-12",
       "editoria": "FUTEBOL",
