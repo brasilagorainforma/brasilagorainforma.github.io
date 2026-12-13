@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-13-marcelo-teixeira-e-reeleito-presidente-do-santos-com-apoio-d",
+      "data": "2026-12-13",
+      "editoria": "FUTEBOL",
+      "titulo": "Marcelo Teixeira é reeleito presidente do Santos com apoio de Neymar Pai",
+      "resumo": "Marcelo Teixeira foi reeleito neste sábado (12) presidente do Santos para o triênio 2027-2029. Segundo o clube, a chapa dele recebeu 6.061 votos dos associados, que puderam votar presencialmente ou pela internet até as 17h.",
+      "texto": [
+        "Marcelo Teixeira foi reeleito neste sábado (12) presidente do Santos para o triênio 2027-2029. Segundo o clube, a chapa dele recebeu 6.061 votos dos associados, que puderam votar presencialmente ou pela internet até as 17h.",
+        "A candidatura teve apoio declarado de Neymar Pai, pai de Neymar Jr., que em novembro foi anunciado como CEO do Santos, com mandato inicial até o fim de dezembro."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/com-apoio-de-neymar-pai-marcelo-teixeira-e-reeleito-presidente-do-santos/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-13-vila-belmiro-mtur.jpg",
+      "credito_foto": "Rogério Cassimiro/MTur (domínio público)"
+    },
+    {
+      "id": "2026-12-13-roberto-melo-e-eleito-presidente-do-internacional-com-quase",
+      "data": "2026-12-13",
+      "editoria": "FUTEBOL",
+      "titulo": "Roberto Melo é eleito presidente do Internacional com quase 78% dos votos",
+      "resumo": "O Internacional tem novo presidente. Neste sábado (12), os associados elegeram Roberto Melo, da chapa 2, com 77,97% dos votos. Leonardo Aquino, da chapa 3, teve 21,62%. Ao todo, foram 24.043 votos.",
+      "texto": [
+        "O Internacional tem novo presidente. Neste sábado (12), os associados elegeram Roberto Melo, da chapa 2, com 77,97% dos votos. Leonardo Aquino, da chapa 3, teve 21,62%. Ao todo, foram 24.043 votos.",
+        "Melo sucede Alessandro Barcellos no triênio 2027-2029, que começa com o clube na Série B do Brasileirão e com a situação financeira como um dos principais desafios. O ex-presidente Fernando Carvalho volta a participar da gestão."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/roberto-melo-e-eleito-presidente-do-internacional-para-o-proximo-trienio/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-13-beira-rio.jpg",
+      "credito_foto": "Jorge Andrade/Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "id": "2026-12-13-rodrigo-caetano-deixa-a-coordenacao-das-selecoes-masculinas",
+      "data": "2026-12-13",
+      "editoria": "SELEÇÃO",
+      "titulo": "Rodrigo Caetano deixa a coordenação das seleções masculinas da CBF",
+      "resumo": "Rodrigo Caetano se despediu da CBF neste sábado (12) e encerrou o ciclo de quase três anos como coordenador executivo das seleções masculinas. O dirigente anunciou a saída nas redes sociais e agradeceu pelo período na entidade.",
+      "texto": [
+        "Rodrigo Caetano se despediu da CBF neste sábado (12) e encerrou o ciclo de quase três anos como coordenador executivo das seleções masculinas. O dirigente anunciou a saída nas redes sociais e agradeceu pelo período na entidade.",
+        "Caetano é cotado para voltar ao Atlético-MG, clube em que trabalhou entre 2021 e 2024."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/rodrigo-caetano-se-manifesta-apos-anuncio-de-saida-da-cbf-veja/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-13-cbf-fachada.jpg",
+      "credito_foto": "Fernando Frazão/Agência Brasil (CC BY 3.0 BR)"
+    },
+    {
+      "id": "2026-12-13-mpf-questiona-operacao-de-seguranca-nas-praias-do-rio-que-co",
+      "data": "2026-12-13",
+      "editoria": "BRASIL",
+      "titulo": "MPF questiona operação de segurança nas praias do Rio que começa neste domingo",
+      "resumo": "O Ministério Público Federal questionou a nova operação de segurança anunciada pela Prefeitura do Rio de Janeiro para as praias da cidade durante o verão. Em despacho assinado na sexta-feira (11), o órgão apontou possível descumprimento de um acordo firmado no STF em 2024 com regras para a atuação das forças de segurança e para a abordagem social.",
+      "texto": [
+        "O Ministério Público Federal questionou a nova operação de segurança anunciada pela Prefeitura do Rio de Janeiro para as praias da cidade durante o verão. Em despacho assinado na sexta-feira (11), o órgão apontou possível descumprimento de um acordo firmado no STF em 2024 com regras para a atuação das forças de segurança e para a abordagem social.",
+        "O MPF cobrou informações sobre o plano de segurança e sobre reuniões prévias com instituições de proteção de crianças e adolescentes. Segundo a prefeitura, a operação, prevista para começar neste domingo (13), prevê agentes da Força Municipal nas praias, controle de acesso, revistas e reforço na fiscalização dos ônibus."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/mpf-questiona-nova-operacao-de-seguranca-nas-praias-do-rio-de-janeiro/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-13-copacabana.jpg",
+      "credito_foto": "Gustavo Facci/Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
       "id": "2026-12-12-palmeiras-enfrenta-o-mamelodi-sundowns-hoje-as-14h-por-vaga",
       "data": "2026-12-12",
       "editoria": "FUTEBOL",
