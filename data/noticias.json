@@ -257,6 +257,54 @@
       "credito_foto": "Bruno Peres/Agência Brasil"
     },
     {
+      "id": "2026-12-13-naufragio-no-rs-marinha-e-fab-seguem-buscas-por-15-pescadore",
+      "data": "2026-12-13",
+      "editoria": "BRASIL",
+      "titulo": "Naufrágio no RS: Marinha e FAB seguem buscas por 15 pescadores desaparecidos",
+      "resumo": "As buscas pelos 15 pescadores desaparecidos após o naufrágio do barco Alalunga V continuaram neste domingo (13) no litoral norte do Rio Grande do Sul. A operação é coordenada pela Marinha, com apoio da Força Aérea Brasileira (FAB), e cobre cerca de 6 mil km² em alto-mar, perto de Tramandaí.",
+      "texto": [
+        "As buscas pelos 15 pescadores desaparecidos após o naufrágio do barco Alalunga V continuaram neste domingo (13) no litoral norte do Rio Grande do Sul. A operação é coordenada pela Marinha, com apoio da Força Aérea Brasileira (FAB), e cobre cerca de 6 mil km² em alto-mar, perto de Tramandaí.",
+        "O pesqueiro afundou na quarta-feira (9), durante a formação de um ciclone extratropical. Dos 25 tripulantes, dez foram resgatados na quinta-feira (10); um deles morreu no sábado (12), após complicações de saúde. A Marinha mobilizou cerca de 70 militares, o rebocador de alto-mar Tritão e um helicóptero, e a FAB usa aviões de patrulha marítima."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-13-naufragio-rs.jpg",
+      "credito_foto": "FAB/Divulgação"
+    },
+    {
+      "id": "2026-12-13-inmet-emite-alerta-de-perigo-extremo-para-tempestade-no-rs-a",
+      "data": "2026-12-13",
+      "editoria": "SERVIÇO",
+      "titulo": "Inmet emite alerta de perigo extremo para tempestade no RS até segunda de manhã",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (13) três alertas de tempestade para a Região Sul. O mais grave, de perigo extremo, vale para cinco regiões do Rio Grande do Sul: Sudoeste, Centro Ocidental, Noroeste, Sudeste e Centro Oriental, das 21h de domingo às 9h de segunda-feira (14).",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (13) três alertas de tempestade para a Região Sul. O mais grave, de perigo extremo, vale para cinco regiões do Rio Grande do Sul: Sudoeste, Centro Ocidental, Noroeste, Sudeste e Centro Oriental, das 21h de domingo às 9h de segunda-feira (14).",
+        "A previsão é de chuva acima de 60 mm por hora ou 100 mm por dia, ventos acima de 100 km/h e granizo, com grande risco de danos em casas, falta de energia, queda de árvores e alagamentos. O Inmet orienta desligar aparelhos elétricos e o quadro geral de energia, não se abrigar debaixo de árvores e não estacionar perto de torres de transmissão e placas. O alerta laranja vale para todo o RS e partes de Santa Catarina e do Paraná."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/nacional/sul/inmet-emite-tres-alertas-de-tempestade-para-o-sul-rs-tem-risco-maximo/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-13-temporal-poa-c.jpg",
+      "credito_foto": "Maria Ana Krack/PMPA (arquivo, Wikimedia Commons)"
+    },
+    {
+      "id": "2026-12-13-alaide-costa-voz-da-mpb-completa-91-anos-e-ganha-homenagem-n",
+      "data": "2026-12-13",
+      "editoria": "CULTURA",
+      "titulo": "Alaíde Costa, voz da MPB, completa 91 anos e ganha homenagem na TV Brasil",
+      "resumo": "A cantora Alaíde Costa, que completou 91 anos no dia 8, ganhou uma homenagem no Recordar TV, da TV Brasil, neste domingo (13). O programa mostra o encontro da cantora com o compositor Maurício Tapajós e o produtor e compositor Hermínio Bello de Carvalho no especial Água Viva.",
+      "texto": [
+        "A cantora Alaíde Costa, que completou 91 anos no dia 8, ganhou uma homenagem no Recordar TV, da TV Brasil, neste domingo (13). O programa mostra o encontro da cantora com o compositor Maurício Tapajós e o produtor e compositor Hermínio Bello de Carvalho no especial Água Viva.",
+        "As imagens, raras, foram gravadas pela antiga TVE do Rio de Janeiro em 1981 e misturam entrevista e interpretações de clássicos da MPB. Alaíde é considerada uma das vozes mais expressivas da música brasileira."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-13-alaide-costa.jpg",
+      "credito_foto": "Acervo TVE-RJ"
+    },
+    {
       "id": "2026-12-12-palmeiras-enfrenta-o-mamelodi-sundowns-hoje-as-14h-por-vaga",
       "data": "2026-12-12",
       "editoria": "FUTEBOL",
