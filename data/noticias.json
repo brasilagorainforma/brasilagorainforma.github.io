@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-14-incendio-de-grandes-proporcoes-atinge-predio-perto-da-25-de",
+      "data": "2026-12-14",
+      "editoria": "BRASIL",
+      "titulo": "Incêndio de grandes proporções atinge prédio perto da 25 de Março, em SP",
+      "resumo": "Um incêndio de grandes proporções atingiu um prédio comercial de sete andares na rua Comendador Afonso Kherlakian, na região central de São Paulo, perto da Rua 25 de Março, principal polo de comércio popular da capital. O fogo começou na noite de domingo (13).",
+      "texto": [
+        "Um incêndio de grandes proporções atingiu um prédio comercial de sete andares na rua Comendador Afonso Kherlakian, na região central de São Paulo, perto da Rua 25 de Março, principal polo de comércio popular da capital. O fogo começou na noite de domingo (13).",
+        "Pelo menos uma pessoa ficou ferida, com queimaduras leves nas mãos. Segundo o Corpo de Bombeiros, o combate às chamas mobilizou 60 homens e 21 viaturas. A Defesa Civil estadual informou que a vistoria no edifício e nos prédios vizinhos só será feita depois do resfriamento do local."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-atinge-predio-na-regiao-central-de-sao-paulo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-14-25-de-marco-b.jpg",
+      "credito_foto": "Emilio Pechini (arquivo, Wikimedia Commons)"
+    },
+    {
+      "id": "2026-12-14-da-favela-de-heliopolis-ao-doutorado-na-unicamp-dr-cria-quer",
+      "data": "2026-12-14",
+      "editoria": "EDUCAÇÃO",
+      "titulo": "Da favela de Heliópolis ao doutorado na Unicamp: Dr. Cria quer ser professor",
+      "resumo": "O engenheiro físico Gregory Alexandre Ferreira, de 32 anos, criado em um conjunto habitacional de Heliópolis, em São Paulo, ficou conhecido como Dr. Cria depois de uma foto informal na chamada para a defesa da sua tese de doutorado em física na Universidade Estadual de Campinas (Unicamp). O apelido remete a ser \"cria da favela\".",
+      "texto": [
+        "O engenheiro físico Gregory Alexandre Ferreira, de 32 anos, criado em um conjunto habitacional de Heliópolis, em São Paulo, ficou conhecido como Dr. Cria depois de uma foto informal na chamada para a defesa da sua tese de doutorado em física na Universidade Estadual de Campinas (Unicamp). O apelido remete a ser \"cria da favela\".",
+        "Agora ele quer ser professor universitário e ajudar mais gente \"das quebradas\". O próximo passo é o pós-doutorado: Greg espera ainda neste ano o resultado da Fundação de Amparo à Pesquisa do Estado de São Paulo (Fapesp) para uma vaga na USP de São Carlos."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-14-dr-cria.jpg",
+      "credito_foto": "Rafa Neddermeyer/Agência Brasil"
+    },
+    {
+      "id": "2026-12-14-savio-ex-flamengo-e-real-madrid-diz-estar-perto-de-comprar-a",
+      "data": "2026-12-14",
+      "editoria": "FUTEBOL",
+      "titulo": "Sávio, ex-Flamengo e Real Madrid, diz estar perto de comprar a SAF da Desportiva Ferroviária",
+      "resumo": "Ídolo do Flamengo e ex-jogador do Real Madrid e da Seleção Brasileira, Sávio afirmou neste domingo (13) que está perto de fechar a compra da SAF da Desportiva Ferroviária, do Espírito Santo, clube que o revelou.",
+      "texto": [
+        "Ídolo do Flamengo e ex-jogador do Real Madrid e da Seleção Brasileira, Sávio afirmou neste domingo (13) que está perto de fechar a compra da SAF da Desportiva Ferroviária, do Espírito Santo, clube que o revelou.",
+        "Segundo ele, a paixão pela Desportiva pesou nas negociações, ao lado da oportunidade de transformar o clube em um projeto profissional e sério. Sávio destacou o tamanho e a paixão da torcida grená no Espírito Santo."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/ex-galactico-anuncia-projeto-para-saf-de-clube-brasileiro-saiba-detalhes/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-14-araripe-b.jpg",
+      "credito_foto": "Tekteu (Estádio Engenheiro Araripe, Wikimedia Commons)"
+    },
+    {
+      "id": "2026-12-14-governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em",
+      "data": "2026-12-14",
+      "editoria": "SERVIÇO",
+      "titulo": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
+      "resumo": "O governo federal bloqueou mais de 126 mil sites irregulares de apostas e removeu 383 aplicativos ao longo de 2026, segundo balanço do Ministério da Justiça e Segurança Pública. Só de 25 de setembro a 7 de dezembro foram 87.692 endereços bloqueados e 183 aplicativos removidos.",
+      "texto": [
+        "O governo federal bloqueou mais de 126 mil sites irregulares de apostas e removeu 383 aplicativos ao longo de 2026, segundo balanço do Ministério da Justiça e Segurança Pública. Só de 25 de setembro a 7 de dezembro foram 87.692 endereços bloqueados e 183 aplicativos removidos.",
+        "O combate também chegou ao sistema financeiro: foram enviadas cerca de 1,6 mil notificações sobre operações suspeitas e encerradas centenas de contas bancárias ligadas a atividades irregulares."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/economia/money/tecnologia/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-14-palacio-justica.jpg",
+      "credito_foto": "Túllio F (Palácio da Justiça, Wikimedia Commons)"
+    },
+    {
       "id": "2026-12-13-marcelo-teixeira-e-reeleito-presidente-do-santos-com-apoio-d",
       "data": "2026-12-13",
       "editoria": "FUTEBOL",
