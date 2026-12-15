@@ -49,6 +49,55 @@
       "credito_foto": "Paulo Pinto/Agência Brasil"
     },
     {
+      "id": "2026-12-15-duas-mulheres-morrem-arrastadas-por-enxurrada-na-capital-pau",
+      "data": "2026-12-15",
+      "editoria": "BRASIL",
+      "titulo": "Duas mulheres morrem arrastadas por enxurrada na capital paulista",
+      "resumo": "Duas mulheres morreram depois de serem arrastadas pela correnteza durante o temporal que atingiu a cidade de São Paulo no fim da noite desta segunda-feira (14). Um dos casos ocorreu por volta das 23h na região da Raposo Tavares, na zona oeste, onde a vítima ficou presa embaixo de um carro. O outro foi por volta das 23h30 na Vila Guilherme, na zona norte, onde a vítima se afogou.",
+      "texto": [
+        "Duas mulheres morreram depois de serem arrastadas pela correnteza durante o temporal que atingiu a cidade de São Paulo no fim da noite desta segunda-feira (14). Um dos casos ocorreu por volta das 23h na região da Raposo Tavares, na zona oeste, onde a vítima ficou presa embaixo de um carro. O outro foi por volta das 23h30 na Vila Guilherme, na zona norte, onde a vítima se afogou.",
+        "Na Brasilândia, também na zona norte, um deslizamento de terra derrubou duas casas e deixou uma pessoa com ferimentos leves. Outros municípios da região registraram quedas de árvores e alagamentos.",
+        "A previsão para esta terça-feira (15) é de tempo instável, com pancadas de chuva forte, raios e rajadas de vento."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/duas-mulheres-morrem-em-enxurrada-em-sao-paulo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-15-chuva-sp.jpg",
+      "credito_foto": "Chuva em São Paulo (arquivo). Paulo Pinto/Agência Brasil"
+    },
+    {
+      "id": "2026-12-15-bombeiros-seguem-combatendo-incendio-em-predio-no-centro-de",
+      "data": "2026-12-15",
+      "editoria": "BRASIL",
+      "titulo": "Bombeiros seguem combatendo incêndio em prédio no centro de SP após mais de 30 horas",
+      "resumo": "O Corpo de Bombeiros continua nesta terça-feira (15) o combate ao incêndio em um prédio de cerca de dez andares na região da Rua 25 de Março, no centro de São Paulo. O fogo já dura mais de 30 horas.",
+      "texto": [
+        "O Corpo de Bombeiros continua nesta terça-feira (15) o combate ao incêndio em um prédio de cerca de dez andares na região da Rua 25 de Março, no centro de São Paulo. O fogo já dura mais de 30 horas.",
+        "As equipes atuam no telhado e na face posterior do edifício com canhão de água. Os bombeiros não entram no prédio por causa do risco de desabamento."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-seguem-combatendo-incendio-em-predio-no-centro-de-sp",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-15-incendio-30h.jpg",
+      "credito_foto": "Bombeiros no centro de São Paulo. Paulo Pinto/Agência Brasil"
+    },
+    {
+      "id": "2026-12-15-conselho-do-corinthians-reprova-orcamento-de-2027",
+      "data": "2026-12-15",
+      "editoria": "FUTEBOL",
+      "titulo": "Conselho do Corinthians reprova orçamento de 2027",
+      "resumo": "O Conselho Deliberativo do Corinthians reprovou a proposta de orçamento do clube para 2027. Foram 94 votos contra, 6 a favor e 4 abstenções. A peça previa R$ 325 milhões em venda de jogadores, receita bruta de R$ 719 milhões e superávit de R$ 2 milhões.",
+      "texto": [
+        "O Conselho Deliberativo do Corinthians reprovou a proposta de orçamento do clube para 2027. Foram 94 votos contra, 6 a favor e 4 abstenções. A peça previa R$ 325 milhões em venda de jogadores, receita bruta de R$ 719 milhões e superávit de R$ 2 milhões.",
+        "A dívida do clube chegou a R$ 2,9 bilhões até outubro, alta de R$ 378 milhões em menos de dois anos. O presidente Osmar Stabile está licenciado e o cargo é exercido por Armando Mendonça; Sergio Janikian foi eleito para o próximo triênio."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/conselho-barra-orcamento-do-corinthians-para-2027-saiba-detalhes/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-15-corinthians-torcida.jpg",
+      "credito_foto": "Torcida do Corinthians na Neo Química Arena (arquivo). Soccer Digital/Wikimedia Commons (domínio público)"
+    },
+    {
       "id": "2026-12-14-incendio-de-grandes-proporcoes-atinge-predio-perto-da-25-de",
       "data": "2026-12-14",
       "editoria": "BRASIL",
