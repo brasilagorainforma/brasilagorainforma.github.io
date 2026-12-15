@@ -339,6 +339,54 @@
       "credito_foto": "Morumbis (arquivo). Aurelino Rodrigues Filho/Wikimedia Commons (CC BY 2.0)"
     },
     {
+      "id": "2026-12-14-pedido-de-passaporte-passa-a-ser-feito-tambem-pelo-gov-br",
+      "data": "2026-12-14",
+      "editoria": "SERVIÇO",
+      "titulo": "Pedido de passaporte passa a ser feito também pelo Gov.br",
+      "resumo": "Desde esta segunda-feira (14), a solicitação do passaporte brasileiro pode ser feita também pela plataforma Gov.br. Segundo a Polícia Federal, parte dos dados já cadastrados é preenchida automaticamente, o que agiliza o pedido e diminui erros de digitação e inconsistências.",
+      "texto": [
+        "Desde esta segunda-feira (14), a solicitação do passaporte brasileiro pode ser feita também pela plataforma Gov.br. Segundo a Polícia Federal, parte dos dados já cadastrados é preenchida automaticamente, o que agiliza o pedido e diminui erros de digitação e inconsistências.",
+        "A integração também aumenta a segurança, porque exige que o usuário entre na conta antes de acessar o formulário. Para usar o serviço é preciso ter conta Gov.br, inclusive crianças e adolescentes, que precisam de cadastro próprio na plataforma."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/solicitacao-de-passaporte-passa-ser-feita-pelo-govbr",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-14-passaporte-govbr.jpg",
+      "credito_foto": "Polícia Federal/Divulgação"
+    },
+    {
+      "id": "2026-12-14-dolar-sobe-0-40-e-fecha-a-r-5-77-ibovespa-cai-para-a-minima",
+      "data": "2026-12-14",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77; Ibovespa cai para a mínima desde janeiro",
+      "resumo": "O dólar comercial fechou esta segunda-feira (14) em alta de 0,40%, cotado a R$ 5,7733, acompanhando a valorização da moeda americana no exterior. Com o resultado, acumula alta de 3,70% em dezembro e de 5,18% no ano.",
+      "texto": [
+        "O dólar comercial fechou esta segunda-feira (14) em alta de 0,40%, cotado a R$ 5,7733, acompanhando a valorização da moeda americana no exterior. Com o resultado, acumula alta de 3,70% em dezembro e de 5,18% no ano.",
+        "A bolsa brasileira teve mais um dia de perdas, pressionada principalmente pelas ações de mineradoras: o Ibovespa recuou quase 1%, para a faixa dos 163 mil pontos, e renovou a mínima de fechamento desde janeiro."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-14-dolar-577.jpg",
+      "credito_foto": "Valter Campanato/Agência Brasil"
+    },
+    {
+      "id": "2026-12-14-estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-i",
+      "data": "2026-12-14",
+      "editoria": "BRASIL",
+      "titulo": "Estado pede desculpas pela Chacina da Candelária e anuncia indenizações",
+      "resumo": "O Estado brasileiro pediu desculpas nesta segunda-feira (14) pela Chacina da Candelária, ocorrida em 1993 no Rio de Janeiro, e por atentados contra sobreviventes. O ato foi realizado na sede do Ministério Público Federal (MPF), no Rio.",
+      "texto": [
+        "O Estado brasileiro pediu desculpas nesta segunda-feira (14) pela Chacina da Candelária, ocorrida em 1993 no Rio de Janeiro, e por atentados contra sobreviventes. O ato foi realizado na sede do Ministério Público Federal (MPF), no Rio.",
+        "Autoridades federais e estaduais pactuaram medidas de reparação, como o pagamento de indenizações em dinheiro a sobreviventes e familiares de vítimas e a formalização de políticas públicas. O caso é acompanhado desde 1998 na Comissão Interamericana de Direitos Humanos, que condenou o Brasil e determinou medidas de reparação."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-14-candelaria.jpg",
+      "credito_foto": "Fernando Frazão/Agência Brasil"
+    },
+    {
       "id": "2026-12-13-marcelo-teixeira-e-reeleito-presidente-do-santos-com-apoio-d",
       "data": "2026-12-13",
       "editoria": "FUTEBOL",
