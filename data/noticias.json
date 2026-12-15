@@ -1,6 +1,54 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-copa-do-mundo-feminina-de-2027-passa-de-1-milhao-de-ingresso",
+      "data": "2026-12-15",
+      "editoria": "FUTEBOL",
+      "titulo": "Copa do Mundo Feminina de 2027 passa de 1 milhão de ingressos vendidos",
+      "resumo": "A Copa do Mundo Feminina de 2027, que será disputada no Brasil, atingiu nesta segunda-feira (14) a marca de 1 milhão de ingressos vendidos, apenas nove horas depois do início da segunda fase de vendas. Os ingressos da abertura e da final, ambas no Maracanã, esgotaram em 70 minutos.",
+      "texto": [
+        "A Copa do Mundo Feminina de 2027, que será disputada no Brasil, atingiu nesta segunda-feira (14) a marca de 1 milhão de ingressos vendidos, apenas nove horas depois do início da segunda fase de vendas. Os ingressos da abertura e da final, ambas no Maracanã, esgotaram em 70 minutos.",
+        "O Brasil está entre os cinco países com mais compradores, ao lado de Estados Unidos, Reino Unido, México e França. A segunda etapa de vendas vai até 21 de dezembro, às 6h (horário de Brasília); no mesmo dia, às 10h, começa uma nova fase, com ingressos por partida."
+      ],
+      "fonte": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/copa-do-mundo-feminina-alcanca-1-milhao-de-ingressos-vendidos/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-15-maracana-fem-c.jpg",
+      "credito_foto": "Seleção feminina no Maracanã (arquivo, 2016). Agência Brasil/Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "id": "2026-12-15-mega-sena-sorteia-premio-estimado-em-r-16-milhoes-nesta-terc",
+      "data": "2026-12-15",
+      "editoria": "SERVIÇO",
+      "titulo": "Mega-Sena sorteia prêmio estimado em R$ 16 milhões nesta terça",
+      "resumo": "A Mega-Sena sorteia nesta terça-feira (15) prêmio estimado em R$ 16 milhões. As seis dezenas do concurso 3.099 serão sorteadas a partir das 21h (horário de Brasília), no Espaço da Sorte, em São Paulo.",
+      "texto": [
+        "A Mega-Sena sorteia nesta terça-feira (15) prêmio estimado em R$ 16 milhões. As seis dezenas do concurso 3.099 serão sorteadas a partir das 21h (horário de Brasília), no Espaço da Sorte, em São Paulo.",
+        "As apostas podem ser feitas até as 20h em casas lotéricas credenciadas pela Caixa em todo o país ou pela internet, no site ou no aplicativo da Caixa."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-sorteia-premio-de-r-16-milhoes-nesta-terca-feira",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-15-mega-sena.jpg",
+      "credito_foto": "Rafa Neddermeyer/Agência Brasil (arquivo)"
+    },
+    {
+      "id": "2026-12-15-setor-de-livros-gerou-quase-74-mil-empregos-e-r-4-bilhoes-em",
+      "data": "2026-12-15",
+      "editoria": "CULTURA",
+      "titulo": "Setor de livros gerou quase 74 mil empregos e R$ 4 bilhões em salários em 2025",
+      "resumo": "O setor editorial e livreiro tinha 73.818 empregos formais com carteira assinada em 2025, que movimentaram R$ 4 bilhões em massa salarial, segundo a segunda edição do estudo Relevância e Impacto do Setor do Livro no Brasil, divulgada pela Câmara Brasileira do Livro (CBL).",
+      "texto": [
+        "O setor editorial e livreiro tinha 73.818 empregos formais com carteira assinada em 2025, que movimentaram R$ 4 bilhões em massa salarial, segundo a segunda edição do estudo Relevância e Impacto do Setor do Livro no Brasil, divulgada pela Câmara Brasileira do Livro (CBL).",
+        "No mesmo ano, o setor somava 56.976 empresas e estabelecimentos em toda a cadeia, como editoras, livrarias, distribuidoras e gráficas, cerca de 6 mil a mais do que em 2024, quando eram 51.064."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-15-livros-cbl.jpg",
+      "credito_foto": "Paulo Pinto/Agência Brasil"
+    },
+    {
       "id": "2026-12-14-incendio-de-grandes-proporcoes-atinge-predio-perto-da-25-de",
       "data": "2026-12-14",
       "editoria": "BRASIL",
