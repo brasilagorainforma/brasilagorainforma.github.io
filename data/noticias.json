@@ -24,7 +24,7 @@
       "resumo": "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026, segundo o painel do Ministério da Saúde. Com outros 97 casos prováveis, o total pode já ter passado de 3 mil, e há 2.534 casos em investigação. É o maior número desde 2022, quando a doença chegou ao país, e quase o triplo de 2025 (1.081). Foram quatro mortes neste ano.",
       "texto": [
         "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026, segundo o painel do Ministério da Saúde. Com outros 97 casos prováveis, o total pode já ter passado de 3 mil, e há 2.534 casos em investigação. É o maior número desde 2022, quando a doença chegou ao país, e quase o triplo de 2025 (1.081). Foram quatro mortes neste ano.",
-        "São Paulo lidera, com 954 casos confirmados e prováveis, seguido do Rio de Janeiro, com 861. Na última quinta-feira (10), o Ministério da Saúde recebeu 25 mil doses de vacina, que serão distribuídas pelo SUS com prioridade para os grupos de maior risco."
+        "São Paulo lidera, com 954 casos confirmados e prováveis, seguido do Rio de Janeiro, com 861. Na última quinta-feira (10), o Ministério da Saúde recebeu 25 mil doses de vacina, que serão distribuídas pelo SUS com prioridade para os grupos de maior risco.", "Atualização às 19h: a Secretaria da Saúde de São Paulo confirmou nesta quarta-feira (16) a segunda morte por mpox no estado em 2026, a de um homem de 41 anos de Mogi Guaçu que tinha uma doença autoimune. Nos dois casos, os exames identificaram o subclado Ib do vírus."
       ],
       "fonte": "Agência Brasil",
       "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
@@ -287,6 +287,102 @@
       "imagem": "",
       "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-fachin-stf.jpg",
       "credito_foto": "Ministro Edson Fachin. Gustavo Moreno/STF (arquivo)"
+    },
+    {
+      "id": "2026-12-16-esqui-cross-country-cristian-ribera-e-ouro-e-aline-rocha-lev",
+      "data": "2026-12-16",
+      "editoria": "ESPORTE",
+      "titulo": "Esqui cross-country: Cristian Ribera é ouro e Aline Rocha leva prata na Finlândia",
+      "resumo": "Os brasileiros Cristian Ribera e Aline Rocha conquistaram ouro e prata na estreia da etapa da Copa do Mundo de esqui cross-country em Vuokatti, na Finlândia. Os dois disputaram na terça-feira (15) a prova de sprint da classe sitting, em que os atletas competem sentados. A etapa vai até sexta-feira (18).",
+      "texto": [
+        "Os brasileiros Cristian Ribera e Aline Rocha conquistaram ouro e prata na estreia da etapa da Copa do Mundo de esqui cross-country em Vuokatti, na Finlândia. Os dois disputaram na terça-feira (15) a prova de sprint da classe sitting, em que os atletas competem sentados. A etapa vai até sexta-feira (18).",
+        "Vice-campeão paralímpico no sprint em Milão-Cortina, Ribera venceu com 1min42s74, quase cinco segundos à frente do cazaque Yerbol Khamitov. Aline Rocha fez 2min05s78 e ficou a pouco mais de um segundo da alemã Anja Wicker. Foi a terceira medalha dela na temporada europeia: na semana passada, ela já tinha levado dois bronzes na Copa do Mundo de Biatlo, também em Vuokatti."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/esqui-cross-country-ribera-e-ouro-e-aline-rocha-prata-na-finlandia",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-ribera-planalto-b.jpg",
+      "credito_foto": "Lula Oficial/Planalto, março de 2026 (arquivo, CC BY-SA 4.0)"
+    },
+    {
+      "id": "2026-12-16-camara-aprova-estatuto-do-aprendiz-texto-vai-a-sancao-presid",
+      "data": "2026-12-16",
+      "editoria": "EMPREGO",
+      "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
+      "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Estatuto do Aprendiz, que reúne numa só lei as regras da aprendizagem profissional para adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência, sem limite de idade. O texto segue para sanção do presidente Luiz Inácio Lula da Silva.",
+      "texto": [
+        "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Estatuto do Aprendiz, que reúne numa só lei as regras da aprendizagem profissional para adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência, sem limite de idade. O texto segue para sanção do presidente Luiz Inácio Lula da Silva.",
+        "O contrato de aprendizagem poderá durar até dois anos, ou até três anos no caso de pessoas com deficiência, quando houver justificativa, e de aprendizes de curso técnico de nível médio. O projeto também permite contratos sucessivos em programas diferentes e mantém a obrigação de médias e grandes empresas contratarem aprendizes, entre 5% e 15% do quadro de trabalhadores."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-estatuto-aprendiz.jpg",
+      "credito_foto": "Marcelo Camargo/Agência Brasil"
+    },
+    {
+      "id": "2026-12-16-camara-aprova-regras-para-producao-e-venda-de-suplementos-co",
+      "data": "2026-12-16",
+      "editoria": "SAÚDE",
+      "titulo": "Câmara aprova regras para produção e venda de suplementos como whey e creatina",
+      "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) um projeto que cria normas para a produção, a publicidade, a venda e a fiscalização de suplementos alimentares, como whey protein e creatina. O texto traz obrigações para fabricantes, importadores, distribuidores e plataformas digitais e segue agora para o Senado.",
+      "texto": [
+        "A Câmara dos Deputados aprovou nesta quarta-feira (16) um projeto que cria normas para a produção, a publicidade, a venda e a fiscalização de suplementos alimentares, como whey protein e creatina. O texto traz obrigações para fabricantes, importadores, distribuidores e plataformas digitais e segue agora para o Senado.",
+        "Segundo o relator, deputado Felipe Carreras (PSB-PE), o mercado cresceu rápido sem controle suficiente, com produtos de composição irregular e rótulos enganosos. Pela proposta, será considerado suplemento alimentar o produto assim classificado pelas regras da Anvisa."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-suplementos-camara.jpg",
+      "credito_foto": "Kayo Magalhães/Câmara dos Deputados"
+    },
+    {
+      "id": "2026-12-16-acervo-da-biblioteca-nacional-vai-ajudar-a-criar-uma-intelig",
+      "data": "2026-12-16",
+      "editoria": "TECNOLOGIA",
+      "titulo": "Acervo da Biblioteca Nacional vai ajudar a criar uma inteligência artificial brasileira",
+      "resumo": "O acervo da Fundação Biblioteca Nacional será usado na criação de uma inteligência artificial brasileira. O protocolo de intenções foi assinado nesta semana, em Brasília, pela Biblioteca, pela Agência Brasileira de Inteligência (Abin) e pelo Laboratório Nacional de Computação Científica (LNCC).",
+      "texto": [
+        "O acervo da Fundação Biblioteca Nacional será usado na criação de uma inteligência artificial brasileira. O protocolo de intenções foi assinado nesta semana, em Brasília, pela Biblioteca, pela Agência Brasileira de Inteligência (Abin) e pelo Laboratório Nacional de Computação Científica (LNCC).",
+        "O projeto vai usar mais de 3 milhões de documentos de livre acesso, incluindo mais de 8 mil títulos de jornais e revistas digitalizados. Segundo o Ministério da Cultura, a ferramenta vai ampliar a consulta à memória brasileira. A ministra Margareth Menezes disse que o passo reforça a soberania digital do país."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-biblioteca-nacional-ia.jpg",
+      "credito_foto": "Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-16-senado-aprova-politica-nacional-de-economia-circular-que-vai",
+      "data": "2026-12-16",
+      "editoria": "MEIO AMBIENTE",
+      "titulo": "Senado aprova Política Nacional de Economia Circular, que vai à sanção",
+      "resumo": "O Senado aprovou nesta quarta-feira (16) o projeto que cria a Política Nacional de Economia Circular, modelo que prioriza a reciclagem, o reparo, o reuso e a remanufatura para manter os recursos em circulação. O texto segue para sanção presidencial.",
+      "texto": [
+        "O Senado aprovou nesta quarta-feira (16) o projeto que cria a Política Nacional de Economia Circular, modelo que prioriza a reciclagem, o reparo, o reuso e a remanufatura para manter os recursos em circulação. O texto segue para sanção presidencial.",
+        "A política cria mecanismos para estimular a gestão responsável nas empresas e incentiva a produção e o consumo sustentáveis. O relator, senador Jaques Wagner (PT-BA), recomendou manter quase todo o texto aprovado antes pelos senadores, e a recomendação foi seguida pelo plenário."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-economia-circular.jpg",
+      "credito_foto": "Edmar Chaperman/Funasa"
+    },
+    {
+      "id": "2026-12-16-linhas-8-e-9-artesp-da-sete-dias-para-viamobilidade-se-manif",
+      "data": "2026-12-16",
+      "editoria": "SERVIÇO",
+      "titulo": "Linhas 8 e 9: Artesp dá sete dias para ViaMobilidade se manifestar em processos",
+      "resumo": "Um dia depois do anúncio da intervenção nas linhas 8-Diamante e 9-Esmeralda de trens em São Paulo, a Artesp deu sete dias para a ViaMobilidade apresentar suas alegações finais em quatro processos que podem levar a punições. As notificações saíram no Diário Oficial desta quarta-feira (16).",
+      "texto": [
+        "Um dia depois do anúncio da intervenção nas linhas 8-Diamante e 9-Esmeralda de trens em São Paulo, a Artesp deu sete dias para a ViaMobilidade apresentar suas alegações finais em quatro processos que podem levar a punições. As notificações saíram no Diário Oficial desta quarta-feira (16).",
+        "No mesmo dia, o governo paulista publicou o decreto da intervenção, que vai durar 180 dias, sem prorrogação. O interventor será o presidente da CPTM, Michael Sotelo Cerqueira. A ViaMobilidade informou que vai se manifestar dentro do prazo."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/viamobilidade-tem-sete-dias-para-se-pronunciar-sobre-processos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-viamobilidade-artesp.jpg",
+      "credito_foto": "Rovena Rosa/Agência Brasil"
     },
     {
       "id": "2026-12-15-copa-do-mundo-feminina-de-2027-passa-de-1-milhao-de-ingresso",
