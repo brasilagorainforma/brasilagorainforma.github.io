@@ -1,6 +1,54 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-reveillon-em-copacabana-metrorio-comeca-a-vender-passaporte",
+      "data": "2026-12-16",
+      "editoria": "SERVIÇO",
+      "titulo": "Réveillon em Copacabana: MetrôRio começa a vender passaporte de ida e volta por R$ 15,80",
+      "resumo": "O MetrôRio começou nesta terça-feira (15) a vender o passaporte de embarque para a ida e a volta do réveillon 2027 na Praia de Copacabana. O bilhete custa R$ 15,80 e é digital, com QR Code, comprado pelo aplicativo ou pelo site da concessionária. Até domingo (20), também é possível comprar o QR Code impresso na bilheteria da estação Carioca, das 10h às 19h.",
+      "texto": [
+        "O MetrôRio começou nesta terça-feira (15) a vender o passaporte de embarque para a ida e a volta do réveillon 2027 na Praia de Copacabana. O bilhete custa R$ 15,80 e é digital, com QR Code, comprado pelo aplicativo ou pelo site da concessionária. Até domingo (20), também é possível comprar o QR Code impresso na bilheteria da estação Carioca, das 10h às 19h.",
+        "Na noite de 31 de dezembro, só embarca quem tiver o passaporte, a partir das 19h, na faixa de horário escolhida na compra (de hora em hora, das 19h à meia-noite). Na ida, o passageiro recebe uma pulseira de retorno, obrigatória para voltar entre a meia-noite e as 5h do dia 1º. A venda digital termina às 18h do dia 31 ou antes, se esgotar."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/metro-inicia-venda-de-passaportes-para-o-reveillon-em-copacabana",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-metro-reveillon.jpg",
+      "credito_foto": "Estação do metrô no Rio de Janeiro. Fernando Frazão/Agência Brasil (arquivo)"
+    },
+    {
+      "id": "2026-12-16-brasil-chega-a-quase-3-mil-casos-de-mpox-em-2026-o-maior-num",
+      "data": "2026-12-16",
+      "editoria": "SAÚDE",
+      "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026, o maior número desde 2022",
+      "resumo": "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026, segundo o painel do Ministério da Saúde. Com outros 97 casos prováveis, o total pode já ter passado de 3 mil, e há 2.534 casos em investigação. É o maior número desde 2022, quando a doença chegou ao país, e quase o triplo de 2025 (1.081). Foram quatro mortes neste ano.",
+      "texto": [
+        "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026, segundo o painel do Ministério da Saúde. Com outros 97 casos prováveis, o total pode já ter passado de 3 mil, e há 2.534 casos em investigação. É o maior número desde 2022, quando a doença chegou ao país, e quase o triplo de 2025 (1.081). Foram quatro mortes neste ano.",
+        "São Paulo lidera, com 954 casos confirmados e prováveis, seguido do Rio de Janeiro, com 861. Na última quinta-feira (10), o Ministério da Saúde recebeu 25 mil doses de vacina, que serão distribuídas pelo SUS com prioridade para os grupos de maior risco."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-mpox-virus.jpg",
+      "credito_foto": "Partículas do vírus da mpox vistas ao microscópio eletrônico (imagem colorizada). NIAID/Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "id": "2026-12-16-pf-faz-operacao-contra-grupo-que-fraudava-contas-de-clientes",
+      "data": "2026-12-16",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "PF faz operação contra grupo que fraudava contas de clientes da Caixa",
+      "resumo": "A Polícia Federal fez nesta terça-feira (15) a Operação Serviço Especializado contra um grupo investigado por invadir sistemas e aplicar fraudes eletrônicas contra correntistas da Caixa. Foram cumpridos um mandado de prisão preventiva e três de busca e apreensão em São Paulo, no Rio de Janeiro e em Armação dos Búzios (RJ). Segundo a PF, o grupo aliciava empregados e terceirizados do banco para instalar programas maliciosos e chegou a gerar ao menos 3.168 tokens de segurança em menos de um mês.",
+      "texto": [
+        "A Polícia Federal fez nesta terça-feira (15) a Operação Serviço Especializado contra um grupo investigado por invadir sistemas e aplicar fraudes eletrônicas contra correntistas da Caixa. Foram cumpridos um mandado de prisão preventiva e três de busca e apreensão em São Paulo, no Rio de Janeiro e em Armação dos Búzios (RJ). Segundo a PF, o grupo aliciava empregados e terceirizados do banco para instalar programas maliciosos e chegou a gerar ao menos 3.168 tokens de segurança em menos de um mês.",
+        "A PF orienta os clientes a não aceitar ajuda de desconhecidos nos caixas eletrônicos, proteger a senha na digitação e conferir se o cartão devolvido é mesmo o seu. Em caso de suspeita de fraude, a orientação é avisar o banco na hora e registrar ocorrência."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-pf-sede.jpg",
+      "credito_foto": "Viatura da Polícia Federal. Marcelo Camargo/Agência Brasil (arquivo)"
+    },
+    {
       "id": "2026-12-15-copa-do-mundo-feminina-de-2027-passa-de-1-milhao-de-ingresso",
       "data": "2026-12-15",
       "editoria": "FUTEBOL",
