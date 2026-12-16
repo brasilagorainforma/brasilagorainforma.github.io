@@ -1097,7 +1097,7 @@ function carregarOneSignal() {
     });
     const s = document.createElement("script");
     // cópia do SDK hospedada no próprio site (o iPhone não carregava do cdn.onesignal.com)
-    s.src = "/assets/onesignal/OneSignalSDK.page.es6.js?v=171900";
+    s.src = "/assets/onesignal/OneSignalSDK.page.es6.js?v=172900";
     s.defer = true;
     s.onerror = () => {
       osErro = "não carregou o arquivo de avisos do site";
@@ -1180,7 +1180,7 @@ async function testarConexao(linha) {
     }
   };
   const [cdn, api] = await Promise.all([
-    alvo("/assets/onesignal/OneSignalSDK.page.es6.js?v=171900"),
+    alvo("/assets/onesignal/OneSignalSDK.page.es6.js?v=172900"),
     alvo("https://api.onesignal.com/"),
   ]);
   if (linha) linha.textContent += ` · sdk: ${cdn} · api: ${api} · v${VERSAO_SITE}`;
@@ -1350,7 +1350,7 @@ setTimeout(() => {
 }, 750);
 
 // número da versão no rodapé (para saber se o celular está com a versão nova)
-const VERSAO_SITE = "171";
+const VERSAO_SITE = "172";
 setTimeout(() => {
   const r = document.querySelector(".rodape .wrap");
   if (r && !document.querySelector(".versao")) {
