@@ -24,7 +24,8 @@
       "resumo": "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026, segundo o painel do Ministério da Saúde. Com outros 97 casos prováveis, o total pode já ter passado de 3 mil, e há 2.534 casos em investigação. É o maior número desde 2022, quando a doença chegou ao país, e quase o triplo de 2025 (1.081). Foram quatro mortes neste ano.",
       "texto": [
         "O Brasil chegou nesta terça-feira (15) a 2.932 casos confirmados de mpox em 2026, segundo o painel do Ministério da Saúde. Com outros 97 casos prováveis, o total pode já ter passado de 3 mil, e há 2.534 casos em investigação. É o maior número desde 2022, quando a doença chegou ao país, e quase o triplo de 2025 (1.081). Foram quatro mortes neste ano.",
-        "São Paulo lidera, com 954 casos confirmados e prováveis, seguido do Rio de Janeiro, com 861. Na última quinta-feira (10), o Ministério da Saúde recebeu 25 mil doses de vacina, que serão distribuídas pelo SUS com prioridade para os grupos de maior risco.", "Atualização às 19h: a Secretaria da Saúde de São Paulo confirmou nesta quarta-feira (16) a segunda morte por mpox no estado em 2026, a de um homem de 41 anos de Mogi Guaçu que tinha uma doença autoimune. Nos dois casos, os exames identificaram o subclado Ib do vírus."
+        "São Paulo lidera, com 954 casos confirmados e prováveis, seguido do Rio de Janeiro, com 861. Na última quinta-feira (10), o Ministério da Saúde recebeu 25 mil doses de vacina, que serão distribuídas pelo SUS com prioridade para os grupos de maior risco.",
+        "Atualização às 19h: a Secretaria da Saúde de São Paulo confirmou nesta quarta-feira (16) a segunda morte por mpox no estado em 2026, a de um homem de 41 anos de Mogi Guaçu que tinha uma doença autoimune. Nos dois casos, os exames identificaram o subclado Ib do vírus."
       ],
       "fonte": "Agência Brasil",
       "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
@@ -383,6 +384,70 @@
       "imagem": "",
       "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-viamobilidade-artesp.jpg",
       "credito_foto": "Rovena Rosa/Agência Brasil"
+    },
+    {
+      "id": "2026-12-16-chuva-em-sp-marginal-tiete-e-bloqueada-rodizio-e-suspenso-e",
+      "data": "2026-12-16",
+      "editoria": "SERVIÇO",
+      "titulo": "Chuva em SP: Marginal Tietê é bloqueada, rodízio é suspenso e Defesa Civil emite alerta extremo",
+      "resumo": "A chuva que cai na capital paulista desde a manhã desta quarta-feira (16) fez rios transbordarem e alagou ruas e avenidas. A CET interrompeu a Marginal Tietê no sentido da Rodovia Castello Branco, perto da Ponte das Bandeiras, e a prefeitura suspendeu o rodízio municipal. Às 18h30, o congestionamento passava de 1,2 mil quilômetros.",
+      "texto": [
+        "A chuva que cai na capital paulista desde a manhã desta quarta-feira (16) fez rios transbordarem e alagou ruas e avenidas. A CET interrompeu a Marginal Tietê no sentido da Rodovia Castello Branco, perto da Ponte das Bandeiras, e a prefeitura suspendeu o rodízio municipal. Às 18h30, o congestionamento passava de 1,2 mil quilômetros.",
+        "Pela manhã, a Defesa Civil do estado enviou um alerta extremo, o nível máximo de aviso, para as zonas leste e norte e cidades vizinhas: em 72 horas choveu 123 milímetros na capital, o previsto para 20 dias de dezembro. Segundo o órgão, 22 pessoas morreram no estado desde o início da operação de chuvas, em 15 de outubro, e a chuva deve continuar pelo menos até sexta-feira (18)."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-bloqueia-marginal-tiete-e-prefeitura-suspende-rodizio-em-sp",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-chuva-sp-marginal.jpg",
+      "credito_foto": "Paulo Pinto/Agência Brasil"
+    },
+    {
+      "id": "2026-12-16-receitas-do-sus-poderao-ter-desenhos-e-videos-a-partir-de-ja",
+      "data": "2026-12-16",
+      "editoria": "SAÚDE",
+      "titulo": "Receitas do SUS poderão ter desenhos e vídeos a partir de janeiro",
+      "resumo": "A partir de janeiro, médicos e profissionais do SUS poderão usar desenhos e vídeos nas receitas para orientar pacientes com baixo letramento ou com deficiência visual. O anúncio foi feito nesta quarta-feira (16) pelo Ministério da Saúde.",
+      "texto": [
+        "A partir de janeiro, médicos e profissionais do SUS poderão usar desenhos e vídeos nas receitas para orientar pacientes com baixo letramento ou com deficiência visual. O anúncio foi feito nesta quarta-feira (16) pelo Ministério da Saúde.",
+        "A ferramenta vem de um acordo com a plataforma Cuidado para Todos, criada em Petrolina (PE), e vai funcionar dentro do prontuário eletrônico das unidades de saúde. Segundo a secretária de Atenção Primária, Ana Luíza Caldas, o paciente já sai do consultório com os remédios, os horários e as orientações em formato fácil de entender."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-receitas-desenhos-sus.jpg",
+      "credito_foto": "Tomaz Silva/Agência Brasil"
+    },
+    {
+      "id": "2026-12-16-anvisa-suspende-importacao-de-insumos-para-canetas-emagreced",
+      "data": "2026-12-16",
+      "editoria": "SAÚDE",
+      "titulo": "Anvisa suspende importação de insumos para canetas emagrecedoras manipuladas",
+      "resumo": "A Anvisa suspendeu por 270 dias a importação dos insumos usados por farmácias de manipulação para fabricar remédios que imitam o hormônio GLP-1, como a semaglutida e a tirzepatida, usados nas canetas emagrecedoras. Na mesma decisão, a agência rejeitou uma proposta de novas regras para a manipulação, por entender que não reduziam os riscos sanitários.",
+      "texto": [
+        "A Anvisa suspendeu por 270 dias a importação dos insumos usados por farmácias de manipulação para fabricar remédios que imitam o hormônio GLP-1, como a semaglutida e a tirzepatida, usados nas canetas emagrecedoras. Na mesma decisão, a agência rejeitou uma proposta de novas regras para a manipulação, por entender que não reduziam os riscos sanitários.",
+        "As canetas industrializadas continuam à venda normalmente. A associação das farmácias de manipulação de preparações estéreis criticou a medida e disse que ela atinge empresas regulares e irregulares e pode afetar o tratamento de pacientes."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-anvisa-canetas.jpg",
+      "credito_foto": "Caroline Morais/Ministério da Saúde"
+    },
+    {
+      "id": "2026-12-16-senado-aprova-pl-dos-mercados-digitais-que-amplia-fiscalizac",
+      "data": "2026-12-16",
+      "editoria": "TECNOLOGIA",
+      "titulo": "Senado aprova PL dos Mercados Digitais, que amplia fiscalização do Cade sobre big techs",
+      "resumo": "O Senado aprovou nesta quarta-feira (16), por 39 votos a 34, o PL dos Mercados Digitais, que regula a concorrência entre plataformas e amplia os poderes do Cade para fiscalizar as big techs. O texto segue para sanção do presidente Luiz Inácio Lula da Silva.",
+      "texto": [
+        "O Senado aprovou nesta quarta-feira (16), por 39 votos a 34, o PL dos Mercados Digitais, que regula a concorrência entre plataformas e amplia os poderes do Cade para fiscalizar as big techs. O texto segue para sanção do presidente Luiz Inácio Lula da Silva.",
+        "Empresas de tecnologia com faturamento acima de R$ 5 bilhões no Brasil ou de R$ 50 bilhões no mundo, que reúnam outras características previstas no texto, poderão ser classificadas como agentes de relevância sistêmica e ficar sob monitoramento do Cade, que ganha uma superintendência própria para o tema. O relator foi o senador Veneziano Vital do Rêgo (MDB-PB)."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-16-mercados-digitais-senado.jpg",
+      "credito_foto": "Fabio Rodrigues-Pozzebom/Agência Brasil (arquivo)"
     },
     {
       "id": "2026-12-15-copa-do-mundo-feminina-de-2027-passa-de-1-milhao-de-ingresso",
