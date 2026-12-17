@@ -1,6 +1,54 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-hugo-motta-recebe-apoio-de-15-partidos-para-seguir-na-presid",
+      "data": "2026-12-17",
+      "editoria": "POLÍTICA",
+      "titulo": "Hugo Motta recebe apoio de 15 partidos para seguir na presidência da Câmara",
+      "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), recebeu nesta quarta-feira (16) o apoio de 15 partidos para a reeleição no comando da Casa, na próxima legislatura, a partir de 2027. O bloco reúne 366 deputados de PT, PSD, Republicanos, Solidariedade, Avante, Podemos, PSDB, PP, União Brasil, PV, PRD, PCdoB, PSB, PDT e MDB.",
+      "texto": [
+        "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), recebeu nesta quarta-feira (16) o apoio de 15 partidos para a reeleição no comando da Casa, na próxima legislatura, a partir de 2027. O bloco reúne 366 deputados de PT, PSD, Republicanos, Solidariedade, Avante, Podemos, PSDB, PP, União Brasil, PV, PRD, PCdoB, PSB, PDT e MDB.",
+        "Motta destacou o diálogo entre os partidos para aprovar projetos nos últimos dois anos e disse que buscou garantir a estabilidade do país e instituições fortes. Ele também anunciou que, se for reeleito, a Mesa Diretora terá PSD, União Brasil, PT, PP, Podemos e MDB."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-recebe-apoio-de-15-partidos-para-manter-presidencia-da-camara",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-17-motta-15-partidos.jpg",
+      "credito_foto": "Kayo Magalhães/Câmara dos Deputados"
+    },
+    {
+      "id": "2026-12-17-governo-mantem-imposto-de-12-sobre-exportacao-de-petroleo-po",
+      "data": "2026-12-17",
+      "editoria": "ECONOMIA",
+      "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo por mais 60 dias",
+      "resumo": "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex-Camex) decidiu nesta quarta-feira (16) manter em 12% o Imposto de Exportação sobre o petróleo bruto por até 60 dias. A cobrança terminaria em 31 de dezembro.",
+      "texto": [
+        "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex-Camex) decidiu nesta quarta-feira (16) manter em 12% o Imposto de Exportação sobre o petróleo bruto por até 60 dias. A cobrança terminaria em 31 de dezembro.",
+        "Segundo o Ministério do Desenvolvimento, Indústria, Comércio e Serviços, a decisão leva em conta a piora da situação no Oriente Médio, com novas tensões entre Estados Unidos e Irã e no Estreito de Ormuz. Nesta quarta, o barril do tipo Brent fechou a US$ 86,18, alta de 3,62%. O imposto foi criado em março para compensar a redução de tributos federais sobre o diesel."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-17-plataforma-p51.jpg",
+      "credito_foto": "Divulgação Petrobras/Agência Brasil (arquivo)"
+    },
+    {
+      "id": "2026-12-17-preservativos-femininos-e-simuladores-medicos-ficam-livres-d",
+      "data": "2026-12-17",
+      "editoria": "SAÚDE",
+      "titulo": "Preservativos femininos e simuladores médicos ficam livres de imposto de importação por um ano",
+      "resumo": "Preservativos femininos e simuladores médicos de alta fidelidade não vão pagar Imposto de Importação pelos próximos 12 meses. A decisão foi tomada nesta quarta-feira (16) pelo Gecex-Camex, ligado ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços.",
+      "texto": [
+        "Preservativos femininos e simuladores médicos de alta fidelidade não vão pagar Imposto de Importação pelos próximos 12 meses. A decisão foi tomada nesta quarta-feira (16) pelo Gecex-Camex, ligado ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços.",
+        "A tarifa dos preservativos femininos era de 9%, e a dos simuladores, de 14,4%. A proposta dos preservativos partiu do Ministério da Saúde e prevê uma cota de importação de 2,5 mil toneladas no período. Os simuladores são usados no ensino, na pesquisa e na capacitação de profissionais de saúde."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-17-preservativos-simuladores.jpg",
+      "credito_foto": "Marcello Casal Jr./Agência Brasil"
+    },
+    {
       "id": "2026-12-16-reveillon-em-copacabana-metrorio-comeca-a-vender-passaporte",
       "data": "2026-12-16",
       "editoria": "SERVIÇO",
