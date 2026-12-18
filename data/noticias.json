@@ -1,6 +1,54 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-congresso-aprova-orcamento-de-2027-com-salario-minimo-de-r-1",
+      "data": "2026-12-18",
+      "editoria": "CONGRESSO",
+      "titulo": "Congresso aprova Orçamento de 2027 com salário mínimo de R$ 1.743",
+      "resumo": "O Congresso Nacional aprovou na noite de quinta-feira (17), em sessão conjunta, o Orçamento de 2027 (PLN 24/26). O texto prevê despesas de R$ 7,5 trilhões e segue para sanção presidencial.",
+      "texto": [
+        "O Congresso Nacional aprovou na noite de quinta-feira (17), em sessão conjunta, o Orçamento de 2027 (PLN 24/26). O texto prevê despesas de R$ 7,5 trilhões e segue para sanção presidencial.",
+        "O Orçamento fixa o salário mínimo no valor atualizado de R$ 1.743 e destina R$ 57,4 bilhões a emendas parlamentares. A proposta já considera as medidas de ajuste fiscal aprovadas recentemente pelo Congresso."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-18-congresso-fachada.jpg",
+      "credito_foto": "Agência Senado/Wikimedia Commons (CC BY 2.0)"
+    },
+    {
+      "id": "2026-12-18-cristian-ribera-conquista-o-2o-ouro-na-copa-do-mundo-de-esqu",
+      "data": "2026-12-18",
+      "editoria": "ESPORTE",
+      "titulo": "Cristian Ribera conquista o 2º ouro na Copa do Mundo de esqui na Finlândia",
+      "resumo": "O rondoniense Cristian Ribera, de 24 anos, ganhou nesta quinta-feira (17) sua segunda medalha de ouro na etapa de Vuokatti, na Finlândia, da Copa do Mundo de esqui cross-country paralímpico. Um dia depois de vencer o sprint, ele foi o mais rápido na prova de 10 km da classe sitting, para atletas que competem sentados.",
+      "texto": [
+        "O rondoniense Cristian Ribera, de 24 anos, ganhou nesta quinta-feira (17) sua segunda medalha de ouro na etapa de Vuokatti, na Finlândia, da Copa do Mundo de esqui cross-country paralímpico. Um dia depois de vencer o sprint, ele foi o mais rápido na prova de 10 km da classe sitting, para atletas que competem sentados.",
+        "Na prova feminina de 10 km, Aline Rocha ficou com o bronze, a quarta medalha dela na temporada europeia."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/cristian-ribera-fatura-2o-ouro-em-copa-do-mundo-de-esqui-cross-country",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-18-ribera-10km.jpg",
+      "credito_foto": "Joosep Martinson/MMNT/FIS"
+    },
+    {
+      "id": "2026-12-18-edital-selecao-tv-brasil-2027-vai-investir-r-70-milhoes-em-s",
+      "data": "2026-12-18",
+      "editoria": "CULTURA",
+      "titulo": "Edital Seleção TV Brasil 2027 vai investir R$ 70 milhões em séries para a TV pública",
+      "resumo": "A EBC lançou nesta quinta-feira (17), em Salvador (BA), a segunda edição do Seleção TV Brasil. O edital vai destinar R$ 70 milhões do Fundo Setorial do Audiovisual, via Ancine, à produção de séries independentes para a televisão pública.",
+      "texto": [
+        "A EBC lançou nesta quinta-feira (17), em Salvador (BA), a segunda edição do Seleção TV Brasil. O edital vai destinar R$ 70 milhões do Fundo Setorial do Audiovisual, via Ancine, à produção de séries independentes para a televisão pública.",
+        "As produções serão nas linhas infantil, infantojuvenil e sociedade e cultura, com as crianças brasileiras no centro desta edição. O anúncio foi feito no NordesteLAB, pela diretora-presidente da EBC, Antonia Pellegrino, e pela diretora de Conteúdo e Programação, Maria Augusta Ramos."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-18-selecao-tv-brasil.jpg",
+      "credito_foto": "Dandara Lima/EBC"
+    },
+    {
       "id": "2026-12-17-hugo-motta-recebe-apoio-de-15-partidos-para-seguir-na-presid",
       "data": "2026-12-17",
       "editoria": "POLÍTICA",
@@ -328,14 +376,14 @@
       "id": "2026-12-17-congresso-derruba-17-vetos-e-restabelece-reajustes-de-servid",
       "data": "2026-12-17",
       "editoria": "CONGRESSO",
-      "titulo": "Congresso derruba 17 vetos e restabelece reajustes de servidores",
-      "resumo": "Em sessão nesta quinta-feira (17), o Congresso Nacional manteve 23 vetos presidenciais e derrubou 17, seis deles integrais. Os trechos restabelecidos seguem para promulgação.",
+      "titulo": "Congresso derruba 18 vetos e restabelece reajustes de servidores",
+      "resumo": "Em sessão nesta quinta-feira (17), o Congresso Nacional manteve 23 vetos presidenciais e derrubou 18, seis deles integrais. Os trechos restabelecidos seguem para promulgação.",
       "texto": [
-        "Em sessão nesta quinta-feira (17), o Congresso Nacional manteve 23 vetos presidenciais e derrubou 17, seis deles integrais. Os trechos restabelecidos seguem para promulgação.",
-        "Entre os vetos derrubados estão quatro sobre reajustes e benefícios de servidores do Judiciário, do Ministério Público da União, do Senado e do Tribunal de Contas da União, com aumentos de 8% em julho de 2027 e mais 8% em julho de 2028. Na mesma sessão, os parlamentares devem votar o Orçamento de 2027."
+        "Em sessão nesta quinta-feira (17), o Congresso Nacional manteve 23 vetos presidenciais e derrubou 18, seis deles integrais. Os trechos restabelecidos seguem para promulgação.",
+        "Entre os vetos derrubados estão quatro sobre reajustes e benefícios de servidores. Para o Judiciário e o Ministério Público da União, voltam os aumentos de 8% em julho de 2027 e mais 8% em julho de 2028. No Senado e no Tribunal de Contas da União, a derrubada foi parcial: valem os reajustes escalonados de 2027 a 2029, sem os efeitos retroativos a 2026. Na mesma sessão, os parlamentares devem votar o Orçamento de 2027."
       ],
       "fonte": "Agência Brasil",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-17-vetos-e-restabelece-reajustes-de-servidores",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores",
       "imagem": "",
       "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-17-congresso-vetos.jpg",
       "credito_foto": "Vinicius Loures/Câmara dos Deputados"
