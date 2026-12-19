@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-19-homicidios-caem-10-3-em-2026-e-chegam-ao-menor-numero-da-ser",
+      "data": "2026-12-19",
+      "editoria": "SEGURANÇA",
+      "titulo": "Homicídios caem 10,3% em 2026 e chegam ao menor número da série histórica",
+      "resumo": "O Brasil registrou 25.936 homicídios dolosos de janeiro a novembro de 2026, segundo o Ministério da Justiça e Segurança Pública. São 2.971 vítimas a menos que no mesmo período de 2025 (28.907), uma queda de 10,3%, e o menor número da série iniciada em 2015. O pior ano foi 2017, com 51.136 homicídios.",
+      "texto": [
+        "O Brasil registrou 25.936 homicídios dolosos de janeiro a novembro de 2026, segundo o Ministério da Justiça e Segurança Pública. São 2.971 vítimas a menos que no mesmo período de 2025 (28.907), uma queda de 10,3%, e o menor número da série iniciada em 2015. O pior ano foi 2017, com 51.136 homicídios.",
+        "Os feminicídios também caíram: foram 1.335 vítimas de janeiro a novembro, contra 1.419 em 2025, redução de 5,9% e o menor número para o período desde 2022. Mesmo com a queda, a taxa brasileira, de 12,11 homicídios por 100 mil habitantes, ainda é maior que a de vizinhos como Argentina, Bolívia, Paraguai e Peru."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-19-homicidios-queda.jpg",
+      "credito_foto": "Paulo Pinto/Agência Brasil"
+    },
+    {
       "id": "2026-12-18-congresso-aprova-orcamento-de-2027-com-salario-minimo-de-r-1",
       "data": "2026-12-18",
       "editoria": "CONGRESSO",
