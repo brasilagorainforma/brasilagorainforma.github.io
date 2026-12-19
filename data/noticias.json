@@ -177,6 +177,38 @@
       "credito_foto": "Defesa Civil SP/Divulgação"
     },
     {
+      "id": "2026-12-19-gabriel-medina-e-tetracampeao-mundial-de-surfe-no-havai",
+      "data": "2026-12-19",
+      "editoria": "ESPORTE",
+      "titulo": "Gabriel Medina é tetracampeão mundial de surfe no Havaí",
+      "resumo": "Gabriel Medina garantiu neste sábado (19), no Havaí, o quarto título mundial da carreira. O brasileiro venceu o australiano Ethan Ewing nas quartas de final da etapa de Pipeline, a última da temporada, e assegurou matematicamente a taça. Ele já tinha sido campeão em 2014, 2018 e 2021.",
+      "texto": [
+        "Gabriel Medina garantiu neste sábado (19), no Havaí, o quarto título mundial da carreira. O brasileiro venceu o australiano Ethan Ewing nas quartas de final da etapa de Pipeline, a última da temporada, e assegurou matematicamente a taça. Ele já tinha sido campeão em 2014, 2018 e 2021.",
+        "Com o tetra, Medina passa a ser o terceiro surfista com mais títulos mundiais da história, atrás de Kelly Slater (11) e Mark Richards (5). É a nona vez nas últimas 12 temporadas que o Brasil termina no topo do surfe mundial."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-19-medina-c.jpg",
+      "credito_foto": "Arquivo 2012: Jim Bahn/Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "id": "2026-12-19-conta-de-luz-subiu-9-3-em-media-em-2026-acima-da-inflacao-ap",
+      "data": "2026-12-19",
+      "editoria": "ECONOMIA",
+      "titulo": "Conta de luz subiu 9,3% em média em 2026, acima da inflação, aponta Aneel",
+      "resumo": "As tarifas de energia tiveram efeito médio de alta de 9,3% em 2026, segundo a quarta edição do boletim InfoTarifa, divulgada pela Aneel na sexta-feira (18). O índice ficou acima da inflação projetada para o ano, de 5,2% pelo IPCA e 6,8% pelo IGP-M. Na prática, uma conta de R$ 200 passaria a cerca de R$ 218,60 com o mesmo consumo.",
+      "texto": [
+        "As tarifas de energia tiveram efeito médio de alta de 9,3% em 2026, segundo a quarta edição do boletim InfoTarifa, divulgada pela Aneel na sexta-feira (18). O índice ficou acima da inflação projetada para o ano, de 5,2% pelo IPCA e 6,8% pelo IGP-M. Na prática, uma conta de R$ 200 passaria a cerca de R$ 218,60 com o mesmo consumo.",
+        "A principal causa foi o aumento da Conta de Desenvolvimento Energético (CDE), que reúne subsídios pagos na tarifa e somou R$ 57,14 bilhões em 12 meses. Dezembro segue com bandeira verde, sem cobrança extra, e a Aneel anuncia a bandeira de janeiro no dia 23 de dezembro."
+      ],
+      "fonte": "Aneel",
+      "link": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-lanca-quarta-edicao-do-boletim-infotarifa",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-19-conta-luz-lampada.jpg",
+      "credito_foto": "Imagem ilustrativa. Boys in Bristol Photography/Pexels"
+    },
+    {
       "id": "2026-12-18-congresso-aprova-orcamento-de-2027-com-salario-minimo-de-r-1",
       "data": "2026-12-18",
       "editoria": "CONGRESSO",
