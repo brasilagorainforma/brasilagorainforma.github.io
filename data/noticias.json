@@ -17,6 +17,54 @@
       "credito_foto": "Paulo Pinto/Agência Brasil"
     },
     {
+      "id": "2026-12-19-aeroportos-devem-receber-mais-de-8-5-milhoes-de-passageiros",
+      "data": "2026-12-19",
+      "editoria": "ECONOMIA",
+      "titulo": "Aeroportos devem receber mais de 8,5 milhões de passageiros até 5 de janeiro",
+      "resumo": "Os aeroportos do país devem receber mais de 8,5 milhões de passageiros entre este sábado (19) e 5 de janeiro de 2027, segundo o Ministério do Turismo. Guarulhos lidera a movimentação, com 1,6 milhão de passageiros previstos, seguido de Brasília, com 1,5 milhão. Congonhas deve ter 1 milhão de assentos e o Galeão, no Rio, 880 mil.",
+      "texto": [
+        "Os aeroportos do país devem receber mais de 8,5 milhões de passageiros entre este sábado (19) e 5 de janeiro de 2027, segundo o Ministério do Turismo. Guarulhos lidera a movimentação, com 1,6 milhão de passageiros previstos, seguido de Brasília, com 1,5 milhão. Congonhas deve ter 1 milhão de assentos e o Galeão, no Rio, 880 mil.",
+        "Brasília terá movimento extra por causa da posse presidencial, marcada para 5 de janeiro. Para quem vai viajar, a recomendação é chegar com antecedência ao aeroporto e acompanhar a situação do voo pelos canais da companhia aérea."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-19-aeroporto-brasilia.jpg",
+      "credito_foto": "Rafa Neddermeyer/Agência Brasil"
+    },
+    {
+      "id": "2026-12-19-transposicao-do-sao-francisco-funcionou-como-seguro-durante",
+      "data": "2026-12-19",
+      "editoria": "BRASIL",
+      "titulo": "Transposição do São Francisco funcionou como seguro durante a seca, aponta estudo",
+      "resumo": "Um estudo da FGV Ibre, divulgado na quarta-feira (16), acompanhou os 156 municípios que passaram a receber água da transposição do Rio São Francisco a partir de 2017 e comparou com outros 241 municípios. Nos períodos de seca, as cidades atendidas tiveram menos abandono escolar, menos internações de crianças e menos perdas na lavoura.",
+      "texto": [
+        "Um estudo da FGV Ibre, divulgado na quarta-feira (16), acompanhou os 156 municípios que passaram a receber água da transposição do Rio São Francisco a partir de 2017 e comparou com outros 241 municípios. Nos períodos de seca, as cidades atendidas tiveram menos abandono escolar, menos internações de crianças e menos perdas na lavoura.",
+        "Segundo os pesquisadores Ramon Lima Ribeiro, Christiano Penna e Flávio Ataliba Barreto, o projeto funcionou como uma espécie de seguro: o efeito aparece justamente nos anos de estiagem, quando a água garantida evita os piores impactos sobre a população."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-19-transposicao-cabrobo.jpg",
+      "credito_foto": "Marcelo Camargo/Agência Brasil"
+    },
+    {
+      "id": "2026-12-19-stf-prorroga-por-90-dias-suspensao-de-multas-da-nr-1-sobre-r",
+      "data": "2026-12-19",
+      "editoria": "BRASIL",
+      "titulo": "STF prorroga por 90 dias suspensão de multas da NR-1 sobre riscos psicossociais no trabalho",
+      "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal, prorrogou por mais 90 dias, a partir de 23 de dezembro, a suspensão das penalidades previstas em cinco dispositivos da Norma Regulamentadora nº 1 (NR-1) sobre riscos psicossociais no trabalho. A decisão vale até março e foi tomada em três ações (ADPFs 1316, 1333 e 1340).",
+      "texto": [
+        "O ministro André Mendonça, do Supremo Tribunal Federal, prorrogou por mais 90 dias, a partir de 23 de dezembro, a suspensão das penalidades previstas em cinco dispositivos da Norma Regulamentadora nº 1 (NR-1) sobre riscos psicossociais no trabalho. A decisão vale até março e foi tomada em três ações (ADPFs 1316, 1333 e 1340).",
+        "O prazo extra serve para que as partes continuem a conciliação conduzida com a Advocacia-Geral da União. A NR-1 trata da gestão de riscos ocupacionais e passou a incluir fatores como estresse e assédio no ambiente de trabalho."
+      ],
+      "fonte": "STF",
+      "link": "https://noticias.stf.jus.br/postsnoticias/riscos-psicossociais-no-trabalho-stf-prorroga-ate-marco-suspensao-de-penalidades-previstas-na-nr-1/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-19-mendonca-plenario.jpg",
+      "credito_foto": "Victor Piemonte/STF"
+    },
+    {
       "id": "2026-12-18-congresso-aprova-orcamento-de-2027-com-salario-minimo-de-r-1",
       "data": "2026-12-18",
       "editoria": "CONGRESSO",
