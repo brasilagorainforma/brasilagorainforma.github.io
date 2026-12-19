@@ -129,6 +129,54 @@
       "credito_foto": "Nelson Jr./SCO/STF"
     },
     {
+      "id": "2026-12-19-moraes-revisa-mais-40-penas-do-8-de-janeiro-e-total-chega-a",
+      "data": "2026-12-19",
+      "editoria": "BRASIL",
+      "titulo": "Moraes revisa mais 40 penas do 8 de janeiro e total chega a 107 pela Lei da Dosimetria",
+      "resumo": "O ministro Alexandre de Moraes, do STF, despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos de 8 de janeiro de 2023. Somadas às 30 decisões de sexta-feira (18) e às 37 de quinta-feira (17), já são 107 penas recalculadas para baixo. A prioridade é para condenados presos e com as menores penas, e as decisões estão no portal do STF.",
+      "texto": [
+        "O ministro Alexandre de Moraes, do STF, despachou neste sábado (19) a revisão das penas de mais 40 condenados pelos atos de 8 de janeiro de 2023. Somadas às 30 decisões de sexta-feira (18) e às 37 de quinta-feira (17), já são 107 penas recalculadas para baixo. A prioridade é para condenados presos e com as menores penas, e as decisões estão no portal do STF.",
+        "O novo cálculo segue os critérios do julgamento que validou a Lei da Dosimetria, que também mudou as regras de progressão de regime: o tempo mínimo de cumprimento para o benefício caiu de um quinto para um sexto da pena nesses crimes. A decisão pode alcançar 454 condenados, mas cada um precisa pedir a revisão ao juiz da execução penal."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-19-moraes-plenario.jpg",
+      "credito_foto": "Alejandro Zambrana/STF"
+    },
+    {
+      "id": "2026-12-19-stf-marca-audiencia-sobre-reparacao-de-brumadinho-para-o-dia",
+      "data": "2026-12-19",
+      "editoria": "BRASIL",
+      "titulo": "STF marca audiência sobre reparação de Brumadinho para o dia em que a tragédia completa 8 anos",
+      "resumo": "O ministro Gilmar Mendes, do STF, marcou para 25 de janeiro uma audiência sobre a reparação às vítimas do rompimento das barragens da Vale em Brumadinho (MG), data em que a tragédia completa oito anos. O colapso no Córrego do Feijão matou 272 pessoas e espalhou cerca de 12 milhões de metros cúbicos de rejeitos, atingindo ao menos 20 municípios.",
+      "texto": [
+        "O ministro Gilmar Mendes, do STF, marcou para 25 de janeiro uma audiência sobre a reparação às vítimas do rompimento das barragens da Vale em Brumadinho (MG), data em que a tragédia completa oito anos. O colapso no Córrego do Feijão matou 272 pessoas e espalhou cerca de 12 milhões de metros cúbicos de rejeitos, atingindo ao menos 20 municípios.",
+        "Gilmar é relator de uma ação em que o Instituto Brasileiro de Mineração (Ibram) questiona decisões da Justiça mineira que obrigam a Vale a manter pagamentos mensais a 160 mil atingidos. O ministro negou interromper os pagamentos por liminar e disse que qualquer mudança precisa de uma transição planejada, porque o dinheiro garante o sustento das famílias."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-19-brumadinho-582.jpg",
+      "credito_foto": "Arquivo 2019: Ibama/Wikimedia Commons (CC BY-SA 2.0)"
+    },
+    {
+      "id": "2026-12-19-defesa-civil-de-sp-emite-alerta-vermelho-para-temporais-de-m",
+      "data": "2026-12-19",
+      "editoria": "BRASIL",
+      "titulo": "Defesa Civil de SP emite alerta vermelho para temporais de Mogi a Piracicaba, incluindo Campinas",
+      "resumo": "A Defesa Civil de São Paulo emitiu alerta vermelho neste sábado (19) para a faixa que vai de Mogi das Cruzes a Piracicaba, incluindo Campinas. Calor e umidade podem provocar chuva forte localizada, com raios e rajadas de vento, e o solo encharcado pelas chuvas dos últimos dias aumenta o risco de alagamentos, enxurradas e deslizamentos.",
+      "texto": [
+        "A Defesa Civil de São Paulo emitiu alerta vermelho neste sábado (19) para a faixa que vai de Mogi das Cruzes a Piracicaba, incluindo Campinas. Calor e umidade podem provocar chuva forte localizada, com raios e rajadas de vento, e o solo encharcado pelas chuvas dos últimos dias aumenta o risco de alagamentos, enxurradas e deslizamentos.",
+        "Para receber avisos por SMS, basta mandar o CEP para o número 40199. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros). Dez cidades das regiões de Campinas e Piracicaba estão em situação de emergência desde o dia 10 por causa das enchentes de 6 e 7 de dezembro."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-em-mogi-piracicaba-e-campinas",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-19-defesa-civil-boletim.jpg",
+      "credito_foto": "Defesa Civil SP/Divulgação"
+    },
+    {
       "id": "2026-12-18-congresso-aprova-orcamento-de-2027-com-salario-minimo-de-r-1",
       "data": "2026-12-18",
       "editoria": "CONGRESSO",
