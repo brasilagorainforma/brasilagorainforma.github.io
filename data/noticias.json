@@ -1,6 +1,22 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-receita-apreende-63-toneladas-de-mochilas-infantis-suspeitas",
+      "data": "2026-12-20",
+      "editoria": "BRASIL",
+      "titulo": "Receita apreende 63 toneladas de mochilas infantis suspeitas de falsificação no Rio",
+      "resumo": "A Receita Federal apreendeu nesta semana três contêineres vindos da China com cerca de 63,4 toneladas de mochilas infantis suspeitas de falsificação. As cargas, avaliadas em aproximadamente R$ 6 milhões, foram interceptadas nos portos do Rio de Janeiro e de Itaguaí.",
+      "texto": [
+        "A Receita Federal apreendeu nesta semana três contêineres vindos da China com cerca de 63,4 toneladas de mochilas infantis suspeitas de falsificação. As cargas, avaliadas em aproximadamente R$ 6 milhões, foram interceptadas nos portos do Rio de Janeiro e de Itaguaí.",
+        "Segundo a Receita, as estampas de marcas conhecidas estavam parcialmente cobertas por adesivos com desenhos genéricos, numa tentativa de enganar a fiscalização. Representantes das marcas confirmaram os indícios de pirataria e devem apresentar laudos nos próximos dias. Em nota, a Receita disse que a ação protege o consumidor de produtos sem garantia de qualidade e garante concorrência leal a quem vende dentro da lei."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-20-porto-rio.jpg",
+      "credito_foto": "Arquivo: Tânia Rêgo/Agência Brasil"
+    },
+    {
       "id": "2026-12-19-homicidios-caem-10-3-em-2026-e-chegam-ao-menor-numero-da-ser",
       "data": "2026-12-19",
       "editoria": "SEGURANÇA",
