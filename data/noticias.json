@@ -97,6 +97,54 @@
       "credito_foto": "Arquivo: STF/Flickr (domínio público)"
     },
     {
+      "id": "2026-12-21-stf-comeca-a-julgar-limites-das-decisoes-individuais-de-mini",
+      "data": "2026-12-21",
+      "editoria": "BRASIL",
+      "titulo": "STF começa a julgar limites das decisões individuais de ministros; votação vai até 8 de janeiro",
+      "resumo": "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, convocou uma sessão virtual extraordinária do plenário, aberta às 12h desta segunda-feira (21) e com término às 12h de 8 de janeiro de 2027, para analisar uma questão de ordem do ministro Gilmar Mendes sobre os limites das decisões monocráticas, aquelas tomadas por um ministro sozinho.",
+      "texto": [
+        "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, convocou uma sessão virtual extraordinária do plenário, aberta às 12h desta segunda-feira (21) e com término às 12h de 8 de janeiro de 2027, para analisar uma questão de ordem do ministro Gilmar Mendes sobre os limites das decisões monocráticas, aquelas tomadas por um ministro sozinho.",
+        "O objetivo é evitar que um ministro suspenda ou modifique, individualmente, decisões de outro ministro. Para Gilmar Mendes, divergências desse tipo devem ser resolvidas pelo colegiado. O pedido foi feito depois de uma sequência de decisões sobre a diplomação do senador eleito pelo Paraná Deltan Dallagnol."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-18-stf-encerramento-3.jpg",
+      "credito_foto": "Arquivo: STF/Flickr (domínio público)"
+    },
+    {
+      "id": "2026-12-21-mercado-preve-inflacao-de-5-38-em-2027-mas-reduz-a-projecao",
+      "data": "2026-12-21",
+      "editoria": "ECONOMIA",
+      "titulo": "Mercado prevê inflação de 5,38% em 2027, mas reduz a projeção da Selic para 12,75%",
+      "resumo": "O mercado financeiro elevou a previsão de inflação para 2027 de 5,32% para 5,38%, segundo o boletim Focus divulgado pelo Banco Central nesta segunda-feira (21). Para 2026, a projeção do IPCA ficou em 5,20%. As duas estimativas estão acima do teto da meta, de 4,5%.",
+      "texto": [
+        "O mercado financeiro elevou a previsão de inflação para 2027 de 5,32% para 5,38%, segundo o boletim Focus divulgado pelo Banco Central nesta segunda-feira (21). Para 2026, a projeção do IPCA ficou em 5,20%. As duas estimativas estão acima do teto da meta, de 4,5%.",
+        "Mesmo com a inflação maior, o mercado reduziu a previsão da taxa básica de juros, a Selic, para o fim de 2027, de 13% para 12,75% ao ano. Na quarta-feira (23), o IBGE divulga o IPCA-15 de dezembro, considerado a prévia da inflação."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-21-feira-precos.jpg",
+      "credito_foto": "Arquivo: Wilfredo Rodríguez/Wikimedia Commons (CC0)"
+    },
+    {
+      "id": "2026-12-21-saque-aniversario-do-fgts-quanto-da-para-sacar-o-prazo-e-o-c",
+      "data": "2026-12-21",
+      "editoria": "ECONOMIA",
+      "titulo": "Saque-aniversário do FGTS: quanto dá para sacar, o prazo e o cuidado na demissão",
+      "resumo": "No saque-aniversário, o trabalhador retira por ano uma parte do saldo do FGTS. O valor depende do saldo total: vai de 50% para quem tem até R$ 500 a 5% mais R$ 2.900 para quem tem acima de R$ 20 mil. Com R$ 1 mil, por exemplo, saem R$ 450. O saque fica disponível do primeiro dia útil do mês do aniversário até o último dia útil do segundo mês seguinte.",
+      "texto": [
+        "No saque-aniversário, o trabalhador retira por ano uma parte do saldo do FGTS. O valor depende do saldo total: vai de 50% para quem tem até R$ 500 a 5% mais R$ 2.900 para quem tem acima de R$ 20 mil. Com R$ 1 mil, por exemplo, saem R$ 450. O saque fica disponível do primeiro dia útil do mês do aniversário até o último dia útil do segundo mês seguinte.",
+        "Na demissão sem justa causa, quem está no saque-aniversário saca apenas a multa rescisória; o restante fica na conta. É possível voltar ao saque-rescisão pelo aplicativo do FGTS ou na Caixa, mas a mudança só vale a partir do 25º mês depois do pedido. Desde novembro, a antecipação (empréstimo) é limitada a três saques, de R$ 100 a R$ 500 cada."
+      ],
+      "fonte": "FGTS/Caixa",
+      "link": "https://www.fgts.gov.br/Paginas/trabalhador/saque/saque-aniversario.aspx",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-21-caixa-ag-0.jpg",
+      "credito_foto": "Arquivo: Deyvid Setti/Wikimedia Commons (domínio público)"
+    },
+    {
       "id": "2026-12-20-receita-apreende-63-toneladas-de-mochilas-infantis-suspeitas",
       "data": "2026-12-20",
       "editoria": "BRASIL",
