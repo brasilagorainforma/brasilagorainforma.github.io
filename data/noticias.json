@@ -209,6 +209,54 @@
       "credito_foto": "Carlos Moura/SCO/STF"
     },
     {
+      "id": "2026-12-22-seis-em-cada-dez-roubos-de-rua-na-cidade-de-sao-paulo-tem-o",
+      "data": "2026-12-22",
+      "editoria": "SEGURANÇA",
+      "titulo": "Seis em cada dez roubos de rua na cidade de São Paulo têm o celular como alvo",
+      "resumo": "O roubo de celulares respondeu por 60,9% dos roubos de rua na cidade de São Paulo de janeiro a outubro deste ano, segundo levantamento do Instituto Sou da Paz com dados da Secretaria da Segurança Pública. A proporção é parecida com a dos dois anos anteriores (60,4% em 2025 e 60,2% em 2024). Nos furtos, os celulares aparecem em 40,6% dos casos.",
+      "texto": [
+        "O roubo de celulares respondeu por 60,9% dos roubos de rua na cidade de São Paulo de janeiro a outubro deste ano, segundo levantamento do Instituto Sou da Paz com dados da Secretaria da Segurança Pública. A proporção é parecida com a dos dois anos anteriores (60,4% em 2025 e 60,2% em 2024). Nos furtos, os celulares aparecem em 40,6% dos casos.",
+        "A capital registrou 42.622 roubos e 80.289 furtos de celular no período, a maior parte do total do estado. Pinheiros, na zona oeste, lidera o ranking desde 2024: o furto de aparelhos no bairro cresceu 91% em cinco anos. Pinheiros, Bela Vista, Consolação, Brás e Barra Funda concentram um quinto dos furtos de celular da cidade."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-22-celulares-sp.jpg",
+      "credito_foto": "Arquivo: Fabio Rodrigues-Pozzebom/Agência Brasil"
+    },
+    {
+      "id": "2026-12-22-brasil-tem-3-379-casos-de-mpox-em-2026-ministerio-da-saude-r",
+      "data": "2026-12-22",
+      "editoria": "SAÚDE",
+      "titulo": "Brasil tem 3.379 casos de mpox em 2026; Ministério da Saúde reforça vacinação",
+      "resumo": "O Brasil contabilizou 3.379 casos de mpox em 2026, segundo dados divulgados pelo Ministério da Saúde nesta terça-feira (22). Do total, 351 pessoas precisaram ser internadas e cinco morreram, três no Rio de Janeiro e duas em São Paulo. A maioria dos casos é de homens (94,3%), e 44,8% dos doentes têm entre 30 e 39 anos.",
+      "texto": [
+        "O Brasil contabilizou 3.379 casos de mpox em 2026, segundo dados divulgados pelo Ministério da Saúde nesta terça-feira (22). Do total, 351 pessoas precisaram ser internadas e cinco morreram, três no Rio de Janeiro e duas em São Paulo. A maioria dos casos é de homens (94,3%), e 44,8% dos doentes têm entre 30 e 39 anos.",
+        "A vacina é indicada para pessoas que vivem com HIV com imunidade baixa, para quem usa medicamentos de prevenção ao HIV, para profissionais de laboratório que manipulam amostras do vírus e para pessoas de 18 a 49 anos que tiveram contato de alto risco. Segundo o Programa Nacional de Imunizações, a eficácia é de cerca de 80% com as duas doses, e o objetivo é evitar casos graves. Mais de 72 mil doses já foram aplicadas."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-22-mpox-brasil.jpg",
+      "credito_foto": "João Risi/MS"
+    },
+    {
+      "id": "2026-12-22-papa-leao-xiv-nomeia-cardeal-sergio-da-rocha-arcebispo-de-sa",
+      "data": "2026-12-22",
+      "editoria": "BRASIL",
+      "titulo": "Papa Leão XIV nomeia cardeal Sergio da Rocha arcebispo de São Paulo",
+      "resumo": "O papa Leão XIV nomeou nesta terça-feira (22) o cardeal Sergio da Rocha como novo arcebispo metropolitano de São Paulo. Ele deixa a Arquidiocese de São Salvador da Bahia, onde era arcebispo e primaz do Brasil, e sucede o cardeal Odilo Pedro Scherer, que conduzia a arquidiocese paulistana desde 2007.",
+      "texto": [
+        "O papa Leão XIV nomeou nesta terça-feira (22) o cardeal Sergio da Rocha como novo arcebispo metropolitano de São Paulo. Ele deixa a Arquidiocese de São Salvador da Bahia, onde era arcebispo e primaz do Brasil, e sucede o cardeal Odilo Pedro Scherer, que conduzia a arquidiocese paulistana desde 2007.",
+        "Dom Odilo apresentou a renúncia ao completar 75 anos, como prevê o Código de Direito Canônico, e fica como administrador apostólico até a posse do sucessor. Dom Sergio será o oitavo arcebispo metropolitano de São Paulo; a posse está prevista para 13 de fevereiro de 2027, às 15h, na Catedral da Sé."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-22-catedral-se.jpg",
+      "credito_foto": "Catedral da Sé: Wikimedia Commons (CC0)"
+    },
+    {
       "id": "2026-12-21-lula-indica-o-embaixador-audo-faleiro-para-o-itamaraty-e-man",
       "data": "2026-12-21",
       "editoria": "BRASIL",
