@@ -1,6 +1,70 @@
 {
   "noticias": [
     {
+      "id": "2026-12-22-receita-libera-hoje-consulta-ao-lote-da-malha-fina-de-dezemb",
+      "data": "2026-12-22",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Receita libera hoje consulta ao lote da malha fina de dezembro; pagamento sai em 30/12",
+      "resumo": "A Receita Federal libera às 10h desta terça-feira (22) a consulta ao lote da malha fina de dezembro, que também inclui restituições residuais de anos anteriores. Ao todo, 141.594 contribuintes que caíram na malha fina e acertaram as pendências vão receber R$ 498,5 milhões, dos quais R$ 332,27 milhões para quem tem prioridade legal.",
+      "texto": [
+        "A Receita Federal libera às 10h desta terça-feira (22) a consulta ao lote da malha fina de dezembro, que também inclui restituições residuais de anos anteriores. Ao todo, 141.594 contribuintes que caíram na malha fina e acertaram as pendências vão receber R$ 498,5 milhões, dos quais R$ 332,27 milhões para quem tem prioridade legal.",
+        "A consulta é feita no site da Receita, em Meu Imposto de Renda e depois em Consultar a Restituição, ou pelo aplicativo da Receita. O dinheiro cai em 30 de dezembro, na conta ou na chave Pix do tipo CPF informada na declaração. Quem não estiver na lista pode tirar o extrato da declaração no e-CAC e, se houver pendência, enviar uma retificadora. Se a conta estiver desativada, o valor fica disponível por um ano no Banco do Brasil."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-22-malha-fina.jpg",
+      "credito_foto": "Arquivo: Bruno Peres/Agência Brasil"
+    },
+    {
+      "id": "2026-12-22-stf-aprova-sumula-vinculante-para-barrar-as-pautas-bomba-em",
+      "data": "2026-12-22",
+      "editoria": "STF",
+      "titulo": "STF aprova súmula vinculante para barrar as pautas-bomba em todo o país",
+      "resumo": "Por unanimidade, o Supremo Tribunal Federal aprovou uma súmula vinculante para conter as chamadas pautas-bomba, propostas que aumentam gastos ou benefícios fiscais sem mostrar o impacto nas contas públicas ou a compensação. A proposta foi do ministro Gilmar Mendes, com relatoria do presidente da Corte, Edson Fachin, e o julgamento terminou na sexta-feira (18), no plenário virtual.",
+      "texto": [
+        "Por unanimidade, o Supremo Tribunal Federal aprovou uma súmula vinculante para conter as chamadas pautas-bomba, propostas que aumentam gastos ou benefícios fiscais sem mostrar o impacto nas contas públicas ou a compensação. A proposta foi do ministro Gilmar Mendes, com relatoria do presidente da Corte, Edson Fachin, e o julgamento terminou na sexta-feira (18), no plenário virtual.",
+        "A regra vale para a União, os estados, o Distrito Federal e os municípios. Depois de publicada, a súmula terá de ser seguida pelo Judiciário e pela administração pública de todas as esferas. A estimativa de impacto deverá ser apresentada durante a tramitação da proposta, antes da aprovação definitiva."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-22-sumula-pautas.jpg",
+      "credito_foto": "Arquivo: Marcello Casal Jr/Agência Brasil"
+    },
+    {
+      "id": "2026-12-22-embaixadora-vanessa-dolce-de-faria-sera-a-secretaria-geral-d",
+      "data": "2026-12-22",
+      "editoria": "POLÍTICA",
+      "titulo": "Embaixadora Vanessa Dolce de Faria será a secretária-geral do Itamaraty",
+      "resumo": "O Ministério das Relações Exteriores confirmou nesta segunda-feira (21) a indicação da embaixadora Vanessa Dolce de Faria para a Secretaria-Geral do Itamaraty, o segundo posto mais importante da hierarquia da pasta. Ela fará parte da equipe do futuro chanceler, Audo Faleiro, que assume o ministério em 2027.",
+      "texto": [
+        "O Ministério das Relações Exteriores confirmou nesta segunda-feira (21) a indicação da embaixadora Vanessa Dolce de Faria para a Secretaria-Geral do Itamaraty, o segundo posto mais importante da hierarquia da pasta. Ela fará parte da equipe do futuro chanceler, Audo Faleiro, que assume o ministério em 2027.",
+        "Hoje a função é ocupada pela embaixadora Maria Laura da Rocha, que também atua como ministra interina durante a transição. Desde 2023, Vanessa Dolce de Faria é a alta representante para temas de gênero do Itamaraty."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-21-itamaraty-1.jpg",
+      "credito_foto": "Arquivo: Senado Federal/Wikimedia Commons, CC BY 2.0"
+    },
+    {
+      "id": "2026-12-22-medidas-protetivas-para-mulheres-crescem-163-em-dez-anos-na",
+      "data": "2026-12-22",
+      "editoria": "SEGURANÇA",
+      "titulo": "Medidas protetivas para mulheres crescem 163% em dez anos na Justiça do Rio",
+      "resumo": "O número de medidas protetivas concedidas a mulheres pela Justiça do Rio de Janeiro cresceu 163% em dez anos, de 34.413 em 2016 para 90.429 em 2026, segundo o Observatório Judicial da Violência Doméstica e Familiar contra a Mulher do Tribunal de Justiça do estado. Para a juíza Luciana Fiala, as mulheres estão mais cientes dos seus direitos e procuram mais a Justiça.",
+      "texto": [
+        "O número de medidas protetivas concedidas a mulheres pela Justiça do Rio de Janeiro cresceu 163% em dez anos, de 34.413 em 2016 para 90.429 em 2026, segundo o Observatório Judicial da Violência Doméstica e Familiar contra a Mulher do Tribunal de Justiça do estado. Para a juíza Luciana Fiala, as mulheres estão mais cientes dos seus direitos e procuram mais a Justiça.",
+        "Em 2026, a violência física e a psicológica motivaram juntas 72% das medidas, seguidas de outros tipos (15%), violência moral (6%), patrimonial (4%) e sexual (2%). Em caso de violência contra a mulher, ligue 180, a Central de Atendimento à Mulher, gratuita e com funcionamento 24 horas."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-22-medidas-protetivas.jpg",
+      "credito_foto": "Arquivo: Marcelo Camargo/Agência Brasil"
+    },
+    {
       "id": "2026-12-21-lula-indica-o-embaixador-audo-faleiro-para-o-itamaraty-e-man",
       "data": "2026-12-21",
       "editoria": "BRASIL",
