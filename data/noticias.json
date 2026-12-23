@@ -321,6 +321,70 @@
       "credito_foto": "Fernando Frazão/Agência Brasil"
     },
     {
+      "id": "2026-12-22-zanin-antecipa-voto-e-stf-tem-2-a-1-para-limitar-decisoes-in",
+      "data": "2026-12-22",
+      "editoria": "STF",
+      "titulo": "Zanin antecipa voto e STF tem 2 a 1 para limitar decisões individuais entre ministros",
+      "resumo": "O ministro Cristiano Zanin antecipou o voto nesta terça-feira (22) e acompanhou o relator, Gilmar Mendes, na proposta que limita as decisões monocráticas (individuais) no Supremo Tribunal Federal. A medida busca impedir que um ministro suspenda ou derrube, sozinho, decisões de outro integrante da Corte em processos diferentes. Com o voto, o placar está em 2 a 1; Luiz Fux divergiu.",
+      "texto": [
+        "O ministro Cristiano Zanin antecipou o voto nesta terça-feira (22) e acompanhou o relator, Gilmar Mendes, na proposta que limita as decisões monocráticas (individuais) no Supremo Tribunal Federal. A medida busca impedir que um ministro suspenda ou derrube, sozinho, decisões de outro integrante da Corte em processos diferentes. Com o voto, o placar está em 2 a 1; Luiz Fux divergiu.",
+        "O julgamento está suspenso desde segunda-feira (21), quando o ministro André Mendonça pediu vista. Mesmo assim, os demais ministros podem antecipar os votos até o fim da sessão virtual, prevista para 8 de janeiro de 2027. Seis ministros ainda não votaram."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-22-zanin-stf.jpg",
+      "credito_foto": "Rosinei Coutinho/SCO/STF"
+    },
+    {
+      "id": "2026-12-22-bc-informa-exposicao-de-dados-de-471-mil-chaves-pix-de-clien",
+      "data": "2026-12-22",
+      "editoria": "ECONOMIA",
+      "titulo": "BC informa exposição de dados de 471 mil chaves Pix de clientes da Neon",
+      "resumo": "O Banco Central informou nesta terça-feira (22) que 471.843 chaves Pix de clientes da Neon Pagamentos tiveram dados cadastrais expostos entre 1º de agosto e 27 de novembro, por falhas pontuais em sistemas da instituição. Segundo o BC, não foram expostos dados protegidos pelo sigilo bancário, como saldos, senhas e extratos, e a movimentação de dinheiro não foi afetada.",
+      "texto": [
+        "O Banco Central informou nesta terça-feira (22) que 471.843 chaves Pix de clientes da Neon Pagamentos tiveram dados cadastrais expostos entre 1º de agosto e 27 de novembro, por falhas pontuais em sistemas da instituição. Segundo o BC, não foram expostos dados protegidos pelo sigilo bancário, como saldos, senhas e extratos, e a movimentação de dinheiro não foi afetada.",
+        "Os clientes atingidos serão avisados apenas pelo aplicativo ou pelo internet banking da instituição. O BC pede que os clientes desconsiderem ligações, SMS, mensagens e e-mails sobre o caso. Foi o sétimo incidente com o Pix em 2026."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-22-pix-bc.jpg",
+      "credito_foto": "Bruno Peres/Agência Brasil"
+    },
+    {
+      "id": "2026-12-22-rio-entra-no-nivel-calor-4-e-pode-passar-dos-40c-nos-proximo",
+      "data": "2026-12-22",
+      "editoria": "CLIMA",
+      "titulo": "Rio entra no nível Calor 4 e pode passar dos 40°C nos próximos três dias",
+      "resumo": "A cidade do Rio de Janeiro entrou nesta terça-feira (22) no nível Calor 4, o segundo mais crítico da escala da prefeitura, com previsão de temperaturas entre 40°C e 44°C por pelo menos três dias seguidos. A máxima do dia foi de 36,7°C, às 14h, na estação São Cristóvão, na zona norte.",
+      "texto": [
+        "A cidade do Rio de Janeiro entrou nesta terça-feira (22) no nível Calor 4, o segundo mais crítico da escala da prefeitura, com previsão de temperaturas entre 40°C e 44°C por pelo menos três dias seguidos. A máxima do dia foi de 36,7°C, às 14h, na estação São Cristóvão, na zona norte.",
+        "A Defesa Civil enviou alerta aos celulares recomendando beber bastante água, evitar exercícios das 10h às 16h e usar roupas leves. A Secretaria Municipal de Saúde pede atenção aos sinais de estresse térmico."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-22-calor-rio.jpg",
+      "credito_foto": "Arquivo: Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-22-anac-reforca-fiscalizacao-em-19-aeroportos-ate-6-de-janeiro",
+      "data": "2026-12-22",
+      "editoria": "BRASIL",
+      "titulo": "Anac reforça fiscalização em 19 aeroportos até 6 de janeiro",
+      "resumo": "A Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 aeroportos do país até 6 de janeiro, na Operação Fim de Ano. O objetivo é verificar o cumprimento das normas que garantem os direitos dos passageiros, as condições de acessibilidade e a qualidade dos serviços das companhias aéreas.",
+      "texto": [
+        "A Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 aeroportos do país até 6 de janeiro, na Operação Fim de Ano. O objetivo é verificar o cumprimento das normas que garantem os direitos dos passageiros, as condições de acessibilidade e a qualidade dos serviços das companhias aéreas.",
+        "Atrasos e cancelamentos de voos que afetem um grande número de passageiros serão notificados. Em atrasos e cancelamentos, as companhias devem informar os passageiros e oferecer assistência gratuita, como alimentação em esperas acima de duas horas. A Anac pode aplicar multas quando constatar irregularidades."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-22-anac-aeroporto.jpg",
+      "credito_foto": "Arquivo: Rafa Neddermeyer/Agência Brasil"
+    },
+    {
       "id": "2026-12-21-lula-indica-o-embaixador-audo-faleiro-para-o-itamaraty-e-man",
       "data": "2026-12-21",
       "editoria": "BRASIL",
