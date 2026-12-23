@@ -179,6 +179,71 @@
       "credito_foto": "Arquivo: Antonio Cruz/Agência Brasil"
     },
     {
+      "id": "2026-12-23-inmet-emite-alerta-maximo-de-onda-de-calor-para-o-df-e-15-es",
+      "data": "2026-12-23",
+      "editoria": "CLIMA",
+      "titulo": "Inmet emite alerta máximo de onda de calor para o DF e 15 estados até segunda",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu alerta de grande perigo, o nível mais alto da escala, para uma onda de calor que atinge áreas do Nordeste, do Centro-Oeste e do Sudeste. A previsão é de temperaturas 5 °C acima da média por mais de cinco dias, com riscos à saúde.",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) emitiu alerta de grande perigo, o nível mais alto da escala, para uma onda de calor que atinge áreas do Nordeste, do Centro-Oeste e do Sudeste. A previsão é de temperaturas 5 °C acima da média por mais de cinco dias, com riscos à saúde.",
+        "O alerta vale das 12h25 de terça (22) até as 18h de segunda-feira (28) e cobre o Distrito Federal e os estados de Alagoas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio de Janeiro, São Paulo e Tocantins.",
+        "Na semana do Natal, as chuvas ficam concentradas no extremo sul do Rio Grande do Sul, sobretudo na fronteira com o Uruguai, e em áreas da Região Norte. Nas demais regiões, devem ser isoladas e irregulares."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-23-calor-rio.jpg",
+      "credito_foto": "Calor no Rio, arquivo: Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-23-rui-costa-sera-o-ministro-de-minas-e-energia-a-partir-de-jan",
+      "data": "2026-12-23",
+      "editoria": "POLÍTICA",
+      "titulo": "Rui Costa será o ministro de Minas e Energia a partir de janeiro",
+      "resumo": "O senador eleito Rui Costa (PT-BA) será o próximo ministro de Minas e Energia, a partir de janeiro de 2027. O anúncio foi oficializado nesta quarta-feira (23), depois de reunião do presidente Luiz Inácio Lula da Silva com Costa e o atual ministro, Alexandre Silveira, no Palácio da Alvorada.",
+      "texto": [
+        "O senador eleito Rui Costa (PT-BA) será o próximo ministro de Minas e Energia, a partir de janeiro de 2027. O anúncio foi oficializado nesta quarta-feira (23), depois de reunião do presidente Luiz Inácio Lula da Silva com Costa e o atual ministro, Alexandre Silveira, no Palácio da Alvorada.",
+        "Rui Costa foi ministro-chefe da Casa Civil entre 2023 e meados de 2026. Segundo nota do Planalto, o presidente agradeceu os quatro anos de trabalho de Silveira à frente da pasta."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-23-rui-costa.jpg",
+      "credito_foto": "Ricardo Stuckert/PR"
+    },
+    {
+      "id": "2026-12-23-trabuco-anuncia-a-equipe-economica-do-ministerio-da-fazenda",
+      "data": "2026-12-23",
+      "editoria": "ECONOMIA",
+      "titulo": "Trabuco anuncia a equipe econômica do Ministério da Fazenda",
+      "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes da equipe econômica do quarto mandato do presidente Lula, depois de reunião no Palácio da Alvorada. Segundo a Agência Brasil, o grupo reúne nomes do setor público, do mercado financeiro e da pesquisa acadêmica.",
+      "texto": [
+        "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes da equipe econômica do quarto mandato do presidente Lula, depois de reunião no Palácio da Alvorada. Segundo a Agência Brasil, o grupo reúne nomes do setor público, do mercado financeiro e da pesquisa acadêmica.",
+        "George Santoro, atual ministro dos Transportes, vai para a Secretaria Executiva; Felipe Salto, para o Tesouro Nacional; Samuel Pessôa, para a Secretaria de Política Econômica; e Laura Carvalho, para a Secretaria de Reformas Econômicas. Rodrigo Toneto será o chefe de gabinete e Bráulio Borges, secretário-adjunto de Política Econômica."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-23-trabuco.jpg",
+      "credito_foto": "Arquivo: Edílson Rodrigues/Agência Senado"
+    },
+    {
+      "id": "2026-12-23-rio-mantem-plantao-para-mulheres-vitimas-de-violencia-durant",
+      "data": "2026-12-23",
+      "editoria": "SERVIÇO",
+      "titulo": "Rio mantém plantão para mulheres vítimas de violência durante o recesso",
+      "resumo": "Mesmo no recesso de fim de ano, que vai de 20 de dezembro a 6 de janeiro de 2027, o Judiciário do Rio de Janeiro mantém o atendimento a mulheres vítimas de violência doméstica e familiar. Os pedidos de medidas protetivas de urgência seguem sendo analisados, assim como o encaminhamento à rede de proteção.",
+      "texto": [
+        "Mesmo no recesso de fim de ano, que vai de 20 de dezembro a 6 de janeiro de 2027, o Judiciário do Rio de Janeiro mantém o atendimento a mulheres vítimas de violência doméstica e familiar. Os pedidos de medidas protetivas de urgência seguem sendo analisados, assim como o encaminhamento à rede de proteção.",
+        "Os Juizados de Violência Doméstica e Familiar contra a Mulher funcionam em regime de plantão. Em todo o país, a Central de Atendimento à Mulher atende pelo Ligue 180, de graça e 24 horas por dia."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-23-plantao-rj.jpg",
+      "credito_foto": "Imagem ilustrativa. Arquivo: Joédson Alves/Agência Brasil"
+    },
+    {
       "id": "2026-12-22-receita-libera-hoje-consulta-ao-lote-da-malha-fina-de-dezemb",
       "data": "2026-12-22",
       "editoria": "SEU DINHEIRO",
