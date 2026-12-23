@@ -1,6 +1,38 @@
 {
   "noticias": [
     {
+      "id": "2026-12-23-brasil-aceita-novo-embaixador-dos-eua-e-paises-restabelecem",
+      "data": "2026-12-23",
+      "editoria": "BRASIL",
+      "titulo": "Brasil aceita novo embaixador dos EUA e países restabelecem visto de embaixadora brasileira",
+      "resumo": "O governo brasileiro anunciou nesta terça-feira (22) que vai conceder o agrément, o aval diplomático, para que Daniel Perez, indicado pelos Estados Unidos, atue como embaixador em Brasília. Com a decisão, os dois países acertaram que o visto diplomático da embaixadora Maria Luiza Viotti será restabelecido para que ela trabalhe em Washington.",
+      "texto": [
+        "O governo brasileiro anunciou nesta terça-feira (22) que vai conceder o agrément, o aval diplomático, para que Daniel Perez, indicado pelos Estados Unidos, atue como embaixador em Brasília. Com a decisão, os dois países acertaram que o visto diplomático da embaixadora Maria Luiza Viotti será restabelecido para que ela trabalhe em Washington.",
+        "O acordo foi fechado em conversa por telefone entre o ministro das Relações Exteriores, Mauro Vieira, e o secretário de Estado norte-americano, Marco Rubio, segundo notas dos dois governos. O Itamaraty informou que, com a chegada do novo embaixador, começam as tratativas para regularizar os vistos de outras autoridades brasileiras."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-23-itamaraty-a.jpg",
+      "credito_foto": "Palácio Itamaraty, arquivo: Senado Federal (CC BY 2.0)"
+    },
+    {
+      "id": "2026-12-23-governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordest",
+      "data": "2026-12-23",
+      "editoria": "BRASIL",
+      "titulo": "Governo não encontra novas manchas de óleo no mar do Nordeste",
+      "resumo": "As equipes federais não encontraram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, de Pernambuco e do Rio Grande do Norte, segundo o relatório diário enviado nesta terça-feira (22) ao Ministério do Meio Ambiente e Mudança do Clima.",
+      "texto": [
+        "As equipes federais não encontraram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, de Pernambuco e do Rio Grande do Norte, segundo o relatório diário enviado nesta terça-feira (22) ao Ministério do Meio Ambiente e Mudança do Clima.",
+        "Ainda há pequenos fragmentos do material na areia. Nas vistorias de segunda-feira (21), os resíduos ocupavam menos de 1% da faixa de areia nos trechos atingidos."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-23-oleo-nordeste.jpg",
+      "credito_foto": "Arquivo: Fernando Frazão/Agência Brasil"
+    },
+    {
       "id": "2026-12-22-receita-libera-hoje-consulta-ao-lote-da-malha-fina-de-dezemb",
       "data": "2026-12-22",
       "editoria": "SEU DINHEIRO",
