@@ -1,6 +1,55 @@
 {
   "noticias": [
     {
+      "id": "2026-12-24-calor-no-natal-onde-vale-o-alerta-maximo-e-como-se-proteger",
+      "data": "2026-12-24",
+      "editoria": "SERVIÇO",
+      "titulo": "Calor no Natal: onde vale o alerta máximo e como se proteger",
+      "resumo": "O alerta de grande perigo do Inmet para a onda de calor vale até as 18h de segunda-feira (28) no Distrito Federal e em 15 estados: Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Goiás, Mato Grosso, Mato Grosso do Sul, Espírito Santo, Minas Gerais, Rio de Janeiro, São Paulo e Tocantins. A previsão é de temperaturas 5 °C acima da média.",
+      "texto": [
+        "O alerta de grande perigo do Inmet para a onda de calor vale até as 18h de segunda-feira (28) no Distrito Federal e em 15 estados: Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Goiás, Mato Grosso, Mato Grosso do Sul, Espírito Santo, Minas Gerais, Rio de Janeiro, São Paulo e Tocantins. A previsão é de temperaturas 5 °C acima da média.",
+        "As autoridades de saúde do Rio de Janeiro orientam a ficar atento aos sinais do estresse térmico. Tontura, fraqueza, sede intensa mesmo depois de beber líquidos e dor de cabeça forte e persistente são motivo para procurar uma unidade de saúde na hora. A insolação pode acontecer até na sombra.",
+        "A recomendação é beber bastante água, preferir locais frescos e refrescar a pele com borrifadas de água, lavagem do rosto e compressas frias no pescoço e nas axilas. Idosos, crianças, pessoas acamadas e pacientes com doenças crônicas precisam de atenção redobrada."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-24-calor-sp.jpg",
+      "credito_foto": "Arquivo: Paulo Pinto/Agência Brasil"
+    },
+    {
+      "id": "2026-12-24-receita-apreende-r-50-milhoes-em-camisas-de-futebol-e-oculos",
+      "data": "2026-12-24",
+      "editoria": "ECONOMIA",
+      "titulo": "Receita apreende R$ 50 milhões em camisas de futebol e óculos falsos no Porto do Rio",
+      "resumo": "A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias no Porto do Rio de Janeiro. As cargas, avaliadas em R$ 50 milhões e vindas da China, tinham indícios de falsa declaração de conteúdo e de violação de propriedade intelectual.",
+      "texto": [
+        "A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias no Porto do Rio de Janeiro. As cargas, avaliadas em R$ 50 milhões e vindas da China, tinham indícios de falsa declaração de conteúdo e de violação de propriedade intelectual.",
+        "Entre os produtos estavam grandes quantidades de camisas de times de futebol e óculos de sol falsificados, segundo os representantes das marcas. A fiscalização encontrou ainda cerca de 100 mil adesivos com logotipos de marcas de vestuário, que poderiam ser usados para dar aparência de produto original."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-24-receita-porto.jpg",
+      "credito_foto": "Arquivo: Tânia Rêgo/Agência Brasil"
+    },
+    {
+      "id": "2026-12-24-wellington-dias-deixa-o-desenvolvimento-social-para-ser-lide",
+      "data": "2026-12-24",
+      "editoria": "POLÍTICA",
+      "titulo": "Wellington Dias deixa o Desenvolvimento Social para ser líder do governo no Senado",
+      "resumo": "O senador Wellington Dias (PT-PI) vai deixar o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome para assumir a liderança do governo no Senado. Ele comandou a pasta nos quatro anos do atual mandato do presidente Luiz Inácio Lula da Silva.",
+      "texto": [
+        "O senador Wellington Dias (PT-PI) vai deixar o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome para assumir a liderança do governo no Senado. Ele comandou a pasta nos quatro anos do atual mandato do presidente Luiz Inácio Lula da Silva.",
+        "Em nota divulgada nesta quarta-feira (23), a assessoria do senador confirmou o convite do presidente. A deputada federal Gleisi Hoffmann (PT-PR) foi anunciada para o ministério a partir de janeiro."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-24-wellington.jpg",
+      "credito_foto": "Arquivo: Marcelo Camargo/Agência Brasil"
+    },
+    {
       "id": "2026-12-23-brasil-aceita-novo-embaixador-dos-eua-e-paises-restabelecem",
       "data": "2026-12-23",
       "editoria": "BRASIL",
