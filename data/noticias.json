@@ -1,6 +1,54 @@
 {
   "noticias": [
     {
+      "id": "2026-12-25-troca-de-presentes-de-natal-o-que-a-lei-garante-na-loja-fisi",
+      "data": "2026-12-25",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Troca de presentes de Natal: o que a lei garante na loja física e na compra pela internet",
+      "resumo": "Com a volta de muitos consumidores às lojas em 26 de dezembro para trocar presentes, vale conhecer as regras do Código de Defesa do Consumidor. Em caso de defeito, as regras são iguais para lojas físicas e on-line: o prazo para reclamar é de 90 dias para bens duráveis, como eletrodomésticos, e de 30 dias para não duráveis, como cosméticos. Se o problema não for resolvido em 30 dias, o consumidor pode pedir troca, devolução do dinheiro ou abatimento no preço.",
+      "texto": [
+        "Com a volta de muitos consumidores às lojas em 26 de dezembro para trocar presentes, vale conhecer as regras do Código de Defesa do Consumidor. Em caso de defeito, as regras são iguais para lojas físicas e on-line: o prazo para reclamar é de 90 dias para bens duráveis, como eletrodomésticos, e de 30 dias para não duráveis, como cosméticos. Se o problema não for resolvido em 30 dias, o consumidor pode pedir troca, devolução do dinheiro ou abatimento no preço.",
+        "Na loja física, a troca por gosto, tamanho ou cor não é obrigatória: cada empresa define a própria política, mas tem de informar as regras com clareza. Nas compras pela internet ou por telefone, o consumidor pode desistir em até sete dias após a entrega, com reembolso e frete pago pelo vendedor. Guarde a nota fiscal, os recibos e o termo de garantia e mantenha a etiqueta do produto."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-25-trocas.jpg",
+      "credito_foto": "Foto: Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-25-nova-variante-da-covid-a-pj-2-1-ja-chegou-a-todas-as-regioes",
+      "data": "2026-12-25",
+      "editoria": "SAÚDE",
+      "titulo": "Nova variante da covid, a PJ.2.1, já chegou a todas as regiões do Brasil, aponta Fiocruz",
+      "resumo": "Levantamento da Fiocruz com dados até 20 de dezembro mostra que a linhagem PJ.2.1 do coronavírus já está em 17 unidades da federação, em todas as regiões do país. A variante chegou ao Brasil no fim de agosto e foi identificada pela primeira vez no Canadá, em maio de 2026.",
+      "texto": [
+        "Levantamento da Fiocruz com dados até 20 de dezembro mostra que a linhagem PJ.2.1 do coronavírus já está em 17 unidades da federação, em todas as regiões do país. A variante chegou ao Brasil no fim de agosto e foi identificada pela primeira vez no Canadá, em maio de 2026.",
+        "Segundo o Instituto Oswaldo Cruz, ela se tornou a linhagem mais frequente no país: de 15 de novembro a 12 de dezembro, apareceu em 273 das 411 amostras sequenciadas, ou 66% do total. As linhagens da família XFG, que predominavam desde meados de 2025, ficaram com 17%."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-25-covid.jpg",
+      "credito_foto": "Foto: Rovena Rosa/Agência Brasil"
+    },
+    {
+      "id": "2026-12-25-distrito-federal-cria-empresa-para-reestruturar-o-brb-apos-c",
+      "data": "2026-12-25",
+      "editoria": "ECONOMIA",
+      "titulo": "Distrito Federal cria empresa para reestruturar o BRB após crise ligada ao Banco Master",
+      "resumo": "A governadora do Distrito Federal, Celina Leão, sancionou nesta quarta-feira (24) a lei que cria uma empresa para ajudar a reestruturar o Banco de Brasília (BRB), atingido por operações do Banco Master investigadas na Operação Compliance Zero, da Polícia Federal.",
+      "texto": [
+        "A governadora do Distrito Federal, Celina Leão, sancionou nesta quarta-feira (24) a lei que cria uma empresa para ajudar a reestruturar o Banco de Brasília (BRB), atingido por operações do Banco Master investigadas na Operação Compliance Zero, da Polícia Federal.",
+        "A nova empresa vai administrar e liquidar obrigações ligadas a depósitos judiciais, administrativos e precatórios mantidos no BRB, além de recuperar, renegociar e cobrar ativos. Terá caráter não financeiro, patrimônio próprio e atuação temporária: depois de cumprir as obrigações com o banco, será dissolvida."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-25-brb.jpg",
+      "credito_foto": "Foto: Rafa Neddermeyer/Agência Brasil"
+    },
+    {
       "id": "2026-12-24-calor-no-natal-onde-vale-o-alerta-maximo-e-como-se-proteger",
       "data": "2026-12-24",
       "editoria": "SERVIÇO",
