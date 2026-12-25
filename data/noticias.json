@@ -343,6 +343,38 @@
       "credito_foto": "Foto: Agência Santarém/Divulgação"
     },
     {
+      "id": "2026-12-24-moraes-revisa-mais-57-penas-do-8-de-janeiro-e-total-chega-a",
+      "data": "2026-12-24",
+      "editoria": "STF",
+      "titulo": "Moraes revisa mais 57 penas do 8 de janeiro e total chega a 337 pela Lei da Dosimetria",
+      "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou nesta quinta-feira (24) as penas de mais 57 condenados pelos atos de 8 de janeiro de 2023. Como relator das execuções penais, ele já recalculou 337 penas dos condenados pela invasão e depredação das sedes dos Três Poderes, em Brasília.",
+      "texto": [
+        "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou nesta quinta-feira (24) as penas de mais 57 condenados pelos atos de 8 de janeiro de 2023. Como relator das execuções penais, ele já recalculou 337 penas dos condenados pela invasão e depredação das sedes dos Três Poderes, em Brasília.",
+        "Segundo nota do STF, as revisões priorizam pessoas que estão presas e condenadas a penas menores. O novo cálculo segue os critérios definidos no julgamento que validou a Lei da Dosimetria: penas de crimes diferentes derivados do mesmo ato passam a ser reunidas na punição do crime mais grave. A soma continua apenas para crimes derivados de atos diferentes, o que garante que não haja anistia, proibida pela Constituição em atos contra o Estado Democrático de Direito."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-25-stf-57.jpg",
+      "credito_foto": "Foto: Valter Campanato/Agência Brasil"
+    },
+    {
+      "id": "2026-12-24-rio-fica-no-nivel-5-de-calor-o-maior-da-escala-e-tem-sensaca",
+      "data": "2026-12-24",
+      "editoria": "CLIMA",
+      "titulo": "Rio fica no nível 5 de calor, o maior da escala, e tem sensação térmica de 46°C",
+      "resumo": "A cidade do Rio de Janeiro está desde a tarde de quarta-feira (23) no nível 5 do protocolo de calor, o mais alto da escala, e a Defesa Civil municipal chegou a enviar alerta para os celulares dos moradores. Perto do meio-dia desta quinta-feira (24), um termômetro no centro da cidade marcava sensação térmica de 46°C.",
+      "texto": [
+        "A cidade do Rio de Janeiro está desde a tarde de quarta-feira (23) no nível 5 do protocolo de calor, o mais alto da escala, e a Defesa Civil municipal chegou a enviar alerta para os celulares dos moradores. Perto do meio-dia desta quinta-feira (24), um termômetro no centro da cidade marcava sensação térmica de 46°C.",
+        "O nível 5 é acionado quando o índice de calor, que combina temperatura e umidade, pode passar de 44°C por pelo menos duas horas por dia. A prefeitura recomenda reforçar a hidratação e ficar em locais frescos. Pontos de hidratação e de resfriamento funcionam em parques, vilas olímpicas, bibliotecas e equipamentos culturais, com água potável, banheiros e áreas de sombra ou climatizadas."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-25-calor-rio.jpg",
+      "credito_foto": "Foto: Fernando Frazão/Agência Brasil"
+    },
+    {
       "id": "2026-12-23-brasil-aceita-novo-embaixador-dos-eua-e-paises-restabelecem",
       "data": "2026-12-23",
       "editoria": "BRASIL",
