@@ -1,6 +1,87 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-sao-paulo-tem-o-natal-mais-quente-desde-1943-com-36-6c",
+      "data": "2026-12-26",
+      "editoria": "CLIMA",
+      "titulo": "São Paulo tem o Natal mais quente desde 1943, com 36,6°C",
+      "resumo": "A capital paulista registrou nesta sexta-feira (25) a maior temperatura em um dia de Natal desde o início das medições na estação do Mirante de Santana, na zona norte, em 1943. Até as 15h, os termômetros marcaram 36,6°C, acima do recorde anterior para a data, de 35,9°C, registrado em 2025. Os dados são do Centro de Gerenciamento de Emergências (CGE) da Defesa Civil do Estado.",
+      "texto": [
+        "A capital paulista registrou nesta sexta-feira (25) a maior temperatura em um dia de Natal desde o início das medições na estação do Mirante de Santana, na zona norte, em 1943. Até as 15h, os termômetros marcaram 36,6°C, acima do recorde anterior para a data, de 35,9°C, registrado em 2025. Os dados são do Centro de Gerenciamento de Emergências (CGE) da Defesa Civil do Estado.",
+        "Na véspera, a cidade teve a temperatura mais alta do ano, 36,9°C, na estação de Interlagos. Segundo a Defesa Civil, o calor intenso segue em todo o estado neste sábado (26), com abafamento e possibilidade de pancadas isoladas de chuva. No Vale do Ribeira e em partes do interior, as máximas podem passar de 40°C.",
+        "A orientação é beber água ao longo do dia, evitar exposição ao sol nos horários mais quentes e usar roupas leves."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-26-sp-calor.jpg",
+      "credito_foto": "Foto: Paulo Pinto/Agência Brasil (arquivo)"
+    },
+    {
+      "id": "2026-12-26-gilmar-mendes-rejeita-acao-do-pl-contra-a-gestao-fiscal-do-g",
+      "data": "2026-12-26",
+      "editoria": "STF",
+      "titulo": "Gilmar Mendes rejeita ação do PL contra a gestão fiscal do governo federal",
+      "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), rejeitou sem analisar o mérito a ação em que o Partido Liberal (PL) questionava a condução da gestão fiscal do governo federal. Segundo o ministro, a Arguição de Descumprimento de Preceito Fundamental (ADPF) 1305 não atende às condições necessárias para ser analisada.",
+      "texto": [
+        "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), rejeitou sem analisar o mérito a ação em que o Partido Liberal (PL) questionava a condução da gestão fiscal do governo federal. Segundo o ministro, a Arguição de Descumprimento de Preceito Fundamental (ADPF) 1305 não atende às condições necessárias para ser analisada.",
+        "O decano observou que há outros instrumentos judiciais para tratar dos pontos apresentados, como ações diretas de inconstitucionalidade e ações comuns, e que não foi respeitado o princípio da subsidiariedade, que exige a falta de outro meio eficaz. Ele também apontou falta de clareza na definição do objeto da ação."
+      ],
+      "fonte": "STF",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-rejeita-acao-contra-gestao-fiscal-do-governo-federal/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-26-stf-gilmar.jpg",
+      "credito_foto": "Foto: Antonio Augusto/STF"
+    },
+    {
+      "id": "2026-12-26-dino-garante-regra-de-aposentadoria-diferenciada-para-polici",
+      "data": "2026-12-26",
+      "editoria": "STF",
+      "titulo": "Dino garante regra de aposentadoria diferenciada para policiais civis mulheres em SP",
+      "resumo": "O ministro Flávio Dino, do STF, suspendeu regras da reforma da Previdência do Estado de São Paulo que igualavam os critérios de aposentadoria de policiais civis homens e mulheres. A liminar, na Ação Direta de Inconstitucionalidade (ADI) 8068, tem efeito imediato e será levada a referendo do Plenário.",
+      "texto": [
+        "O ministro Flávio Dino, do STF, suspendeu regras da reforma da Previdência do Estado de São Paulo que igualavam os critérios de aposentadoria de policiais civis homens e mulheres. A liminar, na Ação Direta de Inconstitucionalidade (ADI) 8068, tem efeito imediato e será levada a referendo do Plenário.",
+        "As normas paulistas exigiam 55 anos de idade, 30 de contribuição e 25 de exercício em cargo policial, sem diferença de gênero. O ministro determinou a aplicação de um redutor de três anos em todos esses prazos para as mulheres, até que haja nova regra constitucional ou o estado estabeleça a diferenciação. A ação foi apresentada pela Confederação Brasileira de Trabalhadores Policiais Civis (Cobrapol)."
+      ],
+      "fonte": "STF",
+      "link": "https://noticias.stf.jus.br/postsnoticias/supremo-garante-aposentadoria-diferenciada-a-mulheres-da-policia-civil-de-sp/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-26-stf-dino.jpg",
+      "credito_foto": "Foto: Gustavo Moreno/STF"
+    },
+    {
+      "id": "2026-12-26-stf-derruba-adicional-de-icms-cobrado-em-sergipe-em-2023-par",
+      "data": "2026-12-26",
+      "editoria": "STF",
+      "titulo": "STF derruba adicional de ICMS cobrado em Sergipe em 2023 para fundo de combate à pobreza",
+      "resumo": "O Supremo Tribunal Federal declarou inconstitucional, por unanimidade, a cobrança entre abril e dezembro de 2023 de um adicional de um ponto percentual no ICMS destinado ao Fundo Estadual de Combate e Erradicação da Pobreza de Sergipe (Fecep). A decisão saiu no julgamento da ADI 7972, em sessão virtual encerrada em 30 de novembro.",
+      "texto": [
+        "O Supremo Tribunal Federal declarou inconstitucional, por unanimidade, a cobrança entre abril e dezembro de 2023 de um adicional de um ponto percentual no ICMS destinado ao Fundo Estadual de Combate e Erradicação da Pobreza de Sergipe (Fecep). A decisão saiu no julgamento da ADI 7972, em sessão virtual encerrada em 30 de novembro.",
+        "O Tribunal também fixou que cabe à lei estadual, e não a decreto do Executivo sem parâmetros em lei, definir quais produtos e serviços considerados supérfluos estão sujeitos ao adicional. A ação foi apresentada pelo Conselho Federal da OAB contra a Lei estadual 9.177/2023."
+      ],
+      "fonte": "STF",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-26-stf-icms.jpg",
+      "credito_foto": "Foto: Rosinei Coutinho/STF"
+    },
+    {
+      "id": "2026-12-26-stf-valida-lei-do-maranhao-que-atualizou-custas-judiciais-ap",
+      "data": "2026-12-26",
+      "editoria": "STF",
+      "titulo": "STF valida lei do Maranhão que atualizou custas judiciais após 15 anos",
+      "resumo": "O Supremo Tribunal Federal declarou constitucional a lei do Maranhão que atualiza os valores das custas judiciais nos tribunais do estado. A decisão foi tomada no julgamento da ADI 7660, em sessão virtual encerrada em 15 de dezembro. A norma havia sido questionada pelo Conselho Federal da OAB.",
+      "texto": [
+        "O Supremo Tribunal Federal declarou constitucional a lei do Maranhão que atualiza os valores das custas judiciais nos tribunais do estado. A decisão foi tomada no julgamento da ADI 7660, em sessão virtual encerrada em 15 de dezembro. A norma havia sido questionada pelo Conselho Federal da OAB.",
+        "Para o relator, ministro Gilmar Mendes, as custas devem ser proporcionais ao custo do serviço prestado e ter limite razoável, para não dificultar o acesso à Justiça. No caso maranhense, ele considerou que a lei cumpre esses requisitos, segue a jurisprudência do STF e corrige uma defasagem de 15 anos."
+      ],
+      "fonte": "STF",
+      "link": "https://noticias.stf.jus.br/postsnoticias/stf-valida-lei-que-atualizou-custas-judiciais-no-maranhao/",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-26-stf-fachada.jpg",
+      "credito_foto": "Foto: Marcelo Camargo/Agência Brasil"
+    },
+    {
       "id": "2026-12-25-troca-de-presentes-de-natal-o-que-a-lei-garante-na-loja-fisi",
       "data": "2026-12-25",
       "editoria": "SEU DINHEIRO",
