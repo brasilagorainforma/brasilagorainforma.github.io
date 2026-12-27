@@ -18,6 +18,57 @@
       "credito_foto": "Foto: Vitor Marigo/Divulgação"
     },
     {
+      "id": "2026-12-27-inmet-renova-alerta-de-grande-perigo-para-onda-de-calor-em-1",
+      "data": "2026-12-27",
+      "editoria": "CLIMA",
+      "titulo": "Inmet renova alerta de grande perigo para onda de calor em 10 estados e no DF até terça",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (27) um novo aviso de onda de calor, de grande perigo, válido até as 23h59 de terça-feira (29). As temperaturas devem ficar 5°C acima da média na Bahia, em Goiás, em Minas Gerais, no Rio de Janeiro, em Mato Grosso do Sul e em São Paulo, além de partes de Mato Grosso, do Paraná, do Piauí e do Tocantins, e também no Distrito Federal.",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (27) um novo aviso de onda de calor, de grande perigo, válido até as 23h59 de terça-feira (29). As temperaturas devem ficar 5°C acima da média na Bahia, em Goiás, em Minas Gerais, no Rio de Janeiro, em Mato Grosso do Sul e em São Paulo, além de partes de Mato Grosso, do Paraná, do Piauí e do Tocantins, e também no Distrito Federal.",
+        "Há ainda alerta de baixa umidade, entre 30% e 20%, até as 18h de terça, para o DF e estados do Nordeste, do Centro-Oeste e do Sudeste.",
+        "Para este domingo, vale alerta de tempestade em Mato Grosso do Sul, Santa Catarina, Paraná e partes de Mato Grosso, São Paulo e Rio Grande do Sul, com chuva de até 50 mm no dia, ventos de 40 a 60 km/h e possibilidade de granizo. No Acre, no Amazonas, em Rondônia e em partes de Mato Grosso, o alerta é de chuvas intensas até terça."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-27-inmet-alertas.jpg",
+      "credito_foto": "Foto: Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-27-no-quinto-dia-de-alerta-maximo-de-calor-rio-tem-25-8-mil-imo",
+      "data": "2026-12-27",
+      "editoria": "CLIMA",
+      "titulo": "No quinto dia de alerta máximo de calor, Rio tem 25,8 mil imóveis sem energia",
+      "resumo": "A cidade do Rio de Janeiro enfrenta neste domingo (27) o quinto dia seguido no nível máximo de alerta para o calor, com previsão de 40°C. Às 11h37, segundo o painel da concessionária Light, 25.799 unidades consumidoras estavam sem energia na capital; em todo o estado, eram 30.519.",
+      "texto": [
+        "A cidade do Rio de Janeiro enfrenta neste domingo (27) o quinto dia seguido no nível máximo de alerta para o calor, com previsão de 40°C. Às 11h37, segundo o painel da concessionária Light, 25.799 unidades consumidoras estavam sem energia na capital; em todo o estado, eram 30.519.",
+        "Na sexta-feira (25), a Defensoria Pública do Rio obteve na Justiça uma liminar que obriga a Light a restabelecer o fornecimento em até 24 horas, sob multa diária de R$ 500 mil. No dia 24, mais de 44 mil unidades chegaram a ficar sem luz.",
+        "A prefeitura pede atenção redobrada com idosos, crianças e animais durante o calor."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-27-rio-sem-luz.jpg",
+      "credito_foto": "Foto: Fernando Frazão/Agência Brasil"
+    },
+    {
+      "id": "2026-12-27-banco-do-brasil-anuncia-carencia-e-prazos-maiores-para-ating",
+      "data": "2026-12-27",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Banco do Brasil anuncia carência e prazos maiores para atingidos pelas chuvas em Mato Grosso do Sul",
+      "resumo": "O Banco do Brasil anunciou medidas emergenciais para famílias, empresas e produtores rurais atingidos pelas fortes chuvas em Mato Grosso do Sul durante o Natal. O pacote inclui assistência humanitária, crédito em condições especiais, prorrogação de financiamentos e atendimento prioritário para acionar seguros.",
+      "texto": [
+        "O Banco do Brasil anunciou medidas emergenciais para famílias, empresas e produtores rurais atingidos pelas fortes chuvas em Mato Grosso do Sul durante o Natal. O pacote inclui assistência humanitária, crédito em condições especiais, prorrogação de financiamentos e atendimento prioritário para acionar seguros.",
+        "Pessoas físicas poderão ter carência de até 180 dias no crédito consignado, em contratos novos e renovações, o que depende de acerto com os empregadores. Quem tem financiamento imobiliário ou empréstimo com garantia de imóvel pode pedir prazo maior de pagamento, com avaliação do banco.",
+        "Para empresas, o BB prepara condições para adiar parcelas de linhas de capital de giro, como BB Capital de Giro Digital e BB Giro Empresa."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-27-ms-chuva.jpg",
+      "credito_foto": "Foto: Governo MS/Divulgação"
+    },
+    {
       "id": "2026-12-26-sao-paulo-tem-o-natal-mais-quente-desde-1943-com-36-6c",
       "data": "2026-12-26",
       "editoria": "CLIMA",
