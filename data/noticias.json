@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-27-quatro-antas-vao-voltar-a-mata-atlantica-de-guapimirim-rj-on",
+      "data": "2026-12-27",
+      "editoria": "BRASIL",
+      "titulo": "Quatro antas vão voltar à Mata Atlântica de Guapimirim (RJ), onde a espécie sumiu há mais de 100 anos",
+      "resumo": "Quatro antas da espécie Tapirus terrestris serão soltas na Mata Atlântica de Guapimirim, na Região Metropolitana do Rio de Janeiro, pelo projeto Refauna, em parceria com a Petrobras. O animal está extinto na região há mais de um século.",
+      "texto": [
+        "Quatro antas da espécie Tapirus terrestris serão soltas na Mata Atlântica de Guapimirim, na Região Metropolitana do Rio de Janeiro, pelo projeto Refauna, em parceria com a Petrobras. O animal está extinto na região há mais de um século.",
+        "Os dois machos e as duas fêmeas vieram do refúgio biológico da Itaipu Binacional, no Paraná, e chegaram ao Parque Estadual dos Três Picos em 9 de dezembro. A adaptação no parque deve levar cerca de dois meses antes da soltura, o que aumenta as chances de sobrevivência na mata.",
+        "A expectativa do projeto é que o grupo se reproduza e ajude a restabelecer a espécie na natureza."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-27-antas-guapimirim.jpg",
+      "credito_foto": "Foto: Vitor Marigo/Divulgação"
+    },
+    {
       "id": "2026-12-26-sao-paulo-tem-o-natal-mais-quente-desde-1943-com-36-6c",
       "data": "2026-12-26",
       "editoria": "CLIMA",
