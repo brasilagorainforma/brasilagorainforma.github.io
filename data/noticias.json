@@ -50,6 +50,54 @@
       "credito_foto": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
     },
     {
+      "id": "2026-12-28-alerta-vermelho-de-calor-vale-ate-terca-em-10-estados-e-no-d",
+      "data": "2026-12-28",
+      "editoria": "CLIMA",
+      "titulo": "Alerta vermelho de calor vale até terça em 10 estados e no DF; Inmet já prevê aviso maior na quarta",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) mantém o aviso de grande perigo (vermelho) para onda de calor em 1.940 municípios de Goiás, Minas Gerais, Bahia, São Paulo, Mato Grosso do Sul, Mato Grosso, Rio de Janeiro, Piauí, Paraná, Tocantins e no Distrito Federal até as 23h59 de terça-feira (29). O risco é à saúde, com temperaturas 5 °C acima da média por mais de cinco dias.",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) mantém o aviso de grande perigo (vermelho) para onda de calor em 1.940 municípios de Goiás, Minas Gerais, Bahia, São Paulo, Mato Grosso do Sul, Mato Grosso, Rio de Janeiro, Piauí, Paraná, Tocantins e no Distrito Federal até as 23h59 de terça-feira (29). O risco é à saúde, com temperaturas 5 °C acima da média por mais de cinco dias.",
+        "Para quarta-feira (30), o Inmet já publicou novo aviso vermelho de onda de calor, que alcança 2.387 municípios de 15 estados e do DF, com a entrada de Ceará, Espírito Santo, Pernambuco, Paraíba e Maranhão. Nesta segunda, há ainda alerta amarelo de tempestade no Paraná, em Santa Catarina, no Rio Grande do Sul, em Mato Grosso do Sul e em São Paulo, com chuva de até 50 mm no dia, ventos de 40 a 60 km/h e possibilidade de granizo. Em emergência, ligue para a Defesa Civil, no 199."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-28-calor-brasilia.jpg",
+      "credito_foto": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
+    },
+    {
+      "id": "2026-12-28-fachin-propoe-mudar-regimento-do-stf-para-acabar-com-a-guerr",
+      "data": "2026-12-28",
+      "editoria": "STF",
+      "titulo": "Fachin propõe mudar regimento do STF para acabar com a guerra de liminares entre ministros",
+      "resumo": "O presidente do Supremo Tribunal Federal, Edson Fachin, propôs nesta segunda-feira (28) uma mudança no Regimento Interno da Corte para impedir que a decisão individual de um ministro suspenda ou anule os efeitos de outra decisão já tomada por um colega. Pela proposta, antes de decidir em sentido contrário, o ministro terá de levar o tema ao colegiado.",
+      "texto": [
+        "O presidente do Supremo Tribunal Federal, Edson Fachin, propôs nesta segunda-feira (28) uma mudança no Regimento Interno da Corte para impedir que a decisão individual de um ministro suspenda ou anule os efeitos de outra decisão já tomada por um colega. Pela proposta, antes de decidir em sentido contrário, o ministro terá de levar o tema ao colegiado.",
+        "Segundo o STF, o objetivo é fortalecer a colegialidade da Corte. O texto foi enviado aos demais ministros para receber sugestões. Para mudar o regimento, é preciso o voto da maioria absoluta, ou seja, de pelo menos seis ministros. Aprovada, a regra passa a ter força equivalente à de lei."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-28-fachin.jpg",
+      "credito_foto": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
+    },
+    {
+      "id": "2026-12-28-mesmo-com-adiamento-da-reforma-8-em-cada-10-notas-fiscais-ja",
+      "data": "2026-12-28",
+      "editoria": "ECONOMIA",
+      "titulo": "Mesmo com adiamento da reforma, 8 em cada 10 notas fiscais já destacam a nova CBS",
+      "resumo": "Apesar do adiamento em dois meses do início da reforma tributária, a parcela de notas fiscais que já destacam a Contribuição sobre Bens e Serviços (CBS) continua subindo. Segundo o Painel da Reforma Tributária, da Receita Federal, 80,3% dos 6,03 bilhões de documentos emitidos nos 30 dias até domingo (27) traziam o novo tributo. Em 4 de dezembro, eram 75,2%.",
+      "texto": [
+        "Apesar do adiamento em dois meses do início da reforma tributária, a parcela de notas fiscais que já destacam a Contribuição sobre Bens e Serviços (CBS) continua subindo. Segundo o Painel da Reforma Tributária, da Receita Federal, 80,3% dos 6,03 bilhões de documentos emitidos nos 30 dias até domingo (27) traziam o novo tributo. Em 4 de dezembro, eram 75,2%.",
+        "Entre as empresas, 57,2% de 1,54 milhão de estabelecimentos fornecedores destacavam a CBS em todas as notas, e 22,7% em parte delas."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-28-cbs-nota.jpg",
+      "credito_foto": "Foto: Gabriel Jabur/Agência Brasília"
+    },
+    {
       "id": "2026-12-27-quatro-antas-vao-voltar-a-mata-atlantica-de-guapimirim-rj-on",
       "data": "2026-12-27",
       "editoria": "BRASIL",
