@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-28-pagamentos-da-semana-inss-paga-finais-3-4-e-5-e-abono-de-202",
+      "data": "2026-12-28",
+      "editoria": "SERVIÇO",
+      "titulo": "Pagamentos da semana: INSS paga finais 3, 4 e 5 e abono de 2026 tem saque até quarta",
+      "resumo": "O INSS paga nesta segunda-feira (28) o benefício de dezembro para os segurados com cartão de final 3 que ganham até um salário mínimo. O final 4 recebe na terça (29) e o final 5, na quarta (30). Os finais 6 a 0 recebem de 4 a 8 de janeiro, mesmo período em que é pago quem ganha acima do mínimo. Para saber o final, vale o último número antes do traço, consultado no Extrato de Pagamento do Meu INSS ou pelo telefone 135.",
+      "texto": [
+        "O INSS paga nesta segunda-feira (28) o benefício de dezembro para os segurados com cartão de final 3 que ganham até um salário mínimo. O final 4 recebe na terça (29) e o final 5, na quarta (30). Os finais 6 a 0 recebem de 4 a 8 de janeiro, mesmo período em que é pago quem ganha acima do mínimo. Para saber o final, vale o último número antes do traço, consultado no Extrato de Pagamento do Meu INSS ou pelo telefone 135.",
+        "Quarta-feira (30) também é o último dia para sacar o abono salarial de 2026, referente ao ano-base 2024. Segundo o Ministério do Trabalho e Emprego, 265.180 trabalhadores ainda não retiraram o dinheiro, que soma R$ 291,1 milhões, disponível na Caixa e no Banco do Brasil. O abono de 2027 começa a ser pago em 15 de fevereiro.",
+        "Em 1º de janeiro, o salário mínimo passa a R$ 1.743."
+      ],
+      "fonte": "Ministério do Trabalho e Emprego",
+      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-milhoes-de-trabalhadores",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-28-dinheiro-caixa.jpg",
+      "credito_foto": "Foto: Marcello Casal Jr./Agência Brasil"
+    },
+    {
       "id": "2026-12-27-quatro-antas-vao-voltar-a-mata-atlantica-de-guapimirim-rj-on",
       "data": "2026-12-27",
       "editoria": "BRASIL",
