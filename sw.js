@@ -6,7 +6,7 @@
 try {
   importScripts("assets/onesignal/OneSignalSDK.sw.js");
 } catch (e) {}
-const VERSAO = "bai-v240";
+const VERSAO = "bai-v241";
 const BASICOS = [
   "./",
   "index.html",
