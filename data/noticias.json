@@ -1,6 +1,38 @@
 {
   "noticias": [
     {
+      "id": "2026-12-29-brasil-canada-e-mexico-pedem-moderacao-e-respeito-a-soberani",
+      "data": "2026-12-29",
+      "editoria": "MUNDO",
+      "titulo": "Brasil, Canadá e México pedem moderação e respeito à soberania de Cuba",
+      "resumo": "Em declaração conjunta, os governos do Brasil, do Canadá e do México expressaram \"profunda preocupação\" com a situação em Cuba depois dos ataques dos Estados Unidos a instalações militares e a um estaleiro naval em Havana, na madrugada de segunda-feira (28).",
+      "texto": [
+        "Em declaração conjunta, os governos do Brasil, do Canadá e do México expressaram \"profunda preocupação\" com a situação em Cuba depois dos ataques dos Estados Unidos a instalações militares e a um estaleiro naval em Havana, na madrugada de segunda-feira (28).",
+        "Os três ministérios das Relações Exteriores pediram que todos os países cumpram a Carta das Nações Unidas, ressaltaram o respeito à soberania, à integridade territorial e à autodeterminação de Cuba e fizeram um apelo à moderação, à redução das tensões e ao fim de novas ações militares, para abrir espaço à diplomacia. A proteção da população civil cubana foi citada como prioridade."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-29-bandeiras-itamaraty.jpg",
+      "credito_foto": "Foto: Rafa Neddermeyer/Agência Brasil"
+    },
+    {
+      "id": "2026-12-29-reveillon-em-copacabana-tera-12-minutos-de-fogos-e-bale-de-2",
+      "data": "2026-12-29",
+      "editoria": "CULTURA",
+      "titulo": "Réveillon em Copacabana terá 12 minutos de fogos e balé de 2.027 drones",
+      "resumo": "A festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá 12 minutos de queima de fogos, um balé de 2.027 drones e shows de Djavan, Simone Mendes, Xande de Pilares, Revelação com Ferrugem, Pedro Sampaio e da escola de samba Unidos do Viradouro.",
+      "texto": [
+        "A festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá 12 minutos de queima de fogos, um balé de 2.027 drones e shows de Djavan, Simone Mendes, Xande de Pilares, Revelação com Ferrugem, Pedro Sampaio e da escola de samba Unidos do Viradouro.",
+        "O Palco Rio terá 50 metros de frente e 18 metros de altura, cerca de sete metros a mais que na edição anterior, e será o maior já montado para o Réveillon na praia, segundo os organizadores. Os drones se apresentam em dois momentos: minutos antes da meia-noite e logo depois da virada."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-29-copacabana.jpg",
+      "credito_foto": "Foto: Ben Tripp/Unsplash"
+    },
+    {
       "id": "2026-12-28-pagamentos-da-semana-inss-paga-finais-3-4-e-5-e-abono-de-202",
       "data": "2026-12-28",
       "editoria": "SERVIÇO",
