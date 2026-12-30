@@ -136,6 +136,41 @@
       "credito_foto": "Foto: Elza Fiúza/Agência Brasil"
     },
     {
+      "id": "2026-12-30-prf-comeca-nesta-quinta-a-operacao-ano-novo-nas-rodovias-fed",
+      "data": "2026-12-30",
+      "editoria": "BRASIL",
+      "titulo": "PRF começa nesta quinta a Operação Ano Novo nas rodovias federais, até domingo",
+      "resumo": "A Polícia Rodoviária Federal (PRF) começa à 0h desta quinta-feira (31) a Operação Ano Novo nas rodovias federais. A fiscalização vai até as 23h59 de domingo (3), período de mais carros nas estradas por causa das festas.",
+      "texto": [
+        "A Polícia Rodoviária Federal (PRF) começa à 0h desta quinta-feira (31) a Operação Ano Novo nas rodovias federais. A fiscalização vai até as 23h59 de domingo (3), período de mais carros nas estradas por causa das festas.",
+        "O foco é combater a direção sob efeito de álcool, o excesso de velocidade, o uso de celular ao volante e as ultrapassagens proibidas, condutas que aumentam muito o risco de colisões frontais e acidentes graves.",
+        "A PRF também vai fiscalizar o transporte de passageiros, pets e bagagens e reforça o uso de cinto por todos os ocupantes e de cadeirinha para as crianças, como manda a lei. Bagagens devem ir em compartimentos próprios."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-inicia-operacao-reveillon-20262027-nesta-quinta-feira",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-30-prf-ano-novo.jpg",
+      "credito_foto": "Foto: PRF/Divulgação"
+    },
+    {
+      "id": "2026-12-30-lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afet",
+      "data": "2026-12-30",
+      "editoria": "MUNDO",
+      "titulo": "Lei antidesmatamento da União Europeia entra em vigor e afeta exportações do Brasil",
+      "resumo": "Entraram em vigor nesta quarta-feira (30) as regras da Lei Antidesmatamento da União Europeia (EUDR). A norma exige que exportadores comprovem que seus produtos não vêm de áreas desmatadas depois de 1º de janeiro de 2021, seja o desmatamento legal ou ilegal no país de origem.",
+      "texto": [
+        "Entraram em vigor nesta quarta-feira (30) as regras da Lei Antidesmatamento da União Europeia (EUDR). A norma exige que exportadores comprovem que seus produtos não vêm de áreas desmatadas depois de 1º de janeiro de 2021, seja o desmatamento legal ou ilegal no país de origem.",
+        "As regras já valem para grandes e médias empresas; micro e pequenas têm até 30 de junho de 2027 para se adaptar. A Confederação da Agricultura e Pecuária do Brasil (CNA) critica a lei como unilateral e diz que ela ignora a legislação brasileira.",
+        "Estudo do Ipea avalia que a lei pode ter impacto significativo nas exportações brasileiras para o bloco, com maior potencial de perda em produtos do Cerrado e da Amazônia."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-30-eudr-gado.jpg",
+      "credito_foto": "Foto: Arquivo/Agência Brasil/Ascom Adepará",
+      "brasil": "Exportadores brasileiros do agro precisam comprovar a origem para vender à Europa"
+    },
+    {
       "id": "2026-12-29-brasil-canada-e-mexico-pedem-moderacao-e-respeito-a-soberani",
       "data": "2026-12-29",
       "editoria": "MUNDO",
