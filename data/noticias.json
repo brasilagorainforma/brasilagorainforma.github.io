@@ -1,6 +1,39 @@
 {
   "noticias": [
     {
+      "id": "2026-12-30-lula-telefona-para-o-presidente-de-cuba-e-presta-solidarieda",
+      "data": "2026-12-30",
+      "editoria": "MUNDO",
+      "titulo": "Lula telefona para o presidente de Cuba e presta solidariedade após ataques a Havana",
+      "resumo": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade depois dos ataques dos Estados Unidos a Havana, na madrugada de segunda-feira (28).",
+      "texto": [
+        "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade depois dos ataques dos Estados Unidos a Havana, na madrugada de segunda-feira (28).",
+        "Segundo o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da ONU, condenou o uso do poder econômico e bélico contra a soberania da ilha e defendeu que a América Latina e o Caribe permaneçam como zona de paz e cooperação. Díaz-Canel agradeceu o apoio brasileiro e citou a carta enviada por Lula à ONU."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-30-lula-diaz-canel.jpg",
+      "credito_foto": "Foto: Ricardo Stuckert/PR",
+      "brasil": "O Brasil defende na ONU a soberania de Cuba e a saída diplomática para a crise."
+    },
+    {
+      "id": "2026-12-30-sem-as-medidas-sobre-combustiveis-governo-teria-superavit-em",
+      "data": "2026-12-30",
+      "editoria": "ECONOMIA",
+      "titulo": "Sem as medidas sobre combustíveis, governo teria superávit em 2026, diz Tesouro",
+      "resumo": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio, afirmou nesta terça-feira (29) o secretário do Tesouro Nacional, Daniel Cardoso Leal, na apresentação das contas públicas de novembro.",
+      "texto": [
+        "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio, afirmou nesta terça-feira (29) o secretário do Tesouro Nacional, Daniel Cardoso Leal, na apresentação das contas públicas de novembro.",
+        "Segundo o secretário, o governo trabalhou para entregar superávit até o fim do mandato, mas enfrentou dificuldades imprevistas. De janeiro a novembro, o Governo Central acumulou déficit primário de R$ 47 bilhões."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-30-tesouro.jpg",
+      "credito_foto": "Foto: Marcelo Camargo/Agência Brasil"
+    },
+    {
       "id": "2026-12-29-brasil-canada-e-mexico-pedem-moderacao-e-respeito-a-soberani",
       "data": "2026-12-29",
       "editoria": "MUNDO",
