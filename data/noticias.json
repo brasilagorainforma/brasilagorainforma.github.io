@@ -1,6 +1,23 @@
 {
   "noticias": [
     {
+      "id": "2026-12-31-feriados-de-2027-governo-publica-calendario-com-10-feriados",
+      "data": "2026-12-31",
+      "editoria": "BRASIL",
+      "titulo": "Feriados de 2027: governo publica calendário com 10 feriados nacionais e 10 pontos facultativos",
+      "resumo": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) publicou a Portaria MGI nº 10.334/2026, com os feriados nacionais e os pontos facultativos de 2027 na administração pública federal. São dez feriados nacionais e dez dias de ponto facultativo, dois deles só em Brasília, por causa da posse presidencial (4 e 5 de janeiro).",
+      "texto": [
+        "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) publicou a Portaria MGI nº 10.334/2026, com os feriados nacionais e os pontos facultativos de 2027 na administração pública federal. São dez feriados nacionais e dez dias de ponto facultativo, dois deles só em Brasília, por causa da posse presidencial (4 e 5 de janeiro).",
+        "Os feriados nacionais são: 1º de janeiro (sexta), Paixão de Cristo em 26 de março (sexta), Tiradentes em 21 de abril (quarta), Dia do Trabalho em 1º de maio (sábado), Independência em 7 de setembro (terça), Nossa Senhora Aparecida em 12 de outubro (terça), Finados em 2 de novembro (terça), Proclamação da República em 15 de novembro (segunda), Consciência Negra em 20 de novembro (sábado) e Natal em 25 de dezembro (sábado).",
+        "Os pontos facultativos são o Carnaval (8 e 9 de fevereiro), a Quarta-feira de Cinzas até as 14h (10 de fevereiro), Corpus Christi (27 de maio) e o dia seguinte (28 de maio), o Dia do Servidor, transferido para 1º de novembro, e as vésperas de Natal e Ano Novo, após as 13h. Feriados estaduais e municipais seguem as leis locais."
+      ],
+      "fonte": "Ministério da Gestão (gov.br)",
+      "link": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027",
+      "imagem": "",
+      "foto": "https://brasilagorainforma.github.io/midia/fotos-redes/2026-12-31-carnaval-sapucai.jpg",
+      "credito_foto": "Foto: Alex Ferro/Riotur"
+    },
+    {
       "id": "2026-12-30-lula-telefona-para-o-presidente-de-cuba-e-presta-solidarieda",
       "data": "2026-12-30",
       "editoria": "MUNDO",
