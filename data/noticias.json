@@ -1,6 +1,39 @@
 {
   "noticias": [
     {
+      "id": "2027-01-01-salario-paternidade-ja-pode-ser-pedido-ao-inss-a-partir-de-h",
+      "data": "2027-01-01",
+      "editoria": "ECONOMIA",
+      "titulo": "Salário-paternidade já pode ser pedido ao INSS a partir de hoje; veja quem tem direito",
+      "resumo": "A partir desta sexta-feira (1º), segurados do INSS podem pedir o salário-paternidade pelos canais de atendimento da Previdência Social. O benefício garante renda durante o afastamento do trabalho para cuidar do filho, em casos de nascimento, adoção ou guarda judicial para fins de adoção. Ele foi criado por lei em 2026 e regulamentado pelo Decreto 13.213, publicado em 23 de dezembro.",
+      "texto": [
+        "A partir desta sexta-feira (1º), segurados do INSS podem pedir o salário-paternidade pelos canais de atendimento da Previdência Social. O benefício garante renda durante o afastamento do trabalho para cuidar do filho, em casos de nascimento, adoção ou guarda judicial para fins de adoção. Ele foi criado por lei em 2026 e regulamentado pelo Decreto 13.213, publicado em 23 de dezembro.",
+        "Não há carência: não é preciso um número mínimo de contribuições, só manter a qualidade de segurado. Podem receber, entre outros, contribuintes individuais (incluindo autônomos e MEIs), segurados facultativos e desempregados que ainda mantenham a qualidade de segurado. Para quem tem carteira assinada, o pagamento é feito pela empresa; nas demais categorias, pela Previdência.",
+        "O período pode ser ampliado em um terço quando a criança tiver deficiência e prorrogado em caso de internação da mãe ou do recém-nascido por complicações do parto. O pai pode receber no mesmo período em que a mãe recebe o salário-maternidade."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
+      "imagem": "",
+      "foto": "midia/fotos-redes/2027-01-01-salario-paternidade.jpg",
+      "credito_foto": "Foto: Kingofkings_LJ/Pixabay"
+    },
+    {
+      "id": "2027-01-01-pacote-fiscal-novas-regras-para-as-contas-publicas-comecam-a",
+      "data": "2027-01-01",
+      "editoria": "ECONOMIA",
+      "titulo": "Pacote fiscal: novas regras para as contas públicas começam a valer em 2027",
+      "resumo": "O ano começa com novas regras para o controle das contas públicas federais, previstas em três medidas aprovadas pelo Congresso no fim de 2026: a Lei Complementar 239/2026, a Emenda Constitucional 143/2026 e a Lei 15.888. O conjunto prevê redução de benefícios tributários, limites para o crescimento das despesas e mudanças na distribuição de recursos da União.",
+      "texto": [
+        "O ano começa com novas regras para o controle das contas públicas federais, previstas em três medidas aprovadas pelo Congresso no fim de 2026: a Lei Complementar 239/2026, a Emenda Constitucional 143/2026 e a Lei 15.888. O conjunto prevê redução de benefícios tributários, limites para o crescimento das despesas e mudanças na distribuição de recursos da União.",
+        "Segundo o governo, a lei complementar pode gerar economia de até R$ 56 bilhões no Orçamento de 2027, e a emenda constitucional, cerca de R$ 60 bilhões, com mecanismos de contenção acionados se a dívida pública subir em relação ao PIB. A lei ordinária deve render R$ 15,1 bilhões extras. O corte linear de incentivos fiscais sobe 10 pontos percentuais e chega a 20%. Nem todos os cortes são automáticos: parte depende do resultado da dívida ou de regulamentação."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+      "imagem": "",
+      "foto": "midia/fotos-redes/2027-01-01-pacote-fiscal.jpg",
+      "credito_foto": "Foto: Rafa Neddermeyer/Agência Brasil"
+    },
+    {
       "id": "2026-12-31-feriados-de-2027-governo-publica-calendario-com-10-feriados",
       "data": "2026-12-31",
       "editoria": "BRASIL",
