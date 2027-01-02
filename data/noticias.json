@@ -34,6 +34,55 @@
       "credito_foto": "Foto: Paulo Pinto/Agência Brasil"
     },
     {
+      "id": "2027-01-02-biometria-licenca-maternidade-e-outros-beneficios-do-inss-se",
+      "data": "2027-01-02",
+      "editoria": "SEU DINHEIRO",
+      "titulo": "Biometria: licença-maternidade e outros benefícios do INSS seguem sem exigência até 30 de junho",
+      "resumo": "O pedido de alguns benefícios da Previdência Social continua sem exigência de cadastro biométrico até 30 de junho de 2027. O prazo anterior terminaria em 31 de dezembro de 2026 e foi prorrogado pela Portaria Conjunta nº 86, dos ministérios da Gestão, do Desenvolvimento e Assistência Social e da Previdência. Entram na lista casos como a licença-maternidade; pessoas com mais de 80 anos ou com dificuldade de locomoção também estão dispensadas.",
+      "texto": [
+        "O pedido de alguns benefícios da Previdência Social continua sem exigência de cadastro biométrico até 30 de junho de 2027. O prazo anterior terminaria em 31 de dezembro de 2026 e foi prorrogado pela Portaria Conjunta nº 86, dos ministérios da Gestão, do Desenvolvimento e Assistência Social e da Previdência. Entram na lista casos como a licença-maternidade; pessoas com mais de 80 anos ou com dificuldade de locomoção também estão dispensadas.",
+        "Quem vai pedir aposentadoria ou outro benefício que não está na lista continua precisando da biometria, regra que vale desde novembro de 2025. Quem já recebe o BPC também está dispensado até 30 de junho, mas a dispensa não vale para novos pedidos do benefício.",
+        "Seguem aceitos os cadastros biométricos da CNH, do TSE e da Polícia Federal até junho de 2028, desde que feitos até 30 de junho de 2027. Depois disso, será exigida a Carteira de Identidade Nacional (CIN)."
+      ],
+      "fonte": "Agência Gov",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/varios-beneficios-do-inss-seguem-sem-a-exigencia-de-biometria-ate-30-de-junho-de-2027",
+      "imagem": "",
+      "foto": "midia/fotos-redes/2027-01-02-biometria-cin.jpg",
+      "credito_foto": "Foto: Agência Brasil/Arquivo"
+    },
+    {
+      "id": "2027-01-02-simples-nacional-mudancas-da-reforma-tributaria-ficam-para-1",
+      "data": "2027-01-02",
+      "editoria": "ECONOMIA",
+      "titulo": "Simples Nacional: mudanças da reforma tributária ficam para 1º de março",
+      "resumo": "O Comitê Gestor do Simples Nacional aprovou a Resolução CGSN nº 200/2026, que adia para 1º de março de 2027 o início da cobrança dos novos tributos da reforma tributária do consumo para as empresas do regime, em cumprimento a decisão do Supremo Tribunal Federal.",
+      "texto": [
+        "O Comitê Gestor do Simples Nacional aprovou a Resolução CGSN nº 200/2026, que adia para 1º de março de 2027 o início da cobrança dos novos tributos da reforma tributária do consumo para as empresas do regime, em cumprimento a decisão do Supremo Tribunal Federal.",
+        "Em janeiro e fevereiro, as empresas do Simples continuam calculando e recolhendo os tributos com as tabelas de 2026. Quem optou por recolher IBS e CBS pelo regime regular não precisa fazer nova opção: a escolha vale, mas os efeitos começam em março. Segundo a Receita, nem todas as mudanças previstas para janeiro foram suspensas."
+      ],
+      "fonte": "Agência Gov",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+      "imagem": "",
+      "foto": "midia/fotos-redes/2027-01-02-simples-nacional.jpg",
+      "credito_foto": "Foto: Marcelo Casal Jr./Agência Brasil"
+    },
+    {
+      "id": "2027-01-02-reservatorios-das-hidreletricas-tem-o-melhor-nivel-para-a-ep",
+      "data": "2027-01-02",
+      "editoria": "MEIO AMBIENTE",
+      "titulo": "Reservatórios das hidrelétricas têm o melhor nível para a época desde 2015, aponta ANA",
+      "resumo": "O boletim de dezembro do Painel El Niño 2026-2027, da Agência Nacional de Águas e Saneamento Básico (ANA), aponta que os reservatórios do Sistema Interligado Nacional estão com os melhores níveis para o período desde 2015. O relatório também indica redução na força prevista do El Niño: a chance de o fenômeno seguir nas categorias forte a muito forte caiu de cerca de 98%, na edição de novembro, para 81%.",
+      "texto": [
+        "O boletim de dezembro do Painel El Niño 2026-2027, da Agência Nacional de Águas e Saneamento Básico (ANA), aponta que os reservatórios do Sistema Interligado Nacional estão com os melhores níveis para o período desde 2015. O relatório também indica redução na força prevista do El Niño: a chance de o fenômeno seguir nas categorias forte a muito forte caiu de cerca de 98%, na edição de novembro, para 81%.",
+        "A Região Norte segue em atenção, com duas declarações preventivas de situação crítica de escassez hídrica e avanço da seca extrema. O armazenamento equivalente do Nordeste caiu para 41%, e o Sul registrou cheias em dezembro."
+      ],
+      "fonte": "Agência Gov",
+      "link": "https://agenciagov.ebc.com.br/noticias/202612/painel-el-nino-de-dezembro-indica-reducao-gradual-na-forca-do-fenomeno-no-comeco-de-2027-e-reservatorios-do-sin-no-maior-nivel-desde-2015",
+      "imagem": "",
+      "foto": "midia/fotos-redes/2027-01-02-ana-el-nino.jpg",
+      "credito_foto": "Foto: Rui Faquini/ANA"
+    },
+    {
       "id": "2027-01-01-salario-paternidade-ja-pode-ser-pedido-ao-inss-a-partir-de-h",
       "data": "2027-01-01",
       "editoria": "ECONOMIA",
