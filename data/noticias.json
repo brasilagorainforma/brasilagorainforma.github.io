@@ -1,6 +1,39 @@
 {
   "noticias": [
     {
+      "id": "2027-01-02-inmet-alerta-para-tempestades-neste-sabado-em-21-estados-lit",
+      "data": "2027-01-02",
+      "editoria": "CLIMA",
+      "titulo": "Inmet alerta para tempestades neste sábado em 21 estados; litoral do Sul tem alerta laranja",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) colocou 21 estados sob aviso amarelo, de perigo potencial, para tempestades neste sábado (2). Ficaram de fora apenas Rio Grande do Sul, Espírito Santo, Distrito Federal, Acre, Roraima e Amapá. São esperadas chuvas de até 50 milímetros no dia, ventos de até 40 km/h e queda de granizo.",
+      "texto": [
+        "O Instituto Nacional de Meteorologia (Inmet) colocou 21 estados sob aviso amarelo, de perigo potencial, para tempestades neste sábado (2). Ficaram de fora apenas Rio Grande do Sul, Espírito Santo, Distrito Federal, Acre, Roraima e Amapá. São esperadas chuvas de até 50 milímetros no dia, ventos de até 40 km/h e queda de granizo.",
+        "O litoral de Santa Catarina e do Paraná e o litoral sul de São Paulo estão sob alerta laranja, de perigo, com acumulado de até 100 milímetros. Como o solo já está encharcado, há risco de alagamentos, deslizamentos e transbordamento de rios.",
+        "A orientação é não se abrigar debaixo de árvores, não estacionar perto de torres de transmissão e placas, evitar aparelhos ligados na tomada e observar encostas: rachaduras em paredes e muros podem indicar terra em movimento. Em emergência, a Defesa Civil atende pelo 199."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados",
+      "imagem": "",
+      "foto": "midia/fotos-redes/2027-01-02-temporal-arvore-a.jpg",
+      "credito_foto": "Foto: Tomaz Silva/Agência Brasil (arquivo)"
+    },
+    {
+      "id": "2027-01-02-fiocruz-alerta-para-riscos-a-saude-quando-calor-e-falta-de-e",
+      "data": "2027-01-02",
+      "editoria": "SAÚDE",
+      "titulo": "Fiocruz alerta para riscos à saúde quando calor e falta de energia se somam",
+      "resumo": "Um estudo do Observatório de Clima e Saúde da Fiocruz mostra que, no Rio de Janeiro, a média diária de unidades consumidoras com falta de energia passou de 6.065, ao longo de 2026, para 12.776 em dezembro. Entre 21 e 28 de dezembro, chegou a 21.606 por dia, 3,6 vezes a média anual.",
+      "texto": [
+        "Um estudo do Observatório de Clima e Saúde da Fiocruz mostra que, no Rio de Janeiro, a média diária de unidades consumidoras com falta de energia passou de 6.065, ao longo de 2026, para 12.776 em dezembro. Entre 21 e 28 de dezembro, chegou a 21.606 por dia, 3,6 vezes a média anual.",
+        "Segundo os pesquisadores, cada grau a mais na temperatura média de um dia esteve ligado a cerca de 20% mais interrupções no dia seguinte. Como parte do abastecimento de água depende de bombeamento elétrico, as quedas de energia também podem afetar o acesso à água e trazer problemas de saúde."
+      ],
+      "fonte": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-queda-de-energia-durante-ondas-de-calor-traz-riscos-a-saude",
+      "imagem": "",
+      "foto": "midia/fotos-redes/2027-01-02-fiocruz-calor.jpg",
+      "credito_foto": "Foto: Paulo Pinto/Agência Brasil"
+    },
+    {
       "id": "2027-01-01-salario-paternidade-ja-pode-ser-pedido-ao-inss-a-partir-de-h",
       "data": "2027-01-01",
       "editoria": "ECONOMIA",
